@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-28 21:33:27
+**Last Update:** 2026-11-28 22:30:13
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** Hacker News, BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Donald Knuth suspends error bounties due to an influx of AI-generated reports
+### 1. 5.0 Earthquake West of LA
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive">https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50680175">https://news.ycombinator.com/item?id=50680175</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
+
+---
+
+### 2. Donald Knuth suspends error bounties due to an influx of AI-generated reports
 
 **Source:** Hacker News
 
@@ -19,42 +35,26 @@
 **Description:**
 <p>Article URL: <a href="https://cs.stanford.edu/~knuth/moratorium.html">https://cs.stanford.edu/~knuth/moratorium.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50680168">https://news.ycombinator.com/item?id=50680168</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
+<p>Points: 147</p>
+<p># Comments: 17</p>
 
 🔗 **Read more:** [https://cs.stanford.edu/~knuth/moratorium.html](https://cs.stanford.edu/~knuth/moratorium.html)
 
 ---
 
-### 2. Computer Disease
+### 3. Patrick Collison you are WRONG about street furniture!!!
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/">https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50679708">https://news.ycombinator.com/item?id=50679708</a></p>
-<p>Points: 28</p>
-<p># Comments: 10</p>
+<p>Article URL: <a href="https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture">https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50680129">https://news.ycombinator.com/item?id=50680129</a></p>
+<p>Points: 35</p>
+<p># Comments: 21</p>
 
-🔗 **Read more:** [https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
-
----
-
-### 3. GTA 6 Graphics Rendering: What We Know So Far
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far">https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50679288">https://news.ycombinator.com/item?id=50679288</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far](https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far)
+🔗 **Read more:** [https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture](https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture)
 
 ---
 
@@ -97,7 +97,33 @@ Air strikes by Myanmar's military government have killed dozens of civilians acr
 
 ---
 
-### 7. Dozens reported killed in series of Myanmar air attacks
+### 7. US civil rights group challenges ICE subpoenas as attack on speech
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss)
+
+---
+
+### 8. Russia and Ukraine strike energy infrastructure, as attacks kill 10
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss)
+
+---
+
+### 9. Dozens reported killed in series of Myanmar air attacks
 
 **Source:** Al Jazeera
 
@@ -107,32 +133,6 @@ Air strikes by Myanmar's military government have killed dozens of civilians acr
 A wedding party, school, monastery, market and camp for displaced people were bombed.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss)
-
----
-
-### 8. Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.
-
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss)
-
----
-
-### 9. Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.
-
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss)
 
 ---
 

@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-11-28T21:33:27+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+            "description": "<p>Article URL: <a href=\"https://cs.stanford.edu/~knuth/moratorium.html\">https://cs.stanford.edu/~knuth/moratorium.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50680168\">https://news.ycombinator.com/item?id=50680168</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+            "published": "Sat, 28 Nov 2026 17:53:02 +0000",
+            "fetched": "2026-11-28T21:33:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Computer Disease",
+            "description": "<p>Article URL: <a href=\"https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/\">https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50679708\">https://news.ycombinator.com/item?id=50679708</a></p>\n<p>Points: 28</p>\n<p># Comments: 10</p>",
+            "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+            "published": "Sat, 28 Nov 2026 17:12:25 +0000",
+            "fetched": "2026-11-28T21:33:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "GTA 6 Graphics Rendering: What We Know So Far",
+            "description": "<p>Article URL: <a href=\"https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far\">https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50679288\">https://news.ycombinator.com/item?id=50679288</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+            "published": "Sat, 28 Nov 2026 16:35:03 +0000",
+            "fetched": "2026-11-28T21:33:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Argentina's bid to stop Falklands oil drilling rejected",
+            "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+            "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 28 Nov 2026 18:01:05 GMT",
+            "fetched": "2026-11-28T21:33:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+            "description": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
+            "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 28 Nov 2026 16:18:15 GMT",
+            "fetched": "2026-11-28T21:33:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+            "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+            "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 28 Nov 2026 16:53:20 GMT",
+            "fetched": "2026-11-28T21:33:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Dozens reported killed in series of Myanmar air attacks",
+            "description": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+            "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+            "published": "Sat, 28 Nov 2026 17:29:28 +0000",
+            "fetched": "2026-11-28T21:33:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
+            "description": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
+            "url": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+            "published": "Sat, 28 Nov 2026 17:07:44 +0000",
+            "fetched": "2026-11-28T21:33:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
+            "description": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.",
+            "url": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+            "published": "Sat, 28 Nov 2026 17:05:47 +0000",
+            "fetched": "2026-11-28T21:33:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Little Ridge, Highland, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+            "published": "2026-11-21T23:15:00Z",
+            "fetched": "2026-11-28T21:33:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+            "published": "2026-11-20T13:16:00Z",
+            "fetched": "2026-11-28T21:33:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+            "published": "2026-11-18T14:11:00Z",
+            "fetched": "2026-11-28T21:33:27+03:30"
+        }
+    ]
+}

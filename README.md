@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-28 22:30:13
+**Last Update:** 2026-11-29 03:46:25
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, NASA, Al Jazeera
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. 5.0 Earthquake West of LA
+### 1. Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive">https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50680175">https://news.ycombinator.com/item?id=50680175</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://github.com/Zabaca/peat">https://github.com/Zabaca/peat</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682897">https://news.ycombinator.com/item?id=50682897</a></p>
+<p>Points: 10</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
+🔗 **Read more:** [https://github.com/Zabaca/peat](https://github.com/Zabaca/peat)
 
 ---
 
-### 2. Donald Knuth suspends error bounties due to an influx of AI-generated reports
+### 2. Leaked Rosstat data reveals 500k Russian war dead
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://cs.stanford.edu/~knuth/moratorium.html">https://cs.stanford.edu/~knuth/moratorium.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50680168">https://news.ycombinator.com/item?id=50680168</a></p>
-<p>Points: 147</p>
-<p># Comments: 17</p>
+<p>Article URL: <a href="https://en.zona.media/article/2026/11/23/rosstat_leaked">https://en.zona.media/article/2026/11/23/rosstat_leaked</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682862">https://news.ycombinator.com/item?id=50682862</a></p>
+<p>Points: 47</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://cs.stanford.edu/~knuth/moratorium.html](https://cs.stanford.edu/~knuth/moratorium.html)
+🔗 **Read more:** [https://en.zona.media/article/2026/11/23/rosstat_leaked](https://en.zona.media/article/2026/11/23/rosstat_leaked)
 
 ---
 
-### 3. Patrick Collison you are WRONG about street furniture!!!
+### 3. PocketBase has moved off GitHub
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture">https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50680129">https://news.ycombinator.com/item?id=50680129</a></p>
-<p>Points: 35</p>
-<p># Comments: 21</p>
+<p>Article URL: <a href="https://github.com/pocketbase/pocketbase/issues/7872">https://github.com/pocketbase/pocketbase/issues/7872</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682659">https://news.ycombinator.com/item?id=50682659</a></p>
+<p>Points: 86</p>
+<p># Comments: 39</p>
 
-🔗 **Read more:** [https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture](https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture)
+🔗 **Read more:** [https://github.com/pocketbase/pocketbase/issues/7872](https://github.com/pocketbase/pocketbase/issues/7872)
 
 ---
 
-### 4. Argentina's bid to stop Falklands oil drilling rejected
+### 4. DWP confirms cyber attack forced it to take pension and benefits systems offline
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.
+Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Burnham's No 10 influencer row shows reach matters - but so does scrutiny
+### 5. Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?
+Eisenkot has responded by inviting Netanyahu to "genuine and accelerated negotiations" at his hotel.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Dozens killed in Myanmar military strikes on wedding venue and school
+### 6. 'No present quite like a book,' says Queen Camilla in open letter to nation
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.
+The Queen shares an open letter warning that children are "missing out on the joy and magic" of reading.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. US civil rights group challenges ICE subpoenas as attack on speech
+### 7. Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.
+Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss)
 
 ---
 
-### 8. Russia and Ukraine strike energy infrastructure, as attacks kill 10
+### 8. Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.
+Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss)
 
 ---
 
-### 9. Dozens reported killed in series of Myanmar air attacks
+### 9. Miraculous rescue of boy from borehole in Indonesia
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A wedding party, school, monastery, market and camp for displaced people were bombed.
+A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss)
 
 ---
 

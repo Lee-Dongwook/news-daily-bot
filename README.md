@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 20:59:30
+**Last Update:** 2026-11-29 21:30:24
 
 **Total News:** 12
 
@@ -10,7 +10,39 @@
 
 ## 📰 Latest News
 
-### 1. Spectral imaging through time – Elad Orbach
+### 1. TrojanMaxxing: One-shotting VLM backdoors with weight-space programming
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://arxiv.org/abs/2611.27425">https://arxiv.org/abs/2611.27425</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689903">https://news.ycombinator.com/item?id=50689903</a></p>
+<p>Points: 63</p>
+<p># Comments: 9</p>
+
+🔗 **Read more:** [https://arxiv.org/abs/2611.27425](https://arxiv.org/abs/2611.27425)
+
+---
+
+### 2. If you want failover to work well, use it often
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://bencane.com/posts/2026-11-25-failover-often/">https://bencane.com/posts/2026-11-25-failover-often/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689816">https://news.ycombinator.com/item?id=50689816</a></p>
+<p>Points: 24</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://bencane.com/posts/2026-11-25-failover-often/](https://bencane.com/posts/2026-11-25-failover-often/)
+
+---
+
+### 3. Spectral imaging through time – Elad Orbach
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://eladorbach.com/writing/rolling-shutter-multispectral/">https://eladorbach.com/writing/rolling-shutter-multispectral/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689523">https://news.ycombinator.com/item?id=50689523</a></p>
-<p>Points: 4</p>
+<p>Points: 5</p>
 <p># Comments: 0</p>
 
 🔗 **Read more:** [https://eladorbach.com/writing/rolling-shutter-multispectral/](https://eladorbach.com/writing/rolling-shutter-multispectral/)
-
----
-
-### 2. Salesforce: Turning a Freescale Dev Board into a Macintosh
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://bbenchoff.com/pages/Salesforce.html">https://bbenchoff.com/pages/Salesforce.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689469">https://news.ycombinator.com/item?id=50689469</a></p>
-<p>Points: 10</p>
-<p># Comments: 5</p>
-
-🔗 **Read more:** [https://bbenchoff.com/pages/Salesforce.html](https://bbenchoff.com/pages/Salesforce.html)
-
----
-
-### 3. Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/">https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689389">https://news.ycombinator.com/item?id=50689389</a></p>
-<p>Points: 28</p>
-<p># Comments: 3</p>
-
-🔗 **Read more:** [https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
 
 ---
 
@@ -97,42 +97,42 @@ The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the edu
 
 ---
 
-### 7. Jerusalem Daily: Netanyahu offers to rotate Israeli premiership
+### 7. Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.
+Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss)
 
 ---
 
-### 8. What voters in Madrid say they want from Spain’s election
+### 8. Rescuers save over 1,000 refugees and migrants off Greece’s Crete
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Voters in Madrid are queuing to cast their ballots in Spain’s general election.
+Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss)
 
 ---
 
-### 9. Why the families of Mexico’s disappeared search its prisons for answers
+### 9. Myanmar air raids kill at least 70 civilians, including children
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Advocates say some 130,000 people have gone missing in Mexico over the last 20 years. Can closure be achieved?
+The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss](https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss)
 
 ---
 

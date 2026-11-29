@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 04:13:00
+**Last Update:** 2026-11-29 11:54:38
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, NASA, BBC
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19
+### 1. FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/Zabaca/peat">https://github.com/Zabaca/peat</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682897">https://news.ycombinator.com/item?id=50682897</a></p>
-<p>Points: 16</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://arxiv.org/abs/2609.37693">https://arxiv.org/abs/2609.37693</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685643">https://news.ycombinator.com/item?id=50685643</a></p>
+<p>Points: 17</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://github.com/Zabaca/peat](https://github.com/Zabaca/peat)
+🔗 **Read more:** [https://arxiv.org/abs/2609.37693](https://arxiv.org/abs/2609.37693)
 
 ---
 
-### 2. Leaked Rosstat data reveals 500k Russian war dead
+### 2. Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://en.zona.media/article/2026/11/23/rosstat_leaked">https://en.zona.media/article/2026/11/23/rosstat_leaked</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682862">https://news.ycombinator.com/item?id=50682862</a></p>
-<p>Points: 74</p>
-<p># Comments: 41</p>
+<p>Article URL: <a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685334">https://news.ycombinator.com/item?id=50685334</a></p>
+<p>Points: 34</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://en.zona.media/article/2026/11/23/rosstat_leaked](https://en.zona.media/article/2026/11/23/rosstat_leaked)
+🔗 **Read more:** [http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
 
 ---
 
-### 3. PocketBase has moved off GitHub
+### 3. An Update from Lapham's Quarterly
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/pocketbase/pocketbase/issues/7872">https://github.com/pocketbase/pocketbase/issues/7872</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682659">https://news.ycombinator.com/item?id=50682659</a></p>
-<p>Points: 106</p>
-<p># Comments: 43</p>
+<p>Article URL: <a href="https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next">https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685172">https://news.ycombinator.com/item?id=50685172</a></p>
+<p>Points: 30</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/pocketbase/pocketbase/issues/7872](https://github.com/pocketbase/pocketbase/issues/7872)
+🔗 **Read more:** [https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
 
 ---
 
-### 4. DWP confirms cyber attack forced it to take pension and benefits systems offline
+### 4. Israeli leadership rivals to hold critical talks to break election deadlock
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. DWP confirms cyber attack forced it to take pension and benefits systems offline
 
 **Source:** BBC
 
@@ -71,68 +84,55 @@ Work and Pensions Secretary Pat McFadden says services would be restored as soon
 
 ---
 
-### 5. Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first
+### 6. Polls open in Spanish general election
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Eisenkot has responded by inviting Netanyahu to "genuine and accelerated negotiations" at his hotel.
+Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. 'No present quite like a book,' says Queen Camilla in open letter to nation
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The Queen shares an open letter warning that children are "missing out on the joy and magic" of reading.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Pilot ordered to abort landing as earthquake shakes LAX
+### 7. Spain votes in snap election dominated by housing and immigration issues
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.
+Polls open in high-stakes general election that could bring the far right into the national government.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss)
 
 ---
 
-### 8. Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues
+### 8. Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.
+Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss)
 
 ---
 
-### 9. Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown
+### 9. Somali American Uber driver attacked in Minneapolis dies from injuries
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.
+Mohamed Yusuf, 51, had been in a coma since the November 14 attack.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss)
 
 ---
 

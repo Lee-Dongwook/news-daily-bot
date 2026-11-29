@@ -1,64 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 21:30:24
+**Last Update:** 2026-11-30 03:18:14
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. TrojanMaxxing: One-shotting VLM backdoors with weight-space programming
+### 1. Cyanobacterium can adapt to simulated Martian conditions
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2611.27425">https://arxiv.org/abs/2611.27425</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689903">https://news.ycombinator.com/item?id=50689903</a></p>
-<p>Points: 63</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/">https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693623">https://news.ycombinator.com/item?id=50693623</a></p>
+<p>Points: 6</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://arxiv.org/abs/2611.27425](https://arxiv.org/abs/2611.27425)
+🔗 **Read more:** [https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
 
 ---
 
-### 2. If you want failover to work well, use it often
+### 2. Self-hosted software development factory
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://bencane.com/posts/2026-11-25-failover-often/">https://bencane.com/posts/2026-11-25-failover-often/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689816">https://news.ycombinator.com/item?id=50689816</a></p>
-<p>Points: 24</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://kudmitry.com/articles/self-hosted-software-development-factory/">https://kudmitry.com/articles/self-hosted-software-development-factory/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693617">https://news.ycombinator.com/item?id=50693617</a></p>
+<p>Points: 3</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://bencane.com/posts/2026-11-25-failover-often/](https://bencane.com/posts/2026-11-25-failover-often/)
+🔗 **Read more:** [https://kudmitry.com/articles/self-hosted-software-development-factory/](https://kudmitry.com/articles/self-hosted-software-development-factory/)
 
 ---
 
-### 3. Spectral imaging through time – Elad Orbach
+### 3. Increased Capacity Amplifies Direction
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://eladorbach.com/writing/rolling-shutter-multispectral/">https://eladorbach.com/writing/rolling-shutter-multispectral/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689523">https://news.ycombinator.com/item?id=50689523</a></p>
+<p>Article URL: <a href="https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html">https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693574">https://news.ycombinator.com/item?id=50693574</a></p>
 <p>Points: 5</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://eladorbach.com/writing/rolling-shutter-multispectral/](https://eladorbach.com/writing/rolling-shutter-multispectral/)
+🔗 **Read more:** [https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html](https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html)
 
 ---
 
-### 4. Man charged with 16-year-old girl's murder
+### 4. DWP deploys extra staff with services still offline after cyber attack
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Claimants should call the government helpline if their payments are late or they are concerned about the attack.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Huw Edwards documentary does him few favours - and leaves questions for Channel 4
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Man charged with 16-year-old girl's murder
 
 **Source:** BBC
 
@@ -71,107 +97,81 @@ Milon Matubber is due before magistrates over the death of the teenager at a hou
 
 ---
 
-### 5. Channel 4 hit with fresh criticism ahead of Huw Edwards documentary
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Catherine wipes away tears listening to her children's messages during mountain challenge
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-"Hello, Mummy. I love you so much", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup
+### 7. Spain’s conservative People’s Party celebrates election victory
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.
+Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss)
 
 ---
 
-### 8. Rescuers save over 1,000 refugees and migrants off Greece’s Crete
+### 8. Formula 1 fans say it’s ‘worthwhile spending the money’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.
+Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss)
 
 ---
 
-### 9. Myanmar air raids kill at least 70 civilians, including children
+### 9. Trump hails Spanish PM Sanchez’s election defeat as ‘great news’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.
+US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss)
 
 ---
 
-### 10. Iceberg A76C
+### 10. Wildfire Little Ridge, Highland, Virginia
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661)
 
 ---
 
-### 11. Iceberg D32
+### 11. Wildfire White Oak Flat, Alleghany, Virginia
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662)
 
 ---
 
-### 12. Iceberg A81
+### 12. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568)
 
 ---
 

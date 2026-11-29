@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 11:54:38
+**Last Update:** 2026-11-29 12:26:01
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://arxiv.org/abs/2609.37693">https://arxiv.org/abs/2609.37693</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685643">https://news.ycombinator.com/item?id=50685643</a></p>
-<p>Points: 17</p>
-<p># Comments: 3</p>
+<p>Points: 39</p>
+<p># Comments: 5</p>
 
 🔗 **Read more:** [https://arxiv.org/abs/2609.37693](https://arxiv.org/abs/2609.37693)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685334">https://news.ycombinator.com/item?id=50685334</a></p>
-<p>Points: 34</p>
-<p># Comments: 6</p>
+<p>Points: 44</p>
+<p># Comments: 9</p>
 
 🔗 **Read more:** [http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next">https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685172">https://news.ycombinator.com/item?id=50685172</a></p>
-<p>Points: 30</p>
-<p># Comments: 0</p>
+<p>Points: 37</p>
+<p># Comments: 1</p>
 
 🔗 **Read more:** [https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
 
@@ -84,7 +84,7 @@ Work and Pensions Secretary Pat McFadden says services would be restored as soon
 
 ---
 
-### 6. Polls open in Spanish general election
+### 6. Spaniards vote in general election with PM Sanchez in tight race
 
 **Source:** BBC
 
@@ -97,7 +97,33 @@ Millions of Spaniards are set to vote in the snap election, which was called eig
 
 ---
 
-### 7. Spain votes in snap election dominated by housing and immigration issues
+### 7. Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Speaking to Al Jazeera, Ukraine&#039;s president says recent attacks did not target Libya&#039;s people or ports.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss)
+
+---
+
+### 8. Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+McLaren&#039;s 2025 world champion, Lando Norris, is third fastest before Sunday&#039;s race at the Lusail International Circuit.
+
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss)
+
+---
+
+### 9. Spain votes in snap election dominated by housing and immigration issues
 
 **Source:** Al Jazeera
 
@@ -107,32 +133,6 @@ Millions of Spaniards are set to vote in the snap election, which was called eig
 Polls open in high-stakes general election that could bring the far right into the national government.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss)
-
----
-
-### 8. Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.
-
-🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss)
-
----
-
-### 9. Somali American Uber driver attacked in Minneapolis dies from injuries
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Mohamed Yusuf, 51, had been in a coma since the November 14 attack.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss)
 
 ---
 

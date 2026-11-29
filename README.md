@@ -1,177 +1,177 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 12:26:01
+**Last Update:** 2026-11-29 20:59:30
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have
+### 1. Spectral imaging through time – Elad Orbach
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2609.37693">https://arxiv.org/abs/2609.37693</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685643">https://news.ycombinator.com/item?id=50685643</a></p>
-<p>Points: 39</p>
+<p>Article URL: <a href="https://eladorbach.com/writing/rolling-shutter-multispectral/">https://eladorbach.com/writing/rolling-shutter-multispectral/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689523">https://news.ycombinator.com/item?id=50689523</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://eladorbach.com/writing/rolling-shutter-multispectral/](https://eladorbach.com/writing/rolling-shutter-multispectral/)
+
+---
+
+### 2. Salesforce: Turning a Freescale Dev Board into a Macintosh
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://bbenchoff.com/pages/Salesforce.html">https://bbenchoff.com/pages/Salesforce.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689469">https://news.ycombinator.com/item?id=50689469</a></p>
+<p>Points: 10</p>
 <p># Comments: 5</p>
 
-🔗 **Read more:** [https://arxiv.org/abs/2609.37693](https://arxiv.org/abs/2609.37693)
+🔗 **Read more:** [https://bbenchoff.com/pages/Salesforce.html](https://bbenchoff.com/pages/Salesforce.html)
 
 ---
 
-### 2. Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]
+### 3. Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685334">https://news.ycombinator.com/item?id=50685334</a></p>
-<p>Points: 44</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/">https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689389">https://news.ycombinator.com/item?id=50689389</a></p>
+<p>Points: 28</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
-
----
-
-### 3. An Update from Lapham's Quarterly
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next">https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685172">https://news.ycombinator.com/item?id=50685172</a></p>
-<p>Points: 37</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
+🔗 **Read more:** [https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
 
 ---
 
-### 4. Israeli leadership rivals to hold critical talks to break election deadlock
+### 4. Man charged with 16-year-old girl's murder
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.
+Milon Matubber is due before magistrates over the death of the teenager at a house in east London.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. DWP confirms cyber attack forced it to take pension and benefits systems offline
+### 5. Channel 4 hit with fresh criticism ahead of Huw Edwards documentary
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.
+The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Spaniards vote in general election with PM Sanchez in tight race
+### 6. Catherine wipes away tears listening to her children's messages during mountain challenge
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.
+"Hello, Mummy. I love you so much", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit
+### 7. Jerusalem Daily: Netanyahu offers to rotate Israeli premiership
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Speaking to Al Jazeera, Ukraine&#039;s president says recent attacks did not target Libya&#039;s people or ports.
+Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss)
 
 ---
 
-### 8. Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli
+### 8. What voters in Madrid say they want from Spain’s election
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-McLaren&#039;s 2025 world champion, Lando Norris, is third fastest before Sunday&#039;s race at the Lusail International Circuit.
+Voters in Madrid are queuing to cast their ballots in Spain’s general election.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss)
 
 ---
 
-### 9. Spain votes in snap election dominated by housing and immigration issues
+### 9. Why the families of Mexico’s disappeared search its prisons for answers
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Polls open in high-stakes general election that could bring the far right into the national government.
+Advocates say some 130,000 people have gone missing in Mexico over the last 20 years. Can closure be achieved?
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss](https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss)
 
 ---
 
-### 10. Wildfire Little Ridge, Highland, Virginia
+### 10. Iceberg A76C
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359)
 
 ---
 
-### 11. Wildfire White Oak Flat, Alleghany, Virginia
+### 11. Iceberg D32
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288)
 
 ---
 
-### 12. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
+### 12. Iceberg A81
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320)
 
 ---
 

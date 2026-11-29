@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 03:46:25
+**Last Update:** 2026-11-29 04:13:00
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/Zabaca/peat">https://github.com/Zabaca/peat</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682897">https://news.ycombinator.com/item?id=50682897</a></p>
-<p>Points: 10</p>
-<p># Comments: 1</p>
+<p>Points: 16</p>
+<p># Comments: 4</p>
 
 🔗 **Read more:** [https://github.com/Zabaca/peat](https://github.com/Zabaca/peat)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://en.zona.media/article/2026/11/23/rosstat_leaked">https://en.zona.media/article/2026/11/23/rosstat_leaked</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682862">https://news.ycombinator.com/item?id=50682862</a></p>
-<p>Points: 47</p>
-<p># Comments: 11</p>
+<p>Points: 74</p>
+<p># Comments: 41</p>
 
 🔗 **Read more:** [https://en.zona.media/article/2026/11/23/rosstat_leaked](https://en.zona.media/article/2026/11/23/rosstat_leaked)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/pocketbase/pocketbase/issues/7872">https://github.com/pocketbase/pocketbase/issues/7872</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682659">https://news.ycombinator.com/item?id=50682659</a></p>
-<p>Points: 86</p>
-<p># Comments: 39</p>
+<p>Points: 106</p>
+<p># Comments: 43</p>
 
 🔗 **Read more:** [https://github.com/pocketbase/pocketbase/issues/7872](https://github.com/pocketbase/pocketbase/issues/7872)
 
@@ -97,7 +97,20 @@ The Queen shares an open letter warning that children are "missing out on the jo
 
 ---
 
-### 7. Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues
+### 7. Pilot ordered to abort landing as earthquake shakes LAX
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss)
+
+---
+
+### 8. Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues
 
 **Source:** Al Jazeera
 
@@ -110,7 +123,7 @@ Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine e
 
 ---
 
-### 8. Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown
+### 9. Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown
 
 **Source:** Al Jazeera
 
@@ -120,19 +133,6 @@ Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine e
 Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss)
-
----
-
-### 9. Miraculous rescue of boy from borehole in Indonesia
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss)
 
 ---
 

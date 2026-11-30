@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-30 10:34:04
+**Last Update:** 2026-11-30 13:31:48
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** BBC, Hacker News, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Emulator for Symbolics XL-1200 Lisp machine
+### 1. AWS Launches Quick Docs, Sheets and Slides
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work">https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50697450">https://news.ycombinator.com/item?id=50697450</a></p>
+<p>Points: 14</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)
+
+---
+
+### 2. Emulator for Symbolics XL-1200 Lisp machine
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://unya.github.io/xl1200-emu/">https://unya.github.io/xl1200-emu/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50695689">https://news.ycombinator.com/item?id=50695689</a></p>
-<p>Points: 15</p>
-<p># Comments: 1</p>
+<p>Points: 33</p>
+<p># Comments: 4</p>
 
 🔗 **Read more:** [https://unya.github.io/xl1200-emu/](https://unya.github.io/xl1200-emu/)
 
 ---
 
-### 2. Sudoku's Hidden Rule
+### 3. Sudoku's Hidden Rule
 
 **Source:** Hacker News
 
@@ -35,26 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/">https://cyrusjavan.com/posts/solving-with-uniqueness/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50695539">https://news.ycombinator.com/item?id=50695539</a></p>
-<p>Points: 111</p>
-<p># Comments: 47</p>
+<p>Points: 228</p>
+<p># Comments: 102</p>
 
 🔗 **Read more:** [https://cyrusjavan.com/posts/solving-with-uniqueness/](https://cyrusjavan.com/posts/solving-with-uniqueness/)
-
----
-
-### 3. Lessons from Charlie Munger's Harvard School Commencement Speech
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.umr.io/blog/charlie-munger-harvard-speech">https://www.umr.io/blog/charlie-munger-harvard-speech</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50694650">https://news.ycombinator.com/item?id=50694650</a></p>
-<p>Points: 53</p>
-<p># Comments: 10</p>
-
-🔗 **Read more:** [https://www.umr.io/blog/charlie-munger-harvard-speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
 
 ---
 
@@ -84,55 +84,55 @@ One describes seeing unborn babies dying while their mothers waited for care at 
 
 ---
 
-### 6. Government to unveil 'once-in-a-generation' curriculum overhaul in England
+### 6. Chancellor to advise households to consider fixing energy prices ahead of January increase
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Prime Minister Andy Burnham says the current education system in England is "built for some but not all".
+John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Bangladesh must not let political violence take over
+### 7. How likely are Manchester United to be relegated from the Premier League?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-As Sheikh Hasina talks of her return, violence is spiking. The Bangladeshi authorities must maintain control.
+The Red Devils currently sit at 19th place with eight points from 12 matches after a 4-0 thrashing from Brentford.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss](https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss)
 
 ---
 
-### 8. Spain election exposes deep divisions over Sanchez’s legacy
+### 8. What was the Arsenal vs Man City handball controversy in the Premier League?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera’s Virginia Pietromarchi reports from Madrid, where Spaniards reacted to the election results.
+Man City demand an apology and answers after VAR rejected their handball appeal during their draw against Arsenal.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss)
 
 ---
 
-### 9. Running out of road: The rise and fall of Spain’s Pedro Sanchez
+### 9. Record-breaking dos Santos, Russell named World Athletes of the Year
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Socialist PM turned repeated setbacks into comebacks throughout his political career - but not this time.
+American Cooper Lutkenhaus and China’s Yan Ziyi received the men&#039;s and women&#039;s Rising Star awards.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss)
 
 ---
 

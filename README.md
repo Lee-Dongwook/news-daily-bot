@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-01 00:26:50
+**Last Update:** 2026-12-01 02:59:09
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** NASA, BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Behringer shuts down its German development center after 37 Years
+### 1. Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html">https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50705876">https://news.ycombinator.com/item?id=50705876</a></p>
-<p>Points: 4</p>
+<p>Article URL: <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50707904">https://news.ycombinator.com/item?id=50707904</a></p>
+<p>Points: 22</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
+🔗 **Read more:** [https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
 
 ---
 
-### 2. CrowdGPT – A Collaboratively Trained AI
+### 2. Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.crowdgpt.net/">https://www.crowdgpt.net/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50705136">https://news.ycombinator.com/item?id=50705136</a></p>
-<p>Points: 28</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://cirg.org/statements/1/?dedupe">https://cirg.org/statements/1/?dedupe</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50707834">https://news.ycombinator.com/item?id=50707834</a></p>
+<p>Points: 46</p>
+<p># Comments: 18</p>
 
-🔗 **Read more:** [https://www.crowdgpt.net/](https://www.crowdgpt.net/)
+🔗 **Read more:** [https://cirg.org/statements/1/?dedupe](https://cirg.org/statements/1/?dedupe)
 
 ---
 
-### 3. Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal
+### 3. ItaliaCiv
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal">https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50704996">https://news.ycombinator.com/item?id=50704996</a></p>
-<p>Points: 49</p>
-<p># Comments: 13</p>
+<p>Article URL: <a href="https://italiaciv.it/">https://italiaciv.it/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50707363">https://news.ycombinator.com/item?id=50707363</a></p>
+<p>Points: 9</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
+🔗 **Read more:** [https://italiaciv.it/](https://italiaciv.it/)
 
 ---
 
@@ -97,42 +97,42 @@ Alberto Núñez Feijóo's People's Party can command a majority in Spain if it w
 
 ---
 
-### 7. Poland’s president blocks bid to ease restrictions on abortion
+### 7. Did Palestine just lose its staunchest supporter in Europe?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The bills would have allowed abortions in ⁠cases of foetal ⁠abnormalities and decriminalised assistance in obtaining one
+Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss)
 
 ---
 
-### 8. US judge rules pro-Palestinian scholar Badar Khan Suri can be deported
+### 8. See how World Cup stadium was transformed into a new venue
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Georgetown academic is subject of several legal challenges, as the Trump administration seeks to deport him.
+Doha’s Al Janoub Stadium is set to make sporting history
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss)
 
 ---
 
-### 9. Kenyan conservationist arrested after search reveals guns, tusks and skins
+### 9. US warns of ‘significant deterioration in China’s investment climate’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ol Pejeta conservancy says CEO Justin Heath will step down from his role as investigation continues.
+US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss](https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss)
 
 ---
 

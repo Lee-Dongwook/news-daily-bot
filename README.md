@@ -1,142 +1,142 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-30 13:31:48
+**Last Update:** 2026-12-01 00:26:50
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera, NASA
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. AWS Launches Quick Docs, Sheets and Slides
+### 1. Behringer shuts down its German development center after 37 Years
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work">https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50697450">https://news.ycombinator.com/item?id=50697450</a></p>
-<p>Points: 14</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html">https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50705876">https://news.ycombinator.com/item?id=50705876</a></p>
+<p>Points: 4</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)
+🔗 **Read more:** [https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
 
 ---
 
-### 2. Emulator for Symbolics XL-1200 Lisp machine
+### 2. CrowdGPT – A Collaboratively Trained AI
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://unya.github.io/xl1200-emu/">https://unya.github.io/xl1200-emu/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50695689">https://news.ycombinator.com/item?id=50695689</a></p>
-<p>Points: 33</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://www.crowdgpt.net/">https://www.crowdgpt.net/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50705136">https://news.ycombinator.com/item?id=50705136</a></p>
+<p>Points: 28</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://unya.github.io/xl1200-emu/](https://unya.github.io/xl1200-emu/)
+🔗 **Read more:** [https://www.crowdgpt.net/](https://www.crowdgpt.net/)
 
 ---
 
-### 3. Sudoku's Hidden Rule
+### 3. Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/">https://cyrusjavan.com/posts/solving-with-uniqueness/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50695539">https://news.ycombinator.com/item?id=50695539</a></p>
-<p>Points: 228</p>
-<p># Comments: 102</p>
+<p>Article URL: <a href="https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal">https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50704996">https://news.ycombinator.com/item?id=50704996</a></p>
+<p>Points: 49</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://cyrusjavan.com/posts/solving-with-uniqueness/](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+🔗 **Read more:** [https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
 
 ---
 
-### 4. Watch: Spain's far right eyeing role in power for first time in 51 years
+### 4. Burnham warns AI reaching a 'tipping point' as he calls for new safeguards
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.
+The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Hospital whistleblowers say babies ‘still at risk’ after 79 potentially preventable deaths
+### 5. New GCSEs and reduced exam time - key takeaways from England's curriculum changes
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-One describes seeing unborn babies dying while their mothers waited for care at the hospitals in Leeds.
+The government is overhauling what is taught in England's schools and how it is assessed.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Chancellor to advise households to consider fixing energy prices ahead of January increase
+### 6. Spain's right wing seeks coalition as PM resigns as party leader over election loss
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.
+Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. How likely are Manchester United to be relegated from the Premier League?
+### 7. Poland’s president blocks bid to ease restrictions on abortion
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Red Devils currently sit at 19th place with eight points from 12 matches after a 4-0 thrashing from Brentford.
+The bills would have allowed abortions in ⁠cases of foetal ⁠abnormalities and decriminalised assistance in obtaining one
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss)
 
 ---
 
-### 8. What was the Arsenal vs Man City handball controversy in the Premier League?
+### 8. US judge rules pro-Palestinian scholar Badar Khan Suri can be deported
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Man City demand an apology and answers after VAR rejected their handball appeal during their draw against Arsenal.
+Georgetown academic is subject of several legal challenges, as the Trump administration seeks to deport him.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss)
 
 ---
 
-### 9. Record-breaking dos Santos, Russell named World Athletes of the Year
+### 9. Kenyan conservationist arrested after search reveals guns, tusks and skins
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-American Cooper Lutkenhaus and China’s Yan Ziyi received the men&#039;s and women&#039;s Rising Star awards.
+Ol Pejeta conservancy says CEO Justin Heath will step down from his role as investigation continues.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss)
 
 ---
 
-### 10. Wildfire Little Ridge, Highland, Virginia
+### 10. Wildfire Dugger, Cleburne, Alabama
 
 **Source:** NASA
 
@@ -145,11 +145,11 @@ American Cooper Lutkenhaus and China’s Yan Ziyi received the men&#039;s and wo
 **Description:**
 Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791)
 
 ---
 
-### 11. Wildfire White Oak Flat, Alleghany, Virginia
+### 11. Wildfire Bagley, Lafayette, Mississippi
 
 **Source:** NASA
 
@@ -158,11 +158,11 @@ Natural event: Wildfires
 **Description:**
 Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792)
 
 ---
 
-### 12. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
+### 12. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
 
 **Source:** NASA
 
@@ -171,7 +171,7 @@ Natural event: Wildfires
 **Description:**
 Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793)
 
 ---
 

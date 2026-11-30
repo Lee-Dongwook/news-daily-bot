@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-30 04:02:41
+**Last Update:** 2026-11-30 10:34:04
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Claude and I Found a Dwarf Planet Candidate
+### 1. Emulator for Symbolics XL-1200 Lisp machine
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693649">https://news.ycombinator.com/item?id=50693649</a></p>
-<p>Points: 26</p>
-<p># Comments: 11</p>
-
-🔗 **Read more:** [https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
-
----
-
-### 2. Porting Old Llamasoft Games to iOS
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/">https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693631">https://news.ycombinator.com/item?id=50693631</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/](https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/)
-
----
-
-### 3. Cyanobacterium can adapt to simulated Martian conditions
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/">https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693623">https://news.ycombinator.com/item?id=50693623</a></p>
-<p>Points: 24</p>
+<p>Article URL: <a href="https://unya.github.io/xl1200-emu/">https://unya.github.io/xl1200-emu/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50695689">https://news.ycombinator.com/item?id=50695689</a></p>
+<p>Points: 15</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
+🔗 **Read more:** [https://unya.github.io/xl1200-emu/](https://unya.github.io/xl1200-emu/)
 
 ---
 
-### 4. DWP deploys extra staff with services still offline after cyber attack
+### 2. Sudoku's Hidden Rule
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/">https://cyrusjavan.com/posts/solving-with-uniqueness/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50695539">https://news.ycombinator.com/item?id=50695539</a></p>
+<p>Points: 111</p>
+<p># Comments: 47</p>
+
+🔗 **Read more:** [https://cyrusjavan.com/posts/solving-with-uniqueness/](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+
+---
+
+### 3. Lessons from Charlie Munger's Harvard School Commencement Speech
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.umr.io/blog/charlie-munger-harvard-speech">https://www.umr.io/blog/charlie-munger-harvard-speech</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50694650">https://news.ycombinator.com/item?id=50694650</a></p>
+<p>Points: 53</p>
+<p># Comments: 10</p>
+
+🔗 **Read more:** [https://www.umr.io/blog/charlie-munger-harvard-speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
+
+---
+
+### 4. Watch: Spain's far right eyeing role in power for first time in 51 years
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Claimants should call the government helpline if their payments are late or they are concerned about the attack.
+Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Huw Edwards documentary does him few favours - and leaves questions for Channel 4
+### 5. Hospital whistleblowers say babies ‘still at risk’ after 79 potentially preventable deaths
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.
+One describes seeing unborn babies dying while their mothers waited for care at the hospitals in Leeds.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Man charged with 16-year-old girl's murder
+### 6. Government to unveil 'once-in-a-generation' curriculum overhaul in England
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Milon Matubber is due before magistrates over the death of the teenager at a house in east London.
+Prime Minister Andy Burnham says the current education system in England is "built for some but not all".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. How Gambian women turn plastic waste into livelihoods
+### 7. Bangladesh must not let political violence take over
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-From discarded bags to handmade goods, women are finding value in what others throw away.
+As Sheikh Hasina talks of her return, violence is spiking. The Bangladeshi authorities must maintain control.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss](https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss)
 
 ---
 
-### 8. Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’
+### 8. Spain election exposes deep divisions over Sanchez’s legacy
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.
+Al Jazeera’s Virginia Pietromarchi reports from Madrid, where Spaniards reacted to the election results.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss)
 
 ---
 
-### 9. Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit
+### 9. Running out of road: The rise and fall of Spain’s Pedro Sanchez
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Araghchi says &#039;no new development&#039; in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.
+Socialist PM turned repeated setbacks into comebacks throughout his political career - but not this time.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss)
 
 ---
 

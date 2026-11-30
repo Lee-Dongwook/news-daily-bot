@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-30 03:18:14
+**Last Update:** 2026-11-30 04:02:41
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Cyanobacterium can adapt to simulated Martian conditions
+### 1. Claude and I Found a Dwarf Planet Candidate
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693649">https://news.ycombinator.com/item?id=50693649</a></p>
+<p>Points: 26</p>
+<p># Comments: 11</p>
+
+🔗 **Read more:** [https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+
+---
+
+### 2. Porting Old Llamasoft Games to iOS
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/">https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693631">https://news.ycombinator.com/item?id=50693631</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/](https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/)
+
+---
+
+### 3. Cyanobacterium can adapt to simulated Martian conditions
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/">https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693623">https://news.ycombinator.com/item?id=50693623</a></p>
-<p>Points: 6</p>
-<p># Comments: 0</p>
+<p>Points: 24</p>
+<p># Comments: 1</p>
 
 🔗 **Read more:** [https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
-
----
-
-### 2. Self-hosted software development factory
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://kudmitry.com/articles/self-hosted-software-development-factory/">https://kudmitry.com/articles/self-hosted-software-development-factory/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693617">https://news.ycombinator.com/item?id=50693617</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://kudmitry.com/articles/self-hosted-software-development-factory/](https://kudmitry.com/articles/self-hosted-software-development-factory/)
-
----
-
-### 3. Increased Capacity Amplifies Direction
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html">https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693574">https://news.ycombinator.com/item?id=50693574</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html](https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html)
 
 ---
 
@@ -97,42 +97,42 @@ Milon Matubber is due before magistrates over the death of the teenager at a hou
 
 ---
 
-### 7. Spain’s conservative People’s Party celebrates election victory
+### 7. How Gambian women turn plastic waste into livelihoods
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.
+From discarded bags to handmade goods, women are finding value in what others throw away.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss)
 
 ---
 
-### 8. Formula 1 fans say it’s ‘worthwhile spending the money’
+### 8. Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.
+Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss)
 
 ---
 
-### 9. Trump hails Spanish PM Sanchez’s election defeat as ‘great news’
+### 9. Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.
+Araghchi says &#039;no new development&#039; in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss)
 
 ---
 

@@ -1,142 +1,94 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-01 02:59:09
+**Last Update:** 2026-12-01 13:18:47
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50707904">https://news.ycombinator.com/item?id=50707904</a></p>
-<p>Points: 22</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
-
----
-
-### 2. Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://cirg.org/statements/1/?dedupe">https://cirg.org/statements/1/?dedupe</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50707834">https://news.ycombinator.com/item?id=50707834</a></p>
-<p>Points: 46</p>
-<p># Comments: 18</p>
-
-🔗 **Read more:** [https://cirg.org/statements/1/?dedupe](https://cirg.org/statements/1/?dedupe)
-
----
-
-### 3. ItaliaCiv
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://italiaciv.it/">https://italiaciv.it/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50707363">https://news.ycombinator.com/item?id=50707363</a></p>
-<p>Points: 9</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://italiaciv.it/](https://italiaciv.it/)
-
----
-
-### 4. Burnham warns AI reaching a 'tipping point' as he calls for new safeguards
+### 1. Power of attorney expert tried to seize control of elderly sisters' money, BBC finds
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.
+Solicitor Craig Ward used forms the women say they never signed to try to control their money.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. New GCSEs and reduced exam time - key takeaways from England's curriculum changes
+### 2. Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The government is overhauling what is taught in England's schools and how it is assessed.
+Craig Ward and his firm received more than £11,000 from the sisters - money not properly accounted for.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Spain's right wing seeks coalition as PM resigns as party leader over election loss
+### 3. Russell Brand accuser speaks out to criticise use of rape myths in court
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.
+Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Did Palestine just lose its staunchest supporter in Europe?
+### 4. UN says Israel may have committed war crimes in Lebanon since March 2026
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority.
+This is a breaking news story.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss)
 
 ---
 
-### 8. See how World Cup stadium was transformed into a new venue
+### 5. Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Doha’s Al Janoub Stadium is set to make sporting history
+&#039;Their opinions don&#039;t hold any value&#039; and &#039;neither have they anything to offer to Indian cricket&#039;, Gautam Gambhir said.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss)
 
 ---
 
-### 9. US warns of ‘significant deterioration in China’s investment climate’
+### 6. What does Spain’s shift to the right mean for the pro-Palestine movement?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing
+A change in Spain&#039;s government policy on Palestine could be a challenge. But it could also present an opportunity.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss](https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss)
 
 ---
 
-### 10. Wildfire Dugger, Cleburne, Alabama
+### 7. Wildfire Dugger, Cleburne, Alabama
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Wildfire Bagley, Lafayette, Mississippi
+### 8. Wildfire Bagley, Lafayette, Mississippi
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
+### 9. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
 
 **Source:** NASA
 

@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-01T13:18:47+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Power of attorney expert tried to seize control of elderly sisters' money, BBC finds",
+            "description": "Solicitor Craig Ward used forms the women say they never signed to try to control their money.",
+            "url": "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 06:00:15 GMT",
+            "fetched": "2026-12-01T13:18:47+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances",
+            "description": "Craig Ward and his firm received more than £11,000 from the sisters - money not properly accounted for.",
+            "url": "https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 06:00:29 GMT",
+            "fetched": "2026-12-01T13:18:47+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russell Brand accuser speaks out to criticise use of rape myths in court",
+            "description": "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.",
+            "url": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 22:09:54 GMT",
+            "fetched": "2026-12-01T13:18:47+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UN says Israel may have committed war crimes in Lebanon since March 2026",
+            "description": "This is a breaking news story.",
+            "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 09:17:30 +0000",
+            "fetched": "2026-12-01T13:18:47+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
+            "description": "&#039;Their opinions don&#039;t hold any value&#039; and &#039;neither have they anything to offer to Indian cricket&#039;, Gautam Gambhir said.",
+            "url": "https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 09:01:08 +0000",
+            "fetched": "2026-12-01T13:18:47+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What does Spain’s shift to the right mean for the pro-Palestine movement?",
+            "description": "A change in Spain&#039;s government policy on Palestine could be a challenge. But it could also present an opportunity.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 08:58:38 +0000",
+            "fetched": "2026-12-01T13:18:47+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+            "published": "2026-11-25T10:43:00Z",
+            "fetched": "2026-12-01T13:18:47+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+            "published": "2026-11-24T10:44:00Z",
+            "fetched": "2026-12-01T13:18:47+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+            "published": "2026-11-24T08:15:00Z",
+            "fetched": "2026-12-01T13:18:47+03:30"
+        }
+    ]
+}

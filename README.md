@@ -1,16 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-01 13:18:47
+**Last Update:** 2026-12-01 15:29:57
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, Al Jazeera, NASA
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Power of attorney expert tried to seize control of elderly sisters' money, BBC finds
+### 1. Hetzner Inference API
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.hetzner.com/ai/inference-api/">https://www.hetzner.com/ai/inference-api/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50712416">https://news.ycombinator.com/item?id=50712416</a></p>
+<p>Points: 220</p>
+<p># Comments: 78</p>
+
+🔗 **Read more:** [https://www.hetzner.com/ai/inference-api/](https://www.hetzner.com/ai/inference-api/)
+
+---
+
+### 2. Bob's Company
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://lucumr.pocoo.org/2026/11/28/bob/">https://lucumr.pocoo.org/2026/11/28/bob/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50712373">https://news.ycombinator.com/item?id=50712373</a></p>
+<p>Points: 116</p>
+<p># Comments: 52</p>
+
+🔗 **Read more:** [https://lucumr.pocoo.org/2026/11/28/bob/](https://lucumr.pocoo.org/2026/11/28/bob/)
+
+---
+
+### 3. C++ Needs to Catch Up, and Fast
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast">https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50712143">https://news.ycombinator.com/item?id=50712143</a></p>
+<p>Points: 124</p>
+<p># Comments: 110</p>
+
+🔗 **Read more:** [https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast)
+
+---
+
+### 4. Power of attorney expert tried to seize control of elderly sisters' money, BBC finds
 
 **Source:** BBC
 
@@ -23,7 +71,7 @@ Solicitor Craig Ward used forms the women say they never signed to try to contro
 
 ---
 
-### 2. Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances
+### 5. Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances
 
 **Source:** BBC
 
@@ -36,59 +84,59 @@ Craig Ward and his firm received more than £11,000 from the sisters - money not
 
 ---
 
-### 3. Russell Brand accuser speaks out to criticise use of rape myths in court
+### 6. Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.
+The former BBC News presenter pleaded guilty in 2024 to making indecent images of children.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd617633dp5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd617633dp5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. UN says Israel may have committed war crimes in Lebanon since March 2026
+### 7. Why is North Korea’s Kim Jong Un visiting China now?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-This is a breaking news story.
+Analysts see the visit as an opportunity for North Korea to renew diplomacy with the US through China&#039;s help.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss)
 
 ---
 
-### 5. Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion
+### 8. Russian daytime attacks kill four people in Ukraine’s capital, Kyiv
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-&#039;Their opinions don&#039;t hold any value&#039; and &#039;neither have they anything to offer to Indian cricket&#039;, Gautam Gambhir said.
+The strikes occurred just after President Zelenskyy put cities on high alert and roads and bridges were closed.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss)
 
 ---
 
-### 6. What does Spain’s shift to the right mean for the pro-Palestine movement?
+### 9. Palestine weekly: Israel kills Gaza officials; settlers run amok
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A change in Spain&#039;s government policy on Palestine could be a challenge. But it could also present an opportunity.
+Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss)
 
 ---
 
-### 7. Wildfire Dugger, Cleburne, Alabama
+### 10. Wildfire Dugger, Cleburne, Alabama
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Wildfires
 
 ---
 
-### 8. Wildfire Bagley, Lafayette, Mississippi
+### 11. Wildfire Bagley, Lafayette, Mississippi
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Wildfires
 
 ---
 
-### 9. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
+### 12. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
 
 **Source:** NASA
 

@@ -1,0 +1,65 @@
+{
+    "update_time": "2026-12-02T14:30:23+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 6,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash",
+            "description": "The broadcaster dropped its programme at the last minute after \"unprecedented levels of concern\" from victims' groups.",
+            "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 09:39:51 GMT",
+            "fetched": "2026-12-02T14:30:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Katie Razzall: Channel 4's u-turn on Edwards documentary was late and damaging",
+            "description": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
+            "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 03:24:20 GMT",
+            "fetched": "2026-12-02T14:30:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Open second bank account in case of cyber shutdown, Britons told",
+            "description": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+            "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 10:56:34 GMT",
+            "fetched": "2026-12-02T14:30:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+            "description": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
+            "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 10:10:35 +0000",
+            "fetched": "2026-12-02T14:30:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Greek students solve housing problems by becoming ‘refugees’",
+            "description": "A century-old refugee housing estate is coming back to life as Greek property rentals soar out of reach of students.",
+            "url": "https://www.aljazeera.com/news/2026/12/2/greece-housing-challenges-students?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 10:02:28 +0000",
+            "fetched": "2026-12-02T14:30:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "The resurgence of Bangladesh’s Jamaat-e-Islami",
+            "description": "Sreenivasan Jain challenges the leader of Bangladesh&#039;s Jamaat-e-Islami on the party’s past and vision for the future.",
+            "url": "https://www.aljazeera.com/video/the-india-report/2026/12/2/the-resurgence-of-bangladeshs-jamaat-e-islami?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 10:00:34 +0000",
+            "fetched": "2026-12-02T14:30:23+03:30"
+        }
+    ]
+}

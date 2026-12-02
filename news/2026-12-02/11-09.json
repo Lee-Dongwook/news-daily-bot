@@ -1,0 +1,65 @@
+{
+    "update_time": "2026-12-02T11:09:06+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 6,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+            "description": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
+            "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 06:25:36 GMT",
+            "fetched": "2026-12-02T11:09:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
+            "description": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
+            "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 21:40:26 GMT",
+            "fetched": "2026-12-02T11:09:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Katie Razzall: U-turn by Channel 4 leaves fate of Edwards documentary in doubt",
+            "description": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
+            "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 03:24:20 GMT",
+            "fetched": "2026-12-02T11:09:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Everyone can break the Middle East, but who can rebuild it?",
+            "description": "The forces that broke the old regional order are also preventing a new one from emerging.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 07:07:44 +0000",
+            "fetched": "2026-12-02T11:09:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
+            "description": "A joint committee will oversee the implementation of the agreement and follow up on the unresolved issues.",
+            "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 06:51:07 +0000",
+            "fetched": "2026-12-02T11:09:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli forces launch operation targeting six illegal West Bank settlements",
+            "description": "The operation targeting &#039;flashpoints of violence&#039; comes a day after Israeli settlers attacked two Christian churches.",
+            "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 06:28:31 +0000",
+            "fetched": "2026-12-02T11:09:06+03:30"
+        }
+    ]
+}

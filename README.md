@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-03 13:26:47
+**Last Update:** 2026-12-03 17:07:36
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anatomy of an AI Kill Chain
+### 1. Stop It. Just Stop It
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://ai-killchain.airwars.org">https://ai-killchain.airwars.org</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50742477">https://news.ycombinator.com/item?id=50742477</a></p>
-<p>Points: 47</p>
-<p># Comments: 15</p>
+<p>Article URL: <a href="https://www.science.org/content/blog-post/stop-it-just-stop-it">https://www.science.org/content/blog-post/stop-it-just-stop-it</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50744748">https://news.ycombinator.com/item?id=50744748</a></p>
+<p>Points: 172</p>
+<p># Comments: 51</p>
 
-🔗 **Read more:** [https://ai-killchain.airwars.org](https://ai-killchain.airwars.org)
+🔗 **Read more:** [https://www.science.org/content/blog-post/stop-it-just-stop-it](https://www.science.org/content/blog-post/stop-it-just-stop-it)
 
 ---
 
-### 2. Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios
+### 2. Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/welcome-to-the-sunny-side/misa77/tree/main">https://github.com/welcome-to-the-sunny-side/misa77/tree/main</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50742379">https://news.ycombinator.com/item?id=50742379</a></p>
-<p>Points: 9</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://github.com/hyscaler/HyScribe">https://github.com/hyscaler/HyScribe</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50744619">https://news.ycombinator.com/item?id=50744619</a></p>
+<p>Points: 19</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://github.com/welcome-to-the-sunny-side/misa77/tree/main](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
+🔗 **Read more:** [https://github.com/hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)
 
 ---
 
-### 3. Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again
+### 3. Cloudflare will be fully post-quantum in 2027
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://jiga.io/about-us/">https://jiga.io/about-us/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50741799">https://news.ycombinator.com/item?id=50741799</a></p>
-<p>Points: 0</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://blog.cloudflare.com/project-quantum-leap/">https://blog.cloudflare.com/project-quantum-leap/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50744609">https://news.ycombinator.com/item?id=50744609</a></p>
+<p>Points: 153</p>
+<p># Comments: 101</p>
 
-🔗 **Read more:** [https://jiga.io/about-us/](https://jiga.io/about-us/)
+🔗 **Read more:** [https://blog.cloudflare.com/project-quantum-leap/](https://blog.cloudflare.com/project-quantum-leap/)
 
 ---
 
@@ -65,13 +65,26 @@
 **Category:** world
 
 **Description:**
-OpenAI, Anthropic, Microsoft and Google are among a group of tech giants  calling for organisations to strengthen encryption standards.
+Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Duke and Duchess of Sussex denied extra police protection
+### 5. 'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Duke and Duchess of Sussex denied extra police protection
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ A government spokesperson said it could not comment on individual security cases
 
 ---
 
-### 6. Prince Harry's bid for publicly funded security in UK rejected
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-A spokesperson for the Sussexes says Prince Harry "wants what every husband and father needs - to know that his wife and children are safe."
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Five-year-old boy drowns in Gaza as winter storm floods worsen
+### 7. Four killed in Russian attack on Kyiv shopping centre
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Thousands of tents have been flooded, forcing families to flee their shelters as harsh weather continues.
+Missile hits roof of a shopping centre in Obolon in northern Kyiv after days of deadly Russian attacks on the capital.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss)
 
 ---
 
-### 8. Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake
+### 8. UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Jensen Huang faces Senate questioning over China chip sales, US national security and the AI race.
+UNRWA’s acting commissioner-general Christian Saunders says there was strong reason to believe they would be targeted.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss)
 
 ---
 
-### 9. Is the US economy too dependent on AI?
+### 9. Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Jensen Huang’s return to Nvidia sent shares soaring and exposed how much US growth now relies on the AI investment boom.
+Bennett&#039;s veto leaves Eisenkot with shrinking options to unseat Netanyahu
 
-🔗 **Read more:** [https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai?traffic_source=rss](https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss)
 
 ---
 

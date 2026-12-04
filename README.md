@@ -1,64 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-04 20:12:26
+**Last Update:** 2026-12-04 21:41:37
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Did AI rediscover a cryptographic attack NSA had known since 2015?
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://an.dywa.ng/ecc.html">https://an.dywa.ng/ecc.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50762585">https://news.ycombinator.com/item?id=50762585</a></p>
-<p>Points: 29</p>
-<p># Comments: 3</p>
-
-🔗 **Read more:** [https://an.dywa.ng/ecc.html](https://an.dywa.ng/ecc.html)
-
----
-
-### 2. HN Jobs Trends
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://hnjobs.mathieularose.com/">https://hnjobs.mathieularose.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50762554">https://news.ycombinator.com/item?id=50762554</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://hnjobs.mathieularose.com/](https://hnjobs.mathieularose.com/)
-
----
-
-### 3. CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://cleanyour.tv">https://cleanyour.tv</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50762368">https://news.ycombinator.com/item?id=50762368</a></p>
-<p>Points: 20</p>
-<p># Comments: 6</p>
-
-🔗 **Read more:** [https://cleanyour.tv](https://cleanyour.tv)
-
----
-
-### 4. Man jailed for murdering woman, 24, in attack copying Dexter TV show
+### 1. Man jailed for murdering woman, 24, in attack copying Dexter TV show
 
 **Source:** BBC
 
@@ -71,7 +23,7 @@ Benjamin Day is handed a life sentence for the "horrific, premeditated" murder o
 
 ---
 
-### 5. 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
+### 2. 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
 
 **Source:** BBC
 
@@ -84,7 +36,7 @@ Benjamin Day was obsessed with the US drama and smirked when police linked his c
 
 ---
 
-### 6. Five killed in explosion at Russian nuclear centre, officials say
+### 3. Five killed in explosion at Russian nuclear centre, officials say
 
 **Source:** BBC
 
@@ -97,46 +49,46 @@ Emergency officials say there is "no threat" after the incident at the nuclear w
 
 ---
 
-### 7. ‘Nobody cared about him’: Trump hedges on signing new Epstein files bill
+### 4. Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.
+Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss)
 
 ---
 
-### 8. Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions
+### 5. Israeli army kills at least four people near southern Syria buffer zone
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Yashar leader Gadi Eisenkot hints he&#039;s close to forming a gov&#039;t without Netanyahu, says he&#039;ll have &#039;good news&#039; in days.
+Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss)
 
 ---
 
-### 9. Trump defends Jensen Huang after Senate grilling
+### 6. Jet drops leaflets over Havana that call for free elections in Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Donald Trump praised Nvidia CEO Jensen Huang, calling him the &quot;Babe Ruth&quot; of the chip industry.
+President Miguel Diaz-Canal decried the incident as &#039;escalating aggression against Cuba&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone Xavier
+### 7. Tropical Cyclone Xavier
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Severe Storms
 
 ---
 
-### 11. Tropical Cyclone Bertrand
+### 8. Tropical Cyclone Bertrand
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Severe Storms
 
 ---
 
-### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+### 9. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
 
 **Source:** NASA
 

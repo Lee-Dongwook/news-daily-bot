@@ -1,142 +1,168 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-04 12:09:30
+**Last Update:** 2026-12-04 20:12:26
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Intellectual Debt After Generative AI
+### 1. Did AI rediscover a cryptographic attack NSA had known since 2015?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">https://www.noemamag.com/intellectual-debt-after-generative-ai/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50757517">https://news.ycombinator.com/item?id=50757517</a></p>
-<p>Points: 41</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://an.dywa.ng/ecc.html">https://an.dywa.ng/ecc.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50762585">https://news.ycombinator.com/item?id=50762585</a></p>
+<p>Points: 29</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://www.noemamag.com/intellectual-debt-after-generative-ai/](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
+🔗 **Read more:** [https://an.dywa.ng/ecc.html](https://an.dywa.ng/ecc.html)
 
 ---
 
-### 2. Future of Software Is Open Source
+### 2. HN Jobs Trends
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://bexx.io/post/future-of-software-is-open-source/">https://bexx.io/post/future-of-software-is-open-source/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50757204">https://news.ycombinator.com/item?id=50757204</a></p>
-<p>Points: 24</p>
-<p># Comments: 10</p>
+<p>Article URL: <a href="https://hnjobs.mathieularose.com/">https://hnjobs.mathieularose.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50762554">https://news.ycombinator.com/item?id=50762554</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://bexx.io/post/future-of-software-is-open-source/](https://bexx.io/post/future-of-software-is-open-source/)
+🔗 **Read more:** [https://hnjobs.mathieularose.com/](https://hnjobs.mathieularose.com/)
 
 ---
 
-### 3. Keeping HTTPS Connections Safe in Chrome
+### 3. CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">https://blog.google/security/keeping-https-connections-safe-in-chrome/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50756729">https://news.ycombinator.com/item?id=50756729</a></p>
-<p>Points: 165</p>
-<p># Comments: 85</p>
+<p>Article URL: <a href="https://cleanyour.tv">https://cleanyour.tv</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50762368">https://news.ycombinator.com/item?id=50762368</a></p>
+<p>Points: 20</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://blog.google/security/keeping-https-connections-safe-in-chrome/](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+🔗 **Read more:** [https://cleanyour.tv](https://cleanyour.tv)
 
 ---
 
-### 4. US 'concerned' by reported plans to extend BBC licence fee to streaming platforms
+### 4. Man jailed for murdering woman, 24, in attack copying Dexter TV show
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.
+Benjamin Day is handed a life sentence for the "horrific, premeditated" murder of Maria Saceanu.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop
+### 5. 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.
+Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: Packages stolen from doorways tracked by BBC
+### 6. Five killed in explosion at Russian nuclear centre, officials say
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Most investigations into doorstep crimes are closed without an identified suspect, police figures suggest.
+Emergency officials say there is "no threat" after the incident at the nuclear weapons development and research facility.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. David Beckham backs Mauricio Pochettino to revive Manchester United
+### 7. ‘Nobody cared about him’: Trump hedges on signing new Epstein files bill
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Former Man United star David Beckham backs ex-USA coach Mauricio Pochettino to flip the fortunes of Premier League club.
+The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss)
 
 ---
 
-### 8. Global number of billionaires passes 3,000 for first time, Swiss bank finds
+### 8. Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-World&#039;s billionaires command nearly&nbsp;$20 trillion&nbsp;between them,&nbsp;according to annual wealth report by UBS.
+Yashar leader Gadi Eisenkot hints he&#039;s close to forming a gov&#039;t without Netanyahu, says he&#039;ll have &#039;good news&#039; in days.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss)
 
 ---
 
-### 9. Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder
+### 9. Trump defends Jensen Huang after Senate grilling
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Prosecutors say the model was embroiled in a financial dispute with the trio before they killed and dismembered her.
+US President Donald Trump praised Nvidia CEO Jensen Huang, calling him the &quot;Babe Ruth&quot; of the chip industry.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss)
 
 ---
 
-### 10. Wildfire Dugger, Cleburne, Alabama
+### 10. Tropical Cyclone Xavier
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868)
+
+---
+
+### 11. Tropical Cyclone Bertrand
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
+
+---
+
+### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
 
 **Source:** NASA
 
@@ -145,33 +171,7 @@ Prosecutors say the model was embroiled in a financial dispute with the trio bef
 **Description:**
 Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791)
-
----
-
-### 11. Wildfire Bagley, Lafayette, Mississippi
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792)
-
----
-
-### 12. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866)
 
 ---
 

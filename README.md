@@ -1,16 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-04 21:41:37
+**Last Update:** 2026-12-05 03:10:05
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, NASA, BBC
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Man jailed for murdering woman, 24, in attack copying Dexter TV show
+### 1. How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767789">https://news.ycombinator.com/item?id=50767789</a></p>
+<p>Points: 34</p>
+<p># Comments: 11</p>
+
+🔗 **Read more:** [https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
+
+---
+
+### 2. Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645">https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767641">https://news.ycombinator.com/item?id=50767641</a></p>
+<p>Points: 27</p>
+<p># Comments: 6</p>
+
+🔗 **Read more:** [https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
+
+---
+
+### 3. Post-Quantum GitHub SSH
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://bauer.codes/post/2026/12/post-quantum-github-ssh/">https://bauer.codes/post/2026/12/post-quantum-github-ssh/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767154">https://news.ycombinator.com/item?id=50767154</a></p>
+<p>Points: 16</p>
+<p># Comments: 7</p>
+
+🔗 **Read more:** [https://bauer.codes/post/2026/12/post-quantum-github-ssh/](https://bauer.codes/post/2026/12/post-quantum-github-ssh/)
+
+---
+
+### 4. Man jailed for murdering woman, 24, in attack copying Dexter TV show
 
 **Source:** BBC
 
@@ -23,7 +71,7 @@ Benjamin Day is handed a life sentence for the "horrific, premeditated" murder o
 
 ---
 
-### 2. 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
+### 5. 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
 
 **Source:** BBC
 
@@ -36,7 +84,7 @@ Benjamin Day was obsessed with the US drama and smirked when police linked his c
 
 ---
 
-### 3. Five killed in explosion at Russian nuclear centre, officials say
+### 6. Five killed in explosion at Russian nuclear centre, officials say
 
 **Source:** BBC
 
@@ -49,46 +97,46 @@ Emergency officials say there is "no threat" after the incident at the nuclear w
 
 ---
 
-### 4. Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’
+### 7. Four children among 23 migrants found dead after boat sinks off Tunisia
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.
+The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss)
 
 ---
 
-### 5. Israeli army kills at least four people near southern Syria buffer zone
+### 8. How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.
+How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss)
 
 ---
 
-### 6. Jet drops leaflets over Havana that call for free elections in Cuba
+### 9. Ex-Trump adviser John Bolton sentenced to six months in prison
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-President Miguel Diaz-Canal decried the incident as &#039;escalating aggression against Cuba&#039;.
+Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss)
 
 ---
 
-### 7. Tropical Cyclone Xavier
+### 10. Tropical Cyclone Xavier
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Severe Storms
 
 ---
 
-### 8. Tropical Cyclone Bertrand
+### 11. Tropical Cyclone Bertrand
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Severe Storms
 
 ---
 
-### 9. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
 
 **Source:** NASA
 

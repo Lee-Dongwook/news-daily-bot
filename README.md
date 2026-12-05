@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-05 10:16:02
+**Last Update:** 2026-12-05 12:49:46
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** BBC, Hacker News, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Pipedream Cybersecurity Incident
+### 1. Google Play Integrity locks out alternative operating systems
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770970">https://news.ycombinator.com/item?id=50770970</a></p>
+<p>Points: 68</p>
+<p># Comments: 12</p>
+
+🔗 **Read more:** [https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
+
+---
+
+### 2. NSA, NIST, and post-quantum cryptography
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://blog.cr.yp.to/20220805-nsa.html">https://blog.cr.yp.to/20220805-nsa.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770896">https://news.ycombinator.com/item?id=50770896</a></p>
+<p>Points: 35</p>
+<p># Comments: 5</p>
+
+🔗 **Read more:** [https://blog.cr.yp.to/20220805-nsa.html](https://blog.cr.yp.to/20220805-nsa.html)
+
+---
+
+### 3. Pipedream Cybersecurity Incident
 
 **Source:** Hacker News
 
@@ -19,46 +51,14 @@
 **Description:**
 <p>Article URL: <a href="https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770684">https://news.ycombinator.com/item?id=50770684</a></p>
-<p>Points: 6</p>
-<p># Comments: 1</p>
+<p>Points: 18</p>
+<p># Comments: 2</p>
 
 🔗 **Read more:** [https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
 
 ---
 
-### 2. BetterSPICE is a free, open-source SPICE circuit simulator
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://bspicesim.com/">https://bspicesim.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770393">https://news.ycombinator.com/item?id=50770393</a></p>
-<p>Points: 34</p>
-<p># Comments: 8</p>
-
-🔗 **Read more:** [https://bspicesim.com/](https://bspicesim.com/)
-
----
-
-### 3. What broke when I enabled PQC for Git and SSH
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f">https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770294">https://news.ycombinator.com/item?id=50770294</a></p>
-<p>Points: 42</p>
-<p># Comments: 9</p>
-
-🔗 **Read more:** [https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
-
----
-
-### 4. Regulate AI worldwide or risk extinction, Anthropic investor warns
+### 4. Keep AI under human control or risk extinction, Anthropic investor warns
 
 **Source:** BBC
 
@@ -97,42 +97,42 @@ Newly released transcripts show that the Nvidia boss said "I don't recall" 138 t
 
 ---
 
-### 7. Why Europe is struggling to contain the rise of the far right
+### 7. In Yemen’s besieged Taiz, war forces children to learn from home
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Spain’s election exposes the dangers of mainstream parties accommodating the far right and adopting its positions.
+More than half a million students face disruption to their education as war forces schools in Taiz to close.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss](https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss)
 
 ---
 
-### 8. Two people killed and at least 11 wounded in Russian missile attack on Kyiv
+### 8. Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.
+Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss)
 
 ---
 
-### 9. Trump mocks California county, renames forest after John Wayne
+### 9. Baloch separatists take hostages from Reko Diq copper mine in Pakistan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Donald Trump signed executive orders to rename California landmarks after John Wayne.
+: At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss)
 
 ---
 

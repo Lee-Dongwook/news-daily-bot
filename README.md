@@ -1,139 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-05 04:37:38
+**Last Update:** 2026-12-05 10:16:02
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519
+### 1. Pipedream Cybersecurity Incident
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767789">https://news.ycombinator.com/item?id=50767789</a></p>
-<p>Points: 78</p>
-<p># Comments: 34</p>
+<p>Article URL: <a href="https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770684">https://news.ycombinator.com/item?id=50770684</a></p>
+<p>Points: 6</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
+🔗 **Read more:** [https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
 
 ---
 
-### 2. Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls
+### 2. BetterSPICE is a free, open-source SPICE circuit simulator
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645">https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767641">https://news.ycombinator.com/item?id=50767641</a></p>
-<p>Points: 75</p>
-<p># Comments: 30</p>
+<p>Article URL: <a href="https://bspicesim.com/">https://bspicesim.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770393">https://news.ycombinator.com/item?id=50770393</a></p>
+<p>Points: 34</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
+🔗 **Read more:** [https://bspicesim.com/](https://bspicesim.com/)
 
 ---
 
-### 3. OpenAI's matrix multiplication paper solved a harder problem in computer science
+### 3. What broke when I enabled PQC for Git and SSH
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p><a href="https://archive.ph/vNsW4" rel="nofollow">https://archive.ph/vNsW4</a></p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767519">https://news.ycombinator.com/item?id=50767519</a></p>
-<p>Points: 16</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f">https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770294">https://news.ycombinator.com/item?id=50770294</a></p>
+<p>Points: 42</p>
+<p># Comments: 9</p>
 
-🔗 **Read more:** [https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)
+🔗 **Read more:** [https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
 
 ---
 
-### 4. Man jailed for murdering woman, 24, in attack copying Dexter TV show
+### 4. Regulate AI worldwide or risk extinction, Anthropic investor warns
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Benjamin Day is handed a life sentence for the "horrific, premeditated" murder of Maria Saceanu.
+Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Five killed in explosion at Russian nuclear centre, officials say
+### 5. Heart surgeon linked to seven patient deaths sacked by NHS
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Emergency officials say there is "no threat" after the incident at the nuclear weapons development and research facility.
+Karen Booth carried out operations she was not skilled enough to perform, an investigation found.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: What we know about deadly accident at nuclear research centre in Sarov
+### 6. Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.
+Newly released transcripts show that the Nvidia boss said "I don't recall" 138 times and "I do not know" 122 times during nearly 12 hours of testimony.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Iran war live: US Air Force F-16 crashes near Strait of Hormuz
+### 7. Why Europe is struggling to contain the rise of the far right
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.
+Spain’s election exposes the dangers of mainstream parties accommodating the far right and adopting its positions.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss)
 
 ---
 
-### 8. Palestinian dies of medical neglect in Israeli prison, rights groups say
+### 8. Two people killed and at least 11 wounded in Russian missile attack on Kyiv
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.
+The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss)
 
 ---
 
-### 9. Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish
+### 9. Trump mocks California county, renames forest after John Wayne
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops
+US President Donald Trump signed executive orders to rename California landmarks after John Wayne.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss)
 
 ---
 

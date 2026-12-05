@@ -1,16 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-05 21:44:46
+**Last Update:** 2026-12-06 02:26:35
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, NASA, BBC
+**Sources:** Hacker News, BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+### 1. Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://d20bench.com">https://d20bench.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778122">https://news.ycombinator.com/item?id=50778122</a></p>
+<p>Points: 5</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://d20bench.com](https://d20bench.com)
+
+---
+
+### 2. RSS Still Works
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://toolbox.rss.here.now/">https://toolbox.rss.here.now/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778105">https://news.ycombinator.com/item?id=50778105</a></p>
+<p>Points: 125</p>
+<p># Comments: 42</p>
+
+🔗 **Read more:** [https://toolbox.rss.here.now/](https://toolbox.rss.here.now/)
+
+---
+
+### 3. Royal Society Publishing Photography Competition Finalists 2026
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/">https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778103">https://news.ycombinator.com/item?id=50778103</a></p>
+<p>Points: 19</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/](https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/)
+
+---
+
+### 4. US military executes Fort Hood attacker by firing squad
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
 
 **Source:** BBC
 
@@ -23,72 +84,59 @@ In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "wo
 
 ---
 
-### 2. Keep AI under human control or risk extinction, Anthropic investor warns
+### 6. OpenAI and Anthropic say their discovery prompted US encryption warning
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".
+The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 3. Man Utd game goes ahead after fan protest blocked team bus
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.
-
-🔗 **Read more:** [https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Hezbollah chief vows political campaign to defend group’s ‘existence’
+### 7. How Google Maps is failing Palestinians
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.
+Al Jazeera&#039;s Leila Warah explains how Google&#039;s mapping system is helping normalise Israel&#039;s occupation.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss)
 
 ---
 
-### 5. Polls close in The Gambia as Adama Barrow seeks third term
+### 8. As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Economic hardship and stalled democratic reforms weigh on voters.
+At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss)
 
 ---
 
-### 6. Stones thrown at Venezuelan opposition leader Machado’s convoy
+### 9. Who is Mike Waltz, Donald Trump’s new White House press secretary?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The incident marks the first reported threat against the country&#039;s opposition since Machado&#039;s return in October.
+The US ambassador to the UN takes on a new role as the public face of the Trump administration.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss)
 
 ---
 
-### 7. Tropical Cyclone Xavier
+### 10. Tropical Cyclone Xavier
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Severe Storms
 
 ---
 
-### 8. Tropical Cyclone Bertrand
+### 11. Tropical Cyclone Bertrand
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Severe Storms
 
 ---
 
-### 9. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
 
 **Source:** NASA
 

@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-06T02:26:35+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+            "description": "<p>Article URL: <a href=\"https://d20bench.com\">https://d20bench.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778122\">https://news.ycombinator.com/item?id=50778122</a></p>\n<p>Points: 5</p>\n<p># Comments: 1</p>",
+            "url": "https://d20bench.com",
+            "published": "Sat, 05 Dec 2026 21:38:56 +0000",
+            "fetched": "2026-12-06T02:26:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "RSS Still Works",
+            "description": "<p>Article URL: <a href=\"https://toolbox.rss.here.now/\">https://toolbox.rss.here.now/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778105\">https://news.ycombinator.com/item?id=50778105</a></p>\n<p>Points: 125</p>\n<p># Comments: 42</p>",
+            "url": "https://toolbox.rss.here.now/",
+            "published": "Sat, 05 Dec 2026 21:37:19 +0000",
+            "fetched": "2026-12-06T02:26:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Royal Society Publishing Photography Competition Finalists 2026",
+            "description": "<p>Article URL: <a href=\"https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/\">https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778103\">https://news.ycombinator.com/item?id=50778103</a></p>\n<p>Points: 19</p>\n<p># Comments: 0</p>",
+            "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+            "published": "Sat, 05 Dec 2026 21:37:08 +0000",
+            "fetched": "2026-12-06T02:26:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US military executes Fort Hood attacker by firing squad",
+            "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+            "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+            "fetched": "2026-12-06T02:26:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+            "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+            "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 12:57:42 GMT",
+            "fetched": "2026-12-06T02:26:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+            "description": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+            "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 20:56:26 GMT",
+            "fetched": "2026-12-06T02:26:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How Google Maps is failing Palestinians",
+            "description": "Al Jazeera&#039;s Leila Warah explains how Google&#039;s mapping system is helping normalise Israel&#039;s occupation.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 22:38:26 +0000",
+            "fetched": "2026-12-06T02:26:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+            "description": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
+            "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 22:16:18 +0000",
+            "fetched": "2026-12-06T02:26:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+            "description": "The US ambassador to the UN takes on a new role as the public face of the Trump administration.",
+            "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 21:46:35 +0000",
+            "fetched": "2026-12-06T02:26:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-06T02:26:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-06T02:26:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-06T02:26:35+03:30"
+        }
+    ]
+}

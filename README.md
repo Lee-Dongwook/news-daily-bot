@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-05 03:10:05
+**Last Update:** 2026-12-05 04:37:38
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767789">https://news.ycombinator.com/item?id=50767789</a></p>
-<p>Points: 34</p>
-<p># Comments: 11</p>
+<p>Points: 78</p>
+<p># Comments: 34</p>
 
 🔗 **Read more:** [https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
 
@@ -35,26 +35,27 @@
 **Description:**
 <p>Article URL: <a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645">https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767641">https://news.ycombinator.com/item?id=50767641</a></p>
-<p>Points: 27</p>
-<p># Comments: 6</p>
+<p>Points: 75</p>
+<p># Comments: 30</p>
 
 🔗 **Read more:** [https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
 
 ---
 
-### 3. Post-Quantum GitHub SSH
+### 3. OpenAI's matrix multiplication paper solved a harder problem in computer science
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://bauer.codes/post/2026/12/post-quantum-github-ssh/">https://bauer.codes/post/2026/12/post-quantum-github-ssh/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767154">https://news.ycombinator.com/item?id=50767154</a></p>
+<p><a href="https://archive.ph/vNsW4" rel="nofollow">https://archive.ph/vNsW4</a></p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767519">https://news.ycombinator.com/item?id=50767519</a></p>
 <p>Points: 16</p>
-<p># Comments: 7</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://bauer.codes/post/2026/12/post-quantum-github-ssh/](https://bauer.codes/post/2026/12/post-quantum-github-ssh/)
+🔗 **Read more:** [https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)
 
 ---
 
@@ -71,20 +72,7 @@ Benjamin Day is handed a life sentence for the "horrific, premeditated" murder o
 
 ---
 
-### 5. 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Five killed in explosion at Russian nuclear centre, officials say
+### 5. Five killed in explosion at Russian nuclear centre, officials say
 
 **Source:** BBC
 
@@ -97,42 +85,55 @@ Emergency officials say there is "no threat" after the incident at the nuclear w
 
 ---
 
-### 7. Four children among 23 migrants found dead after boat sinks off Tunisia
+### 6. Watch: What we know about deadly accident at nuclear research centre in Sarov
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.
+Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’
+### 7. Iran war live: US Air Force F-16 crashes near Strait of Hormuz
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’
+A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss)
 
 ---
 
-### 9. Ex-Trump adviser John Bolton sentenced to six months in prison
+### 8. Palestinian dies of medical neglect in Israeli prison, rights groups say
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.
+Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss)
+
+---
+
+### 9. Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss)
 
 ---
 

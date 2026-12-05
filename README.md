@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-05 12:49:46
+**Last Update:** 2026-12-05 19:41:03
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera, NASA
+**Sources:** NASA, BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Google Play Integrity locks out alternative operating systems
+### 1. Exercise may increase muscle size primarily by reducing protein breakdown
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770970">https://news.ycombinator.com/item?id=50770970</a></p>
-<p>Points: 68</p>
-<p># Comments: 12</p>
+<p>Article URL: <a href="https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1">https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50773964">https://news.ycombinator.com/item?id=50773964</a></p>
+<p>Points: 16</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
+🔗 **Read more:** [https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1](https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1)
 
 ---
 
-### 2. NSA, NIST, and post-quantum cryptography
+### 2. Claude refuses to share information on Dario Amodei's wife
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.cr.yp.to/20220805-nsa.html">https://blog.cr.yp.to/20220805-nsa.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770896">https://news.ycombinator.com/item?id=50770896</a></p>
-<p>Points: 35</p>
-<p># Comments: 5</p>
+<p>Article URL: <a href="https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/">https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50773686">https://news.ycombinator.com/item?id=50773686</a></p>
+<p>Points: 79</p>
+<p># Comments: 34</p>
 
-🔗 **Read more:** [https://blog.cr.yp.to/20220805-nsa.html](https://blog.cr.yp.to/20220805-nsa.html)
+🔗 **Read more:** [https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/](https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/)
 
 ---
 
-### 3. Pipedream Cybersecurity Incident
+### 3. Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770684">https://news.ycombinator.com/item?id=50770684</a></p>
-<p>Points: 18</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/">https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50773634">https://news.ycombinator.com/item?id=50773634</a></p>
+<p>Points: 10</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
+🔗 **Read more:** [https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/](https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/)
 
 ---
 
-### 4. Keep AI under human control or risk extinction, Anthropic investor warns
+### 4. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "world of unpeace" that is "complex, contested" and "on an escalatory path".
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Keep AI under human control or risk extinction, Anthropic investor warns
 
 **Source:** BBC
 
@@ -71,7 +84,7 @@ Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical In
 
 ---
 
-### 5. Heart surgeon linked to seven patient deaths sacked by NHS
+### 6. Heart surgeon linked to seven patient deaths sacked by NHS
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ Karen Booth carried out operations she was not skilled enough to perform, an inv
 
 ---
 
-### 6. Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Newly released transcripts show that the Nvidia boss said "I don't recall" 138 times and "I do not know" 122 times during nearly 12 hours of testimony.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. In Yemen’s besieged Taiz, war forces children to learn from home
+### 7. Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-More than half a million students face disruption to their education as war forces schools in Taiz to close.
+Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss](https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss)
 
 ---
 
-### 8. Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn
+### 8. Iran’s Araghchi says US war goals have failed, urges negotiated solution
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.
+Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss)
 
 ---
 
-### 9. Baloch separatists take hostages from Reko Diq copper mine in Pakistan
+### 9. Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-: At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan.
+Moises Caicedo, Emmanuel Emegha and Estevao Willian net for Blues in Premier League, but Reds&#039; Bradley Barcola sent off.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss)
 
 ---
 

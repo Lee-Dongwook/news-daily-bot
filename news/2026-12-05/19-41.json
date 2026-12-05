@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-05T19:41:03+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+            "description": "<p>Article URL: <a href=\"https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1\">https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773964\">https://news.ycombinator.com/item?id=50773964</a></p>\n<p>Points: 16</p>\n<p># Comments: 0</p>",
+            "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+            "published": "Sat, 05 Dec 2026 14:34:08 +0000",
+            "fetched": "2026-12-05T19:41:03+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Claude refuses to share information on Dario Amodei's wife",
+            "description": "<p>Article URL: <a href=\"https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/\">https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773686\">https://news.ycombinator.com/item?id=50773686</a></p>\n<p>Points: 79</p>\n<p># Comments: 34</p>",
+            "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+            "published": "Sat, 05 Dec 2026 14:04:26 +0000",
+            "fetched": "2026-12-05T19:41:03+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+            "description": "<p>Article URL: <a href=\"https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/\">https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773634\">https://news.ycombinator.com/item?id=50773634</a></p>\n<p>Points: 10</p>\n<p># Comments: 0</p>",
+            "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+            "published": "Sat, 05 Dec 2026 14:00:02 +0000",
+            "fetched": "2026-12-05T19:41:03+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+            "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+            "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 12:57:42 GMT",
+            "fetched": "2026-12-05T19:41:03+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+            "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 10:59:40 GMT",
+            "fetched": "2026-12-05T19:41:03+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+            "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+            "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 08:53:14 GMT",
+            "fetched": "2026-12-05T19:41:03+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+            "description": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 15:33:49 +0000",
+            "fetched": "2026-12-05T19:41:03+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+            "description": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.",
+            "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 15:20:01 +0000",
+            "fetched": "2026-12-05T19:41:03+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
+            "description": "Moises Caicedo, Emmanuel Emegha and Estevao Willian net for Blues in Premier League, but Reds&#039; Bradley Barcola sent off.",
+            "url": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 15:19:25 +0000",
+            "fetched": "2026-12-05T19:41:03+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-05T19:41:03+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-05T19:41:03+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-05T19:41:03+03:30"
+        }
+    ]
+}

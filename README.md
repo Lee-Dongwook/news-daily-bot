@@ -1,64 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-05 19:41:03
+**Last Update:** 2026-12-05 21:44:46
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Exercise may increase muscle size primarily by reducing protein breakdown
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1">https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50773964">https://news.ycombinator.com/item?id=50773964</a></p>
-<p>Points: 16</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1](https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1)
-
----
-
-### 2. Claude refuses to share information on Dario Amodei's wife
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/">https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50773686">https://news.ycombinator.com/item?id=50773686</a></p>
-<p>Points: 79</p>
-<p># Comments: 34</p>
-
-🔗 **Read more:** [https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/](https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/)
-
----
-
-### 3. Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/">https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50773634">https://news.ycombinator.com/item?id=50773634</a></p>
-<p>Points: 10</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/](https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/)
-
----
-
-### 4. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+### 1. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
 
 **Source:** BBC
 
@@ -71,7 +23,7 @@ In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "wo
 
 ---
 
-### 5. Keep AI under human control or risk extinction, Anthropic investor warns
+### 2. Keep AI under human control or risk extinction, Anthropic investor warns
 
 **Source:** BBC
 
@@ -84,59 +36,59 @@ Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical In
 
 ---
 
-### 6. Heart surgeon linked to seven patient deaths sacked by NHS
+### 3. Man Utd game goes ahead after fan protest blocked team bus
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Karen Booth carried out operations she was not skilled enough to perform, an investigation found.
+Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum
+### 4. Hezbollah chief vows political campaign to defend group’s ‘existence’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.
+Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss)
 
 ---
 
-### 8. Iran’s Araghchi says US war goals have failed, urges negotiated solution
+### 5. Polls close in The Gambia as Adama Barrow seeks third term
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.
+Economic hardship and stalled democratic reforms weigh on voters.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss)
 
 ---
 
-### 9. Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds
+### 6. Stones thrown at Venezuelan opposition leader Machado’s convoy
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Moises Caicedo, Emmanuel Emegha and Estevao Willian net for Blues in Premier League, but Reds&#039; Bradley Barcola sent off.
+The incident marks the first reported threat against the country&#039;s opposition since Machado&#039;s return in October.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone Xavier
+### 7. Tropical Cyclone Xavier
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Severe Storms
 
 ---
 
-### 11. Tropical Cyclone Bertrand
+### 8. Tropical Cyclone Bertrand
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Severe Storms
 
 ---
 
-### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+### 9. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
 
 **Source:** NASA
 

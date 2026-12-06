@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 16:29:42
+**Last Update:** 2026-12-06 20:48:21
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)
+### 1. Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://bair.berkeley.edu/blog/2026/12/03/fcs2/">https://bair.berkeley.edu/blog/2026/12/03/fcs2/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50782250">https://news.ycombinator.com/item?id=50782250</a></p>
-<p>Points: 8</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://artie.com/careers">https://artie.com/careers</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50785408">https://news.ycombinator.com/item?id=50785408</a></p>
+<p>Points: 0</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://bair.berkeley.edu/blog/2026/12/03/fcs2/](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)
+🔗 **Read more:** [https://artie.com/careers](https://artie.com/careers)
 
 ---
 
-### 2. Intel confirms Hyper-Threading flaw in several CPUs
+### 2. Cracking the cryptogram in a Zürich law firm's window
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781892">https://news.ycombinator.com/item?id=50781892</a></p>
-<p>Points: 145</p>
-<p># Comments: 64</p>
+<p>Article URL: <a href="https://www.dogatekin.com/blog/zurich-cryptogram/">https://www.dogatekin.com/blog/zurich-cryptogram/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50785014">https://news.ycombinator.com/item?id=50785014</a></p>
+<p>Points: 41</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
+🔗 **Read more:** [https://www.dogatekin.com/blog/zurich-cryptogram/](https://www.dogatekin.com/blog/zurich-cryptogram/)
 
 ---
 
-### 3. Minisign 2 Is Here
+### 3. Tencent solves 65 unsolved math problems with open-weight models and traces
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://00f.net/2026/12/04/minisign2/">https://00f.net/2026/12/04/minisign2/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781605">https://news.ycombinator.com/item?id=50781605</a></p>
-<p>Points: 104</p>
-<p># Comments: 10</p>
+<p>Article URL: <a href="https://hy.tencent.ai/research/hymath?langVersion=en">https://hy.tencent.ai/research/hymath?langVersion=en</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50784883">https://news.ycombinator.com/item?id=50784883</a></p>
+<p>Points: 222</p>
+<p># Comments: 32</p>
 
-🔗 **Read more:** [https://00f.net/2026/12/04/minisign2/](https://00f.net/2026/12/04/minisign2/)
+🔗 **Read more:** [https://hy.tencent.ai/research/hymath?langVersion=en](https://hy.tencent.ai/research/hymath?langVersion=en)
 
 ---
 
@@ -84,55 +84,55 @@ Jonathan Reynolds says blocking progress in the sector would see the UK lose acc
 
 ---
 
-### 6. Two British men freed after 18 years in Dubai prison
+### 6. Police probe part of Lucy Letby investigation
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.
+The Met Police are asked to look at one "specific aspect" of the original Lucy Letby investigation.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola
+### 7. US Senator Chuck Schumer announces his retirement in 2029
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.
+The Democrat from New York was elected as majority leader last week despite a challenge from the progressive wing.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss)
 
 ---
 
-### 8. Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?
+### 8. Commission says Manchester City officials misled inquiry into club finances
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Attacks near Oman&#039;s Khasab have surged since October, with Iranian craft reportedly hiding among smugglers&#039; speedboats.
+Premier League releases commission&#039;s full decision weeks after club found guilty of 114 breaches of financial rules.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss)
 
 ---
 
-### 9. New Yorkers demand justice after Chinese chef dies from subway attack
+### 9. Iran’s ski resort where you can hit the slopes before work
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-New Yorkers demand justice after Chinese chef dies from subway attack
+Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss)
 
 ---
 

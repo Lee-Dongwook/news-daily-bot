@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-06T07:16:41+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+            "description": "<p>Article URL: <a href=\"https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\">https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780294\">https://news.ycombinator.com/item?id=50780294</a></p>\n<p>Points: 8</p>\n<p># Comments: 0</p>",
+            "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+            "published": "Sun, 06 Dec 2026 02:30:00 +0000",
+            "fetched": "2026-12-06T07:16:41+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+            "description": "<p>Article URL: <a href=\"https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd\">https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780292\">https://news.ycombinator.com/item?id=50780292</a></p>\n<p>Points: 16</p>\n<p># Comments: 13</p>",
+            "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+            "published": "Sun, 06 Dec 2026 02:29:31 +0000",
+            "fetched": "2026-12-06T07:16:41+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+            "description": "<p>Article URL: <a href=\"https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\">https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780204\">https://news.ycombinator.com/item?id=50780204</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+            "published": "Sun, 06 Dec 2026 02:14:12 +0000",
+            "fetched": "2026-12-06T07:16:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US military executes Fort Hood attacker by firing squad",
+            "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+            "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+            "fetched": "2026-12-06T07:16:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+            "description": "Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.",
+            "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 02:39:16 GMT",
+            "fetched": "2026-12-06T07:16:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+            "description": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+            "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 01:04:36 GMT",
+            "fetched": "2026-12-06T07:16:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+            "description": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 02:51:02 +0000",
+            "fetched": "2026-12-06T07:16:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+            "description": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 02:28:16 +0000",
+            "fetched": "2026-12-06T07:16:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+            "description": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 02:19:56 +0000",
+            "fetched": "2026-12-06T07:16:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-06T07:16:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-06T07:16:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-06T07:16:41+03:30"
+        }
+    ]
+}

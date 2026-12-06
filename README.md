@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 03:50:11
+**Last Update:** 2026-12-06 07:16:41
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, BBC, Hacker News
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. "I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models
+### 1. Plato's Key-a rotation and a global scale let an LLM use other's representations
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778581">https://news.ycombinator.com/item?id=50778581</a></p>
-<p>Points: 7</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key">https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50780294">https://news.ycombinator.com/item?id=50780294</a></p>
+<p>Points: 8</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)
+🔗 **Read more:** [https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
 
 ---
 
-### 2. Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters
+### 2. NSF – Accelerated Bachelor's to PhD (AccelPhD)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://d20bench.com">https://d20bench.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778122">https://news.ycombinator.com/item?id=50778122</a></p>
-<p>Points: 9</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd">https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50780292">https://news.ycombinator.com/item?id=50780292</a></p>
+<p>Points: 16</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://d20bench.com](https://d20bench.com)
+🔗 **Read more:** [https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd](https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd)
 
 ---
 
-### 3. RSS Still Works
+### 3. Gaia unveils two-billion-star map of our galaxy and beyond
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://toolbox.rss.here.now/">https://toolbox.rss.here.now/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778105">https://news.ycombinator.com/item?id=50778105</a></p>
-<p>Points: 194</p>
-<p># Comments: 81</p>
+<p>Article URL: <a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond">https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50780204">https://news.ycombinator.com/item?id=50780204</a></p>
+<p>Points: 3</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://toolbox.rss.here.now/](https://toolbox.rss.here.now/)
+🔗 **Read more:** [https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)
 
 ---
 
@@ -71,68 +71,68 @@ The execution, the first carried out by the US military since 1961, had been the
 
 ---
 
-### 5. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+### 5. BBC speaks to journalist who witnessed Fort Hood firing squad execution
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "world of unpeace" that is "complex, contested" and "on an escalatory path".
+Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: What we know about attack on Pakistan mine
+### 6. Jensen Huang's Senate grilling may be just a preview for what big tech has coming
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.
+Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Full stop saves Palestine Action protester from ‘terrorism’ arrest
+### 7. Hegseth calls Fort Hood execution by firing squad ‘justice’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.
+US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss)
 
 ---
 
-### 8. Bethlehem Christmas tree lights up during troubled times
+### 8. Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.
+Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss)
 
 ---
 
-### 9. Five oil tankers catch fire in Strait of Hormuz, Iran says
+### 9. Grenade injures Lebanese security forces during Hezbollah protests
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-IRGC&#039;s naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes&#039;.
+More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss)
 
 ---
 

@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-07T00:42:56+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+            "description": "<p>Article URL: <a href=\"https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html\">https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50787563\">https://news.ycombinator.com/item?id=50787563</a></p>\n<p>Points: 8</p>\n<p># Comments: 0</p>",
+            "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+            "published": "Sun, 06 Dec 2026 20:48:15 +0000",
+            "fetched": "2026-12-07T00:42:56+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "NSA weighing restrictions on AI-powered cryptography work",
+            "description": "<p>Article URL: <a href=\"https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\">https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50787397\">https://news.ycombinator.com/item?id=50787397</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
+            "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+            "published": "Sun, 06 Dec 2026 20:29:13 +0000",
+            "fetched": "2026-12-07T00:42:56+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+            "description": "<p>Article URL: <a href=\"https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi\">https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50787332\">https://news.ycombinator.com/item?id=50787332</a></p>\n<p>Points: 50</p>\n<p># Comments: 11</p>",
+            "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+            "published": "Sun, 06 Dec 2026 20:21:36 +0000",
+            "fetched": "2026-12-07T00:42:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+            "description": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+            "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 18:46:09 GMT",
+            "fetched": "2026-12-07T00:42:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+            "description": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+            "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 15:00:43 GMT",
+            "fetched": "2026-12-07T00:42:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Business secretary warns against laws to slow AI development",
+            "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+            "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 14:43:37 GMT",
+            "fetched": "2026-12-07T00:42:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How Myanmar was finally held accountable for genocide",
+            "description": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
+            "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 20:25:29 +0000",
+            "fetched": "2026-12-07T00:42:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Houthi drone strikes iconic Riyadh tower",
+            "description": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 20:24:16 +0000",
+            "fetched": "2026-12-07T00:42:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+            "description": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 19:50:15 +0000",
+            "fetched": "2026-12-07T00:42:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-07T00:42:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-07T00:42:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-07T00:42:56+03:30"
+        }
+    ]
+}

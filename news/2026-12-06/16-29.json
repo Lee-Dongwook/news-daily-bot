@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-06T16:29:42+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
+            "description": "<p>Article URL: <a href=\"https://bair.berkeley.edu/blog/2026/12/03/fcs2/\">https://bair.berkeley.edu/blog/2026/12/03/fcs2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50782250\">https://news.ycombinator.com/item?id=50782250</a></p>\n<p>Points: 8</p>\n<p># Comments: 6</p>",
+            "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+            "published": "Sun, 06 Dec 2026 09:03:28 +0000",
+            "fetched": "2026-12-06T16:29:42+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+            "description": "<p>Article URL: <a href=\"https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m\">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781892\">https://news.ycombinator.com/item?id=50781892</a></p>\n<p>Points: 145</p>\n<p># Comments: 64</p>",
+            "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+            "published": "Sun, 06 Dec 2026 07:53:47 +0000",
+            "fetched": "2026-12-06T16:29:42+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Minisign 2 Is Here",
+            "description": "<p>Article URL: <a href=\"https://00f.net/2026/12/04/minisign2/\">https://00f.net/2026/12/04/minisign2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781605\">https://news.ycombinator.com/item?id=50781605</a></p>\n<p>Points: 104</p>\n<p># Comments: 10</p>",
+            "url": "https://00f.net/2026/12/04/minisign2/",
+            "published": "Sun, 06 Dec 2026 06:49:14 +0000",
+            "fetched": "2026-12-06T16:29:42+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+            "description": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+            "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 11:11:29 GMT",
+            "fetched": "2026-12-06T16:29:42+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Business secretary warns against laws to slow AI development",
+            "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+            "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 11:56:35 GMT",
+            "fetched": "2026-12-06T16:29:42+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Two British men freed after 18 years in Dubai prison",
+            "description": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+            "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 11:04:08 GMT",
+            "fetched": "2026-12-06T16:29:42+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+            "description": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 12:49:19 +0000",
+            "fetched": "2026-12-06T16:29:42+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+            "description": "Attacks near Oman&#039;s Khasab have surged since October, with Iranian craft reportedly hiding among smugglers&#039; speedboats.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 12:19:57 +0000",
+            "fetched": "2026-12-06T16:29:42+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
+            "description": "New Yorkers demand justice after Chinese chef dies from subway attack",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 11:50:04 +0000",
+            "fetched": "2026-12-06T16:29:42+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-06T16:29:42+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-06T16:29:42+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-06T16:29:42+03:30"
+        }
+    ]
+}

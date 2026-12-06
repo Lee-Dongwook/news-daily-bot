@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 11:23:53
+**Last Update:** 2026-12-06 16:29:42
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Minisign 2 Is Here
+### 1. Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://bair.berkeley.edu/blog/2026/12/03/fcs2/">https://bair.berkeley.edu/blog/2026/12/03/fcs2/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50782250">https://news.ycombinator.com/item?id=50782250</a></p>
+<p>Points: 8</p>
+<p># Comments: 6</p>
+
+🔗 **Read more:** [https://bair.berkeley.edu/blog/2026/12/03/fcs2/](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)
+
+---
+
+### 2. Intel confirms Hyper-Threading flaw in several CPUs
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781892">https://news.ycombinator.com/item?id=50781892</a></p>
+<p>Points: 145</p>
+<p># Comments: 64</p>
+
+🔗 **Read more:** [https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
+
+---
+
+### 3. Minisign 2 Is Here
 
 **Source:** Hacker News
 
@@ -19,120 +51,88 @@
 **Description:**
 <p>Article URL: <a href="https://00f.net/2026/12/04/minisign2/">https://00f.net/2026/12/04/minisign2/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781605">https://news.ycombinator.com/item?id=50781605</a></p>
-<p>Points: 8</p>
-<p># Comments: 0</p>
+<p>Points: 104</p>
+<p># Comments: 10</p>
 
 🔗 **Read more:** [https://00f.net/2026/12/04/minisign2/](https://00f.net/2026/12/04/minisign2/)
 
 ---
 
-### 2. OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781297">https://news.ycombinator.com/item?id=50781297</a></p>
-<p>Points: 63</p>
-<p># Comments: 14</p>
-
-🔗 **Read more:** [https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
-
----
-
-### 3. A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://polyproto.org/blog/2026/12/04/pqc-situation/">https://polyproto.org/blog/2026/12/04/pqc-situation/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781274">https://news.ycombinator.com/item?id=50781274</a></p>
-<p>Points: 9</p>
-<p># Comments: 3</p>
-
-🔗 **Read more:** [https://polyproto.org/blog/2026/12/04/pqc-situation/](https://polyproto.org/blog/2026/12/04/pqc-situation/)
-
----
-
-### 4. US military executes Fort Hood attacker by firing squad
+### 4. Criticism grows of potential BBC funding proposal as licence fee decision looms
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. BBC speaks to journalist who witnessed Fort Hood firing squad execution
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Idea to add BBC fee to streaming subscriptions is unfair, says Badenoch
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The Conservative leader is calling for ministers to "go back to the drawing board" about how to fund the corporation.
+Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Women’s World Cup: England lead European qualifiers as Iceland seal debut
+### 5. Business secretary warns against laws to slow AI development
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.
+Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. Israeli settlers are targeting West Bank workers to cripple civilian life
+### 6. Two British men freed after 18 years in Dubai prison
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.
+Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss](https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 9. Netanyahu’s embrace of the far right may bring his demise
+### 7. WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The alliance with far-right parties helped him stay in power. It may now end his political career.
+WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss)
+
+---
+
+### 8. Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Attacks near Oman&#039;s Khasab have surged since October, with Iranian craft reportedly hiding among smugglers&#039; speedboats.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss)
+
+---
+
+### 9. New Yorkers demand justice after Chinese chef dies from subway attack
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+New Yorkers demand justice after Chinese chef dies from subway attack
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss)
 
 ---
 

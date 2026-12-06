@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-07 00:42:56
+**Last Update:** 2026-12-07 02:59:20
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens
+### 1. Claude now burns your own tokens preparing bug reports for Anthropic
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html">https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50787563">https://news.ycombinator.com/item?id=50787563</a></p>
-<p>Points: 8</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://twitter.com/game00dev/status/2129709935953076495">https://twitter.com/game00dev/status/2129709935953076495</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788769">https://news.ycombinator.com/item?id=50788769</a></p>
+<p>Points: 18</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html](https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html)
+🔗 **Read more:** [https://twitter.com/game00dev/status/2129709935953076495](https://twitter.com/game00dev/status/2129709935953076495)
 
 ---
 
-### 2. NSA weighing restrictions on AI-powered cryptography work
+### 2. Show HN: German Enigma Machine Walkthrough
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/">https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50787397">https://news.ycombinator.com/item?id=50787397</a></p>
-<p>Points: 8</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://raemond.com/enigma/">https://raemond.com/enigma/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788058">https://news.ycombinator.com/item?id=50788058</a></p>
+<p>Points: 53</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)
+🔗 **Read more:** [https://raemond.com/enigma/](https://raemond.com/enigma/)
 
 ---
 
-### 3. Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI
+### 3. Lisp machines refuse to stay consigned to the parentheses of history
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi">https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50787332">https://news.ycombinator.com/item?id=50787332</a></p>
-<p>Points: 50</p>
-<p># Comments: 11</p>
+<p>Article URL: <a href="https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377">https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788056">https://news.ycombinator.com/item?id=50788056</a></p>
+<p>Points: 27</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)
+🔗 **Read more:** [https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377](https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377)
 
 ---
 
@@ -97,42 +97,42 @@ Jonathan Reynolds says blocking progress in the sector would see the UK lose acc
 
 ---
 
-### 7. How Myanmar was finally held accountable for genocide
+### 7. Qatar PM says Middle East security must come from within the region
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.
+Sheikh Mohammed says restoring Palestinians&#039; rights is key to regional stability and normalisation with Israel.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss](https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss)
 
 ---
 
-### 8. Houthi drone strikes iconic Riyadh tower
+### 8. Qatar’s PM says ending violence against Palestinians is a priority
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.
+Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss)
 
 ---
 
-### 9. Massive car bomb used in Pakistani mining camp attack, officials say
+### 9. The Gambia’s incumbent Barrow re-elected for third presidential term
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives
+Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss)
 
 ---
 

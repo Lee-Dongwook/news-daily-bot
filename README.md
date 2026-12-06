@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 02:26:35
+**Last Update:** 2026-12-06 03:50:11
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, NASA, Al Jazeera
+**Sources:** Al Jazeera, NASA, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters
+### 1. "I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778581">https://news.ycombinator.com/item?id=50778581</a></p>
+<p>Points: 7</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)
+
+---
+
+### 2. Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://d20bench.com">https://d20bench.com</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778122">https://news.ycombinator.com/item?id=50778122</a></p>
-<p>Points: 5</p>
+<p>Points: 9</p>
 <p># Comments: 1</p>
 
 🔗 **Read more:** [https://d20bench.com](https://d20bench.com)
 
 ---
 
-### 2. RSS Still Works
+### 3. RSS Still Works
 
 **Source:** Hacker News
 
@@ -35,26 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://toolbox.rss.here.now/">https://toolbox.rss.here.now/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778105">https://news.ycombinator.com/item?id=50778105</a></p>
-<p>Points: 125</p>
-<p># Comments: 42</p>
+<p>Points: 194</p>
+<p># Comments: 81</p>
 
 🔗 **Read more:** [https://toolbox.rss.here.now/](https://toolbox.rss.here.now/)
-
----
-
-### 3. Royal Society Publishing Photography Competition Finalists 2026
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/">https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778103">https://news.ycombinator.com/item?id=50778103</a></p>
-<p>Points: 19</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/](https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/)
 
 ---
 
@@ -84,55 +84,55 @@ In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "wo
 
 ---
 
-### 6. OpenAI and Anthropic say their discovery prompted US encryption warning
+### 6. Watch: What we know about attack on Pakistan mine
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.
+Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. How Google Maps is failing Palestinians
+### 7. Full stop saves Palestine Action protester from ‘terrorism’ arrest
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera&#039;s Leila Warah explains how Google&#039;s mapping system is helping normalise Israel&#039;s occupation.
+A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss)
 
 ---
 
-### 8. As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?
+### 8. Bethlehem Christmas tree lights up during troubled times
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.
+Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss)
 
 ---
 
-### 9. Who is Mike Waltz, Donald Trump’s new White House press secretary?
+### 9. Five oil tankers catch fire in Strait of Hormuz, Iran says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US ambassador to the UN takes on a new role as the public face of the Trump administration.
+IRGC&#039;s naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss)
 
 ---
 

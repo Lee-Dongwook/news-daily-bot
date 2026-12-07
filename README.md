@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-07 06:35:54
+**Last Update:** 2026-12-07 07:55:10
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anonymous Lean proof of resolution of singularities
+### 1. Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.math.ias.edu/~bhatt/resolutions/index.html">https://www.math.ias.edu/~bhatt/resolutions/index.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790089">https://news.ycombinator.com/item?id=50790089</a></p>
-<p>Points: 39</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246">https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790856">https://news.ycombinator.com/item?id=50790856</a></p>
+<p>Points: 10</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.math.ias.edu/~bhatt/resolutions/index.html](https://www.math.ias.edu/~bhatt/resolutions/index.html)
+🔗 **Read more:** [https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)
 
 ---
 
-### 2. "ARR" Stands for "Fraud"
+### 2. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://maddo.xxx/thoughts/arr-stands-for-fraud.html">https://maddo.xxx/thoughts/arr-stands-for-fraud.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50789142">https://news.ycombinator.com/item?id=50789142</a></p>
-<p>Points: 85</p>
-<p># Comments: 34</p>
+<p>Article URL: <a href="https://chetaslua.github.io/pelican-ride/">https://chetaslua.github.io/pelican-ride/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790743">https://news.ycombinator.com/item?id=50790743</a></p>
+<p>Points: 40</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://maddo.xxx/thoughts/arr-stands-for-fraud.html](https://maddo.xxx/thoughts/arr-stands-for-fraud.html)
+🔗 **Read more:** [https://chetaslua.github.io/pelican-ride/](https://chetaslua.github.io/pelican-ride/)
 
 ---
 
-### 3. French chateau owner takes Google to court over fake reviews
+### 3. FreeCAD 26.3 released, moving to three releases a year
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140">https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788870">https://news.ycombinator.com/item?id=50788870</a></p>
-<p>Points: 69</p>
-<p># Comments: 31</p>
+<p>Article URL: <a href="https://github.com/FreeCAD/FreeCAD/releases/tag/26.3">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790663">https://news.ycombinator.com/item?id=50790663</a></p>
+<p>Points: 7</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140](https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140)
+🔗 **Read more:** [https://github.com/FreeCAD/FreeCAD/releases/tag/26.3](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
 
 ---
 
@@ -97,42 +97,42 @@ Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a governm
 
 ---
 
-### 7. American detained by Israel, US Embassy refused to help
+### 7. Ecuador arrests former Chilean police major over dictatorship-era murders
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.
+Ecuador’s interior minister says the retired Chilean police officer was wanted for murders committed 53 years ago.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss)
 
 ---
 
-### 8. Pakistan says huge car bomb used in mine attack, blames India
+### 8. US admits F-16 shot down by ‘friendly fire’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Pakistani interior minister accuses India&#039;s intelligence agency of orchestrating the deadly assault.
+The US military has confirmed that an American aircraft accidentally shot down a US F-16.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss)
 
 ---
 
-### 9. Eisenkot wants to be different from Netanyahu
+### 9. Hezbollah retreats from airport road on 6th night of Beirut protests
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.
+Hezbollah supporters began withdrawing from Beirut’s main airport road after the group called for it to be reopened.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss)
 
 ---
 

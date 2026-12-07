@@ -1,138 +1,139 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-07 07:55:10
+**Last Update:** 2026-12-07 18:21:21
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired
+### 1. Ask HN: Were you notified by DoorDash about its 274M-account data breach?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246">https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790856">https://news.ycombinator.com/item?id=50790856</a></p>
-<p>Points: 10</p>
-<p># Comments: 0</p>
+<p>This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.<p>According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses.<p>What caught my attention was this statement regarding DoorDash's disclosure:<p>DoorDash advised that they had shut down the unauthorised access and had "directly notified affected users as required".<p>I've searched my email history and found no such notification from DoorDash.<p>Curious how many others on HN received their first notification of this breach from HIBP rather than DoorDash itself.<p>Also curious how much legal latitude companies have in determining which affected users qualify for direct notification under the "as required" language.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50795410">https://news.ycombinator.com/item?id=50795410</a></p>
+<p>Points: 60</p>
+<p># Comments: 17</p>
 
-🔗 **Read more:** [https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50795410](https://news.ycombinator.com/item?id=50795410)
 
 ---
 
-### 2. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
+### 2. The Flattening of Culture Enters the A.I. Era
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://chetaslua.github.io/pelican-ride/">https://chetaslua.github.io/pelican-ride/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790743">https://news.ycombinator.com/item?id=50790743</a></p>
-<p>Points: 40</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era">https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50795092">https://news.ycombinator.com/item?id=50795092</a></p>
+<p>Points: 24</p>
+<p># Comments: 10</p>
 
-🔗 **Read more:** [https://chetaslua.github.io/pelican-ride/](https://chetaslua.github.io/pelican-ride/)
+🔗 **Read more:** [https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era](https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era)
 
 ---
 
-### 3. FreeCAD 26.3 released, moving to three releases a year
+### 3. I Found an RCE on www.google.com
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/FreeCAD/FreeCAD/releases/tag/26.3">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790663">https://news.ycombinator.com/item?id=50790663</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://simonkoeck.com/writeups/google-formbox-django-template-rce">https://simonkoeck.com/writeups/google-formbox-django-template-rce</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50794603">https://news.ycombinator.com/item?id=50794603</a></p>
+<p>Points: 57</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://github.com/FreeCAD/FreeCAD/releases/tag/26.3](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
+🔗 **Read more:** [https://simonkoeck.com/writeups/google-formbox-django-template-rce](https://simonkoeck.com/writeups/google-formbox-django-template-rce)
 
 ---
 
-### 4. Hospital bosses given one month to draw up plans to end corridor care
+### 4. Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.
+Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Eisenkot says he's ready to form Israeli government
+### 5. Eisenkot's plan could make him Israel's next PM - but it's a gamble
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.
+The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: What hurdles remain for Eisenkot to become Israel's next PM?
+### 6. UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.
+The prime minister also confirmed details of a new package of Storm Shadow long-range missiles for Ukraine.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Ecuador arrests former Chilean police major over dictatorship-era murders
+### 7. Iranians fear renewed attacks despite Israel’s leadership change
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ecuador’s interior minister says the retired Chilean police officer was wanted for murders committed 53 years ago.
+Israel may be on the cusp of new leadership, but fears of renewed war persist in Tehran.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss)
 
 ---
 
-### 8. US admits F-16 shot down by ‘friendly fire’
+### 8. Norway FM: Israeli government created ‘permissive environment’ for Gaza war
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US military has confirmed that an American aircraft accidentally shot down a US F-16.
+Norway’s Foreign Minister Espen Barth Eide says Israel&#039;s government has undermined respect for international law.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss)
 
 ---
 
-### 9. Hezbollah retreats from airport road on 6th night of Beirut protests
+### 9. Qatar Red Crescent: ‘Time is not in our favour’ getting aid to Sudan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah supporters began withdrawing from Beirut’s main airport road after the group called for it to be reopened.
+At the Doha Forum, Qatar Red Crescent Society says they&#039;ve overcome challenges to get medical aid to people in Sudan.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/qatar-red-crescent-time-is-not-in-our-favour-getting-aid-to-sudan?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/qatar-red-crescent-time-is-not-in-our-favour-getting-aid-to-sudan?traffic_source=rss)
 
 ---
 

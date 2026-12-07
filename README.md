@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-07 18:21:21
+**Last Update:** 2026-12-07 19:22:27
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Ask HN: Were you notified by DoorDash about its 274M-account data breach?
+### 1. Bento: Take Software Apart
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://takeitapart.app/">https://takeitapart.app/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50796407">https://news.ycombinator.com/item?id=50796407</a></p>
+<p>Points: 11</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://takeitapart.app/](https://takeitapart.app/)
+
+---
+
+### 2. Materia-UI: A Final Fantasy VII UI component library
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.materia-ui.com/">https://www.materia-ui.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50795676">https://news.ycombinator.com/item?id=50795676</a></p>
+<p>Points: 165</p>
+<p># Comments: 30</p>
+
+🔗 **Read more:** [https://www.materia-ui.com/](https://www.materia-ui.com/)
+
+---
+
+### 3. Ask HN: Were you notified by DoorDash about its 274M-account data breach?
 
 **Source:** Hacker News
 
@@ -20,72 +52,14 @@
 <p>This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.<p>According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses.<p>What caught my attention was this statement regarding DoorDash's disclosure:<p>DoorDash advised that they had shut down the unauthorised access and had "directly notified affected users as required".<p>I've searched my email history and found no such notification from DoorDash.<p>Curious how many others on HN received their first notification of this breach from HIBP rather than DoorDash itself.<p>Also curious how much legal latitude companies have in determining which affected users qualify for direct notification under the "as required" language.</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50795410">https://news.ycombinator.com/item?id=50795410</a></p>
-<p>Points: 60</p>
-<p># Comments: 17</p>
+<p>Points: 180</p>
+<p># Comments: 51</p>
 
 🔗 **Read more:** [https://news.ycombinator.com/item?id=50795410](https://news.ycombinator.com/item?id=50795410)
 
 ---
 
-### 2. The Flattening of Culture Enters the A.I. Era
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era">https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50795092">https://news.ycombinator.com/item?id=50795092</a></p>
-<p>Points: 24</p>
-<p># Comments: 10</p>
-
-🔗 **Read more:** [https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era](https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era)
-
----
-
-### 3. I Found an RCE on www.google.com
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://simonkoeck.com/writeups/google-formbox-django-template-rce">https://simonkoeck.com/writeups/google-formbox-django-template-rce</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50794603">https://news.ycombinator.com/item?id=50794603</a></p>
-<p>Points: 57</p>
-<p># Comments: 7</p>
-
-🔗 **Read more:** [https://simonkoeck.com/writeups/google-formbox-django-template-rce](https://simonkoeck.com/writeups/google-formbox-django-template-rce)
-
----
-
-### 4. Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. Eisenkot's plan could make him Israel's next PM - but it's a gamble
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William
+### 4. UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William
 
 **Source:** BBC
 
@@ -98,42 +72,68 @@ The prime minister also confirmed details of a new package of Storm Shadow long-
 
 ---
 
-### 7. Iranians fear renewed attacks despite Israel’s leadership change
+### 5. Zelensky comes to UK with 'stark warning' on Russia
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Israel may be on the cusp of new leadership, but fears of renewed war persist in Tehran.
+It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. Norway FM: Israeli government created ‘permissive environment’ for Gaza war
+### 6. Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Norway’s Foreign Minister Espen Barth Eide says Israel&#039;s government has undermined respect for international law.
+Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 9. Qatar Red Crescent: ‘Time is not in our favour’ getting aid to Sudan
+### 7. England chosen to host UEFA Nations League finals
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-At the Doha Forum, Qatar Red Crescent Society says they&#039;ve overcome challenges to get medical aid to people in Sudan.
+Manchester United and Everton to host matches, if England qualify for final four in 2027
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/qatar-red-crescent-time-is-not-in-our-favour-getting-aid-to-sudan?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/qatar-red-crescent-time-is-not-in-our-favour-getting-aid-to-sudan?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss)
+
+---
+
+### 8. English football regulator opens suitability probe into Man City officials
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+IFR to investigate people named in independent commission&#039;s verdict ⁠finding City guilty ⁠of financial rule breaches.
+
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss)
+
+---
+
+### 9. Full verdict on Man City financial rule breaches: All you need to know
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Independent commission releases 958-page full report into Manchester City&#039;s breaches of Premier League rules.
+
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss)
 
 ---
 

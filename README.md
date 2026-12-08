@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-08 19:51:31
+**Last Update:** 2026-12-08 20:27:39
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, NASA, Hacker News
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anthropic makes first payment in record £1.1B settlement
+### 1. The Singularity
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html">https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50809692">https://news.ycombinator.com/item?id=50809692</a></p>
-<p>Points: 28</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.math.columbia.edu/~woit/wordpress/?p=16037">https://www.math.columbia.edu/~woit/wordpress/?p=16037</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810265">https://news.ycombinator.com/item?id=50810265</a></p>
+<p>Points: 13</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html](https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html)
+🔗 **Read more:** [https://www.math.columbia.edu/~woit/wordpress/?p=16037](https://www.math.columbia.edu/~woit/wordpress/?p=16037)
 
 ---
 
-### 2. Australia Post hacked, data of 5M customers accessed
+### 2. LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html">https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50809429">https://news.ycombinator.com/item?id=50809429</a></p>
-<p>Points: 42</p>
-<p># Comments: 18</p>
+<p>Article URL: <a href="https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/">https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810194">https://news.ycombinator.com/item?id=50810194</a></p>
+<p>Points: 29</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html](https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html)
+🔗 **Read more:** [https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/](https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/)
 
 ---
 
-### 3. Updates to R2 Pricing in 2027
+### 3. Plasma physics progress towards fusion energy
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/">https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50809372">https://news.ycombinator.com/item?id=50809372</a></p>
-<p>Points: 51</p>
-<p># Comments: 34</p>
+<p>Article URL: <a href="https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria">https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810109">https://news.ycombinator.com/item?id=50810109</a></p>
+<p>Points: 7</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/](https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/)
+🔗 **Read more:** [https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria](https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria)
 
 ---
 
@@ -97,42 +97,42 @@ Germany's chancellor warns of a "profound turning-point" after the AfD's Ulrich 
 
 ---
 
-### 7. Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?
+### 7. How much will Lebanon pay for Hezbollah’s gamble?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.
+Iran wants leverage, Washington wants Hezbollah taken out, and both can afford to wait longer than Lebanon can.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss)
 
 ---
 
-### 8. US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’
+### 8. Inside one family’s fight against the US’s third-country deportations
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress.
+Eric Gonzalez Pena fled persecution in Cuba. Now, he fears for his safety after the US deported him to Central Africa.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss](https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss)
 
 ---
 
-### 9. 37-year-old man dies after stabbing on Bronx subway
+### 9. ‘Drowning in debt’: Two British sisters see little hope after university
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A 37-year-old man was fatally stabbed at a train station in New York on Friday
+Many recent graduates leave university with high repayments and are struggling to find sustainable work.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/8/37-year-old-man-dies-after-stabbing-on-bronx-subway?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/8/37-year-old-man-dies-after-stabbing-on-bronx-subway?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss)
 
 ---
 

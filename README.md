@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-08 07:34:54
+**Last Update:** 2026-12-08 08:44:23
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://zhoujingyu.com/nedo/">https://zhoujingyu.com/nedo/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803387">https://news.ycombinator.com/item?id=50803387</a></p>
-<p>Points: 42</p>
-<p># Comments: 2</p>
+<p>Points: 59</p>
+<p># Comments: 5</p>
 
 🔗 **Read more:** [https://zhoujingyu.com/nedo/](https://zhoujingyu.com/nedo/)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://postbirdapp.com/">https://postbirdapp.com/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803342">https://news.ycombinator.com/item?id=50803342</a></p>
-<p>Points: 19</p>
-<p># Comments: 4</p>
+<p>Points: 31</p>
+<p># Comments: 5</p>
 
 🔗 **Read more:** [https://postbirdapp.com/](https://postbirdapp.com/)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/">https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803268">https://news.ycombinator.com/item?id=50803268</a></p>
-<p>Points: 84</p>
-<p># Comments: 37</p>
+<p>Points: 130</p>
+<p># Comments: 61</p>
 
 🔗 **Read more:** [https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
 
@@ -91,48 +91,87 @@ The BBC's technology editor Zoe Kleinman explains how the ban will work when enf
 **Category:** world
 
 **Description:**
-The girl will become only the second child to be awarded the UK's highest peacetime bravery award.
+The girl will become only the second child to be awarded the UK's highest civillian bravery award.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. UK to enforce under-16 social media ban from May 2027
+### 7. Pakistani air strike kills three Afghan soldiers in Nimroz, official says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.
+The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss)
 
 ---
 
-### 8. India’s Modi mocked over staged ‘act of devotion’
+### 8. Australia’s business conditions plummet amid recession fears, survey finds
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements.
+Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss)
 
 ---
 
-### 9. Australian police arrest citizen accused of spying for China
+### 9. New York subway teens face murder over Chinese immigrant death
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China&#039;s state security.
+New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss)
+
+---
+
+### 10. Tropical Cyclone Xavier
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868)
+
+---
+
+### 11. Tropical Cyclone Bertrand
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
+
+---
+
+### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866)
 
 ---
 

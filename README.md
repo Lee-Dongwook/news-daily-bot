@@ -1,177 +1,177 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-08 08:44:23
+**Last Update:** 2026-12-08 19:51:31
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** BBC, Al Jazeera, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Neural Deformable Optimizer: a learned iterative solver for cloth simulation
+### 1. Anthropic makes first payment in record £1.1B settlement
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://zhoujingyu.com/nedo/">https://zhoujingyu.com/nedo/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803387">https://news.ycombinator.com/item?id=50803387</a></p>
-<p>Points: 59</p>
-<p># Comments: 5</p>
+<p>Article URL: <a href="https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html">https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50809692">https://news.ycombinator.com/item?id=50809692</a></p>
+<p>Points: 28</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://zhoujingyu.com/nedo/](https://zhoujingyu.com/nedo/)
+🔗 **Read more:** [https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html](https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html)
 
 ---
 
-### 2. Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows
+### 2. Australia Post hacked, data of 5M customers accessed
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://postbirdapp.com/">https://postbirdapp.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803342">https://news.ycombinator.com/item?id=50803342</a></p>
-<p>Points: 31</p>
-<p># Comments: 5</p>
+<p>Article URL: <a href="https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html">https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50809429">https://news.ycombinator.com/item?id=50809429</a></p>
+<p>Points: 42</p>
+<p># Comments: 18</p>
 
-🔗 **Read more:** [https://postbirdapp.com/](https://postbirdapp.com/)
+🔗 **Read more:** [https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html](https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html)
 
 ---
 
-### 3. Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'
+### 3. Updates to R2 Pricing in 2027
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/">https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803268">https://news.ycombinator.com/item?id=50803268</a></p>
-<p>Points: 130</p>
-<p># Comments: 61</p>
+<p>Article URL: <a href="https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/">https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50809372">https://news.ycombinator.com/item?id=50809372</a></p>
+<p>Points: 51</p>
+<p># Comments: 34</p>
 
-🔗 **Read more:** [https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+🔗 **Read more:** [https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/](https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/)
 
 ---
 
-### 4. UK social media ban for under-16s to start on 26 May
+### 4. I was 14. How could the man accused of raping me argue successfully I consented to sex?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.
+Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Watch: What we know about UK's under-16s social media ban
+### 5. Thousands involved in online drug rape networks, says National Crime Agency
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.
+The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Girl awarded George Cross for heroism during Southport attack
+### 6. Far right takes power in German state for first time since World War Two
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The girl will become only the second child to be awarded the UK's highest civillian bravery award.
+Germany's chancellor warns of a "profound turning-point" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Pakistani air strike kills three Afghan soldiers in Nimroz, official says
+### 7. Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes.
+Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss)
 
 ---
 
-### 8. Australia’s business conditions plummet amid recession fears, survey finds
+### 8. US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.
+Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss)
 
 ---
 
-### 9. New York subway teens face murder over Chinese immigrant death
+### 9. 37-year-old man dies after stabbing on Bronx subway
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.
+A 37-year-old man was fatally stabbed at a train station in New York on Friday
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/8/37-year-old-man-dies-after-stabbing-on-bronx-subway?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/8/37-year-old-man-dies-after-stabbing-on-bronx-subway?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone Xavier
+### 10. Iceberg A76C
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Severe Storms
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359)
 
 ---
 
-### 11. Tropical Cyclone Bertrand
+### 11. Iceberg A81
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Severe Storms
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320)
 
 ---
 
-### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+### 12. Iceberg D33A
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6423](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6423)
 
 ---
 

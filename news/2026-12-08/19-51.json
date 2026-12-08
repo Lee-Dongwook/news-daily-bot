@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-08T19:51:31+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic makes first payment in record £1.1B settlement",
+            "description": "<p>Article URL: <a href=\"https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html\">https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50809692\">https://news.ycombinator.com/item?id=50809692</a></p>\n<p>Points: 28</p>\n<p># Comments: 1</p>",
+            "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+            "published": "Tue, 08 Dec 2026 15:34:23 +0000",
+            "fetched": "2026-12-08T19:51:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Australia Post hacked, data of 5M customers accessed",
+            "description": "<p>Article URL: <a href=\"https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html\">https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50809429\">https://news.ycombinator.com/item?id=50809429</a></p>\n<p>Points: 42</p>\n<p># Comments: 18</p>",
+            "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+            "published": "Tue, 08 Dec 2026 15:15:31 +0000",
+            "fetched": "2026-12-08T19:51:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Updates to R2 Pricing in 2027",
+            "description": "<p>Article URL: <a href=\"https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/\">https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50809372\">https://news.ycombinator.com/item?id=50809372</a></p>\n<p>Points: 51</p>\n<p># Comments: 34</p>",
+            "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+            "published": "Tue, 08 Dec 2026 15:11:58 +0000",
+            "fetched": "2026-12-08T19:51:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
+            "description": "Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 13:03:14 GMT",
+            "fetched": "2026-12-08T19:51:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Thousands involved in online drug rape networks, says National Crime Agency",
+            "description": "The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.",
+            "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 16:04:18 GMT",
+            "fetched": "2026-12-08T19:51:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Far right takes power in German state for first time since World War Two",
+            "description": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+            "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 15:00:06 GMT",
+            "fetched": "2026-12-08T19:51:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+            "description": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.",
+            "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 15:51:59 +0000",
+            "fetched": "2026-12-08T19:51:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+            "description": "Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress.",
+            "url": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 15:39:31 +0000",
+            "fetched": "2026-12-08T19:51:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "37-year-old man dies after stabbing on Bronx subway",
+            "description": "A 37-year-old man was fatally stabbed at a train station in New York on Friday",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/37-year-old-man-dies-after-stabbing-on-bronx-subway?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 15:38:22 +0000",
+            "fetched": "2026-12-08T19:51:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg A76C",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359",
+            "published": "2021-05-28T00:00:00Z",
+            "fetched": "2026-12-08T19:51:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg A81",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320",
+            "published": "2023-01-27T00:00:00Z",
+            "fetched": "2026-12-08T19:51:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg D33A",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6423",
+            "published": "2023-09-08T00:00:00Z",
+            "fetched": "2026-12-08T19:51:31+03:30"
+        }
+    ]
+}

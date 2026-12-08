@@ -1,178 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-07 19:22:27
+**Last Update:** 2026-12-08 07:34:54
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Bento: Take Software Apart
+### 1. Neural Deformable Optimizer: a learned iterative solver for cloth simulation
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://takeitapart.app/">https://takeitapart.app/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50796407">https://news.ycombinator.com/item?id=50796407</a></p>
-<p>Points: 11</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://zhoujingyu.com/nedo/">https://zhoujingyu.com/nedo/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803387">https://news.ycombinator.com/item?id=50803387</a></p>
+<p>Points: 42</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://takeitapart.app/](https://takeitapart.app/)
+🔗 **Read more:** [https://zhoujingyu.com/nedo/](https://zhoujingyu.com/nedo/)
 
 ---
 
-### 2. Materia-UI: A Final Fantasy VII UI component library
+### 2. Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.materia-ui.com/">https://www.materia-ui.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50795676">https://news.ycombinator.com/item?id=50795676</a></p>
-<p>Points: 165</p>
-<p># Comments: 30</p>
+<p>Article URL: <a href="https://postbirdapp.com/">https://postbirdapp.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803342">https://news.ycombinator.com/item?id=50803342</a></p>
+<p>Points: 19</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://www.materia-ui.com/](https://www.materia-ui.com/)
+🔗 **Read more:** [https://postbirdapp.com/](https://postbirdapp.com/)
 
 ---
 
-### 3. Ask HN: Were you notified by DoorDash about its 274M-account data breach?
+### 3. Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.<p>According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses.<p>What caught my attention was this statement regarding DoorDash's disclosure:<p>DoorDash advised that they had shut down the unauthorised access and had "directly notified affected users as required".<p>I've searched my email history and found no such notification from DoorDash.<p>Curious how many others on HN received their first notification of this breach from HIBP rather than DoorDash itself.<p>Also curious how much legal latitude companies have in determining which affected users qualify for direct notification under the "as required" language.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50795410">https://news.ycombinator.com/item?id=50795410</a></p>
-<p>Points: 180</p>
-<p># Comments: 51</p>
+<p>Article URL: <a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/">https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803268">https://news.ycombinator.com/item?id=50803268</a></p>
+<p>Points: 84</p>
+<p># Comments: 37</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50795410](https://news.ycombinator.com/item?id=50795410)
+🔗 **Read more:** [https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
 
 ---
 
-### 4. UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William
+### 4. UK social media ban for under-16s to start on 26 May
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister also confirmed details of a new package of Storm Shadow long-range missiles for Ukraine.
+The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Zelensky comes to UK with 'stark warning' on Russia
+### 5. Watch: What we know about UK's under-16s social media ban
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.
+The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
+### 6. Girl awarded George Cross for heroism during Southport attack
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.
+The girl will become only the second child to be awarded the UK's highest peacetime bravery award.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. England chosen to host UEFA Nations League finals
+### 7. UK to enforce under-16 social media ban from May 2027
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Manchester United and Everton to host matches, if England qualify for final four in 2027
+Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss)
 
 ---
 
-### 8. English football regulator opens suitability probe into Man City officials
+### 8. India’s Modi mocked over staged ‘act of devotion’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-IFR to investigate people named in independent commission&#039;s verdict ⁠finding City guilty ⁠of financial rule breaches.
+Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss)
 
 ---
 
-### 9. Full verdict on Man City financial rule breaches: All you need to know
+### 9. Australian police arrest citizen accused of spying for China
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Independent commission releases 958-page full report into Manchester City&#039;s breaches of Premier League rules.
+Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China&#039;s state security.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone Xavier
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868)
-
----
-
-### 11. Tropical Cyclone Bertrand
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
-
----
-
-### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss)
 
 ---
 

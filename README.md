@@ -1,16 +1,65 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-09 05:50:44
+**Last Update:** 2026-12-09 06:18:49
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. World on borrowed time with AI safety, Microsoft warns
+### 1. AI made me quit my developer career
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/">https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50816789">https://news.ycombinator.com/item?id=50816789</a></p>
+<p>Points: 39</p>
+<p># Comments: 38</p>
+
+🔗 **Read more:** [https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/)
+
+---
+
+### 2. GameStop exits its entire Bitcoin position at below purchase price
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p><a href="https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx" rel="nofollow">https://investor.gamestop.com/news-releases/news-details/202...</a></p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50816784">https://news.ycombinator.com/item?id=50816784</a></p>
+<p>Points: 126</p>
+<p># Comments: 54</p>
+
+🔗 **Read more:** [https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
+
+---
+
+### 3. After the Lead Detonation in Iowa
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.science.org/content/blog-post/after-lead-detonation-iowa">https://www.science.org/content/blog-post/after-lead-detonation-iowa</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50814491">https://news.ycombinator.com/item?id=50814491</a></p>
+<p>Points: 292</p>
+<p># Comments: 190</p>
+
+🔗 **Read more:** [https://www.science.org/content/blog-post/after-lead-detonation-iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
+
+---
+
+### 4. World on borrowed time with AI safety, Microsoft warns
 
 **Source:** BBC
 
@@ -23,7 +72,7 @@ Microsoft president Brad Smith says the world should not wait for "something tru
 
 ---
 
-### 2. E.coli levels cast doubt on River Thames super sewer's clean-up claims
+### 5. E.coli levels cast doubt on River Thames super sewer's clean-up claims
 
 **Source:** BBC
 
@@ -36,7 +85,7 @@ Water pollution tests carried out along the Thames show E.coli spikes over the l
 
 ---
 
-### 3. AI warning from doctors as families blame ChatGPT for sons' deaths
+### 6. AI warning from doctors as families blame ChatGPT for sons' deaths
 
 **Source:** BBC
 
@@ -49,7 +98,7 @@ Families of two teenagers want more awareness of what young people may face if t
 
 ---
 
-### 4. US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements
+### 7. US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements
 
 **Source:** Al Jazeera
 
@@ -62,7 +111,7 @@ Republicans have largely backed the requirements, while advocacy groups warn the
 
 ---
 
-### 5. An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions
+### 8. An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions
 
 **Source:** Al Jazeera
 
@@ -75,7 +124,7 @@ The Treasury Department targets shipping companies, individuals and two tankers 
 
 ---
 
-### 6. Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site
+### 9. Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site
 
 **Source:** Al Jazeera
 
@@ -88,7 +137,7 @@ The Houthis warned people to evacuate Kingdom Tower, calling it a &#039;legitima
 
 ---
 
-### 7. Tropical Cyclone 06B
+### 10. Tropical Cyclone 06B
 
 **Source:** NASA
 
@@ -101,7 +150,7 @@ Natural event: Severe Storms
 
 ---
 
-### 8. Tropical Cyclone Xavier
+### 11. Tropical Cyclone Xavier
 
 **Source:** NASA
 
@@ -114,7 +163,7 @@ Natural event: Severe Storms
 
 ---
 
-### 9. Tropical Cyclone Bertrand
+### 12. Tropical Cyclone Bertrand
 
 **Source:** NASA
 

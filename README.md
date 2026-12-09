@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-09 19:36:40
+**Last Update:** 2026-12-09 20:35:50
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** BBC, NASA, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Hetzner threatened to lock out BetterStack
+### 1. AI's water use is colossal – scientists are now revealing just how big
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.nature.com/articles/d41586-026-04017-8">https://www.nature.com/articles/d41586-026-04017-8</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50824941">https://news.ycombinator.com/item?id=50824941</a></p>
+<p>Points: 24</p>
+<p># Comments: 7</p>
+
+🔗 **Read more:** [https://www.nature.com/articles/d41586-026-04017-8](https://www.nature.com/articles/d41586-026-04017-8)
+
+---
+
+### 2. Hetzner threatened to lock out BetterStack
 
 **Source:** Hacker News
 
@@ -19,26 +35,10 @@
 **Description:**
 <p>Article URL: <a href="https://betterstack.com/blog/hetzner-locks-our-servers/">https://betterstack.com/blog/hetzner-locks-our-servers/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50823972">https://news.ycombinator.com/item?id=50823972</a></p>
-<p>Points: 13</p>
-<p># Comments: 4</p>
+<p>Points: 99</p>
+<p># Comments: 46</p>
 
 🔗 **Read more:** [https://betterstack.com/blog/hetzner-locks-our-servers/](https://betterstack.com/blog/hetzner-locks-our-servers/)
-
----
-
-### 2. YC alum needs help after being pushed out of her startup
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://twitter.com/inferredbylisa/status/2130210665017303193">https://twitter.com/inferredbylisa/status/2130210665017303193</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50823953">https://news.ycombinator.com/item?id=50823953</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://twitter.com/inferredbylisa/status/2130210665017303193](https://twitter.com/inferredbylisa/status/2130210665017303193)
 
 ---
 
@@ -51,14 +51,14 @@
 **Description:**
 <p>Article URL: <a href="https://weightspacelabs.ai/theta/">https://weightspacelabs.ai/theta/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50823377">https://news.ycombinator.com/item?id=50823377</a></p>
-<p>Points: 52</p>
-<p># Comments: 14</p>
+<p>Points: 167</p>
+<p># Comments: 78</p>
 
 🔗 **Read more:** [https://weightspacelabs.ai/theta/](https://weightspacelabs.ai/theta/)
 
 ---
 
-### 4. Burnham refuses to rule out options including household levy to fund BBC
+### 4. Councils warn adding BBC levy to council tax could see non-payment rise
 
 **Source:** BBC
 
@@ -71,33 +71,59 @@ The prime minister was asked about adding a charge to utility bills or streaming
 
 ---
 
-### 5. Andrew Tate charged in UK with sexual offences against a child
+### 5. Andrew Tate charged in UK with sexual activity with a child
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Prosecutors say there was sufficient evidence to bring charges against the former kickboxer who is in custody in the US.
+Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Mother of Henry Nowak's killer refused bail
+### 6. National Insurance numbers stolen in Hargreaves Lansdown cyber attack
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Kiran Kaur was detained under immigration powers after she was released early from a jail sentence.
+Other personal information including names and dates of birth have been compromised in the incident.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Does the world still need OPEC?
+### 7. Lawmakers strip US-Israel integration section from Pentagon funding package
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Advocates say new bill removes measure to integrate US-Israel military industries, in major victory.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss)
+
+---
+
+### 8. Qatar sculpture sets Guinness World Record with 21,689 participants
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Qatar sculpture sets Guinness World Record with 21,689 participants
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/qatar-sculpture-sets-guinness-world-record-with-21689-participants?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/qatar-sculpture-sets-guinness-world-record-with-21689-participants?traffic_source=rss)
+
+---
+
+### 9. Does the world still need OPEC?
 
 **Source:** Al Jazeera
 
@@ -107,32 +133,6 @@ Kiran Kaur was detained under immigration powers after she was released early fr
 As OPEC Plus turns 10, a looming oil glut and increasing US and Chinese influence could reshape global energy markets.
 
 🔗 **Read more:** [https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss](https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss)
-
----
-
-### 8. Sweden voted left. So why does the far right still hold the keys?
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-From Sweden to Spain and Germany, analysts say mainstream parties are turning to the far right to win power.
-
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/9/sweden-voted-left-so-why-does-the-far-right-still-hold-the-keys?traffic_source=rss](https://www.aljazeera.com/features/2026/12/9/sweden-voted-left-so-why-does-the-far-right-still-hold-the-keys?traffic_source=rss)
-
----
-
-### 9. Denmark’s Christian Eriksen retires from professional football at 34
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Denmark midfielder Christian Eriksen announces his retirement from professional football.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss)
 
 ---
 

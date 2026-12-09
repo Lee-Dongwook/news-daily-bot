@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-09T19:36:40+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Hetzner threatened to lock out BetterStack",
+            "description": "<p>Article URL: <a href=\"https://betterstack.com/blog/hetzner-locks-our-servers/\">https://betterstack.com/blog/hetzner-locks-our-servers/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50823972\">https://news.ycombinator.com/item?id=50823972</a></p>\n<p>Points: 13</p>\n<p># Comments: 4</p>",
+            "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
+            "published": "Wed, 09 Dec 2026 15:41:11 +0000",
+            "fetched": "2026-12-09T19:36:40+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "YC alum needs help after being pushed out of her startup",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/inferredbylisa/status/2130210665017303193\">https://twitter.com/inferredbylisa/status/2130210665017303193</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50823953\">https://news.ycombinator.com/item?id=50823953</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://twitter.com/inferredbylisa/status/2130210665017303193",
+            "published": "Wed, 09 Dec 2026 15:39:56 +0000",
+            "fetched": "2026-12-09T19:36:40+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Theta. The first foundation model of neural networks",
+            "description": "<p>Article URL: <a href=\"https://weightspacelabs.ai/theta/\">https://weightspacelabs.ai/theta/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50823377\">https://news.ycombinator.com/item?id=50823377</a></p>\n<p>Points: 52</p>\n<p># Comments: 14</p>",
+            "url": "https://weightspacelabs.ai/theta/",
+            "published": "Wed, 09 Dec 2026 14:59:58 +0000",
+            "fetched": "2026-12-09T19:36:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham refuses to rule out options including household levy to fund BBC",
+            "description": "The prime minister was asked about adding a charge to utility bills or streaming subscriptions, to replace the licence fee.",
+            "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 15:52:30 GMT",
+            "fetched": "2026-12-09T19:36:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Andrew Tate charged in UK with sexual offences against a child",
+            "description": "Prosecutors say there was sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
+            "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 15:55:28 GMT",
+            "fetched": "2026-12-09T19:36:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Mother of Henry Nowak's killer refused bail",
+            "description": "Kiran Kaur was detained under immigration powers after she was released early from a jail sentence.",
+            "url": "https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 15:35:46 GMT",
+            "fetched": "2026-12-09T19:36:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Does the world still need OPEC?",
+            "description": "As OPEC Plus turns 10, a looming oil glut and increasing US and Chinese influence could reshape global energy markets.",
+            "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 15:41:33 +0000",
+            "fetched": "2026-12-09T19:36:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Sweden voted left. So why does the far right still hold the keys?",
+            "description": "From Sweden to Spain and Germany, analysts say mainstream parties are turning to the far right to win power.",
+            "url": "https://www.aljazeera.com/features/2026/12/9/sweden-voted-left-so-why-does-the-far-right-still-hold-the-keys?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 15:30:53 +0000",
+            "fetched": "2026-12-09T19:36:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Denmark’s Christian Eriksen retires from professional football at 34",
+            "description": "Denmark midfielder Christian Eriksen announces his retirement from professional football.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 15:27:16 +0000",
+            "fetched": "2026-12-09T19:36:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-09T19:36:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-09T19:36:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-09T19:36:40+03:30"
+        }
+    ]
+}

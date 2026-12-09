@@ -1,143 +1,142 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-09 06:18:49
+**Last Update:** 2026-12-09 19:36:40
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. AI made me quit my developer career
+### 1. Hetzner threatened to lock out BetterStack
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/">https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50816789">https://news.ycombinator.com/item?id=50816789</a></p>
-<p>Points: 39</p>
-<p># Comments: 38</p>
+<p>Article URL: <a href="https://betterstack.com/blog/hetzner-locks-our-servers/">https://betterstack.com/blog/hetzner-locks-our-servers/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50823972">https://news.ycombinator.com/item?id=50823972</a></p>
+<p>Points: 13</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/)
+🔗 **Read more:** [https://betterstack.com/blog/hetzner-locks-our-servers/](https://betterstack.com/blog/hetzner-locks-our-servers/)
 
 ---
 
-### 2. GameStop exits its entire Bitcoin position at below purchase price
+### 2. YC alum needs help after being pushed out of her startup
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p><a href="https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx" rel="nofollow">https://investor.gamestop.com/news-releases/news-details/202...</a></p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50816784">https://news.ycombinator.com/item?id=50816784</a></p>
-<p>Points: 126</p>
-<p># Comments: 54</p>
+<p>Article URL: <a href="https://twitter.com/inferredbylisa/status/2130210665017303193">https://twitter.com/inferredbylisa/status/2130210665017303193</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50823953">https://news.ycombinator.com/item?id=50823953</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
+🔗 **Read more:** [https://twitter.com/inferredbylisa/status/2130210665017303193](https://twitter.com/inferredbylisa/status/2130210665017303193)
 
 ---
 
-### 3. After the Lead Detonation in Iowa
+### 3. Theta. The first foundation model of neural networks
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.science.org/content/blog-post/after-lead-detonation-iowa">https://www.science.org/content/blog-post/after-lead-detonation-iowa</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50814491">https://news.ycombinator.com/item?id=50814491</a></p>
-<p>Points: 292</p>
-<p># Comments: 190</p>
+<p>Article URL: <a href="https://weightspacelabs.ai/theta/">https://weightspacelabs.ai/theta/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50823377">https://news.ycombinator.com/item?id=50823377</a></p>
+<p>Points: 52</p>
+<p># Comments: 14</p>
 
-🔗 **Read more:** [https://www.science.org/content/blog-post/after-lead-detonation-iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
+🔗 **Read more:** [https://weightspacelabs.ai/theta/](https://weightspacelabs.ai/theta/)
 
 ---
 
-### 4. World on borrowed time with AI safety, Microsoft warns
+### 4. Burnham refuses to rule out options including household levy to fund BBC
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Microsoft president Brad Smith says the world should not wait for "something truly catastrophic" before acting.
+The prime minister was asked about adding a charge to utility bills or streaming subscriptions, to replace the licence fee.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. E.coli levels cast doubt on River Thames super sewer's clean-up claims
+### 5. Andrew Tate charged in UK with sexual offences against a child
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Water pollution tests carried out along the Thames show E.coli spikes over the last year.
+Prosecutors say there was sufficient evidence to bring charges against the former kickboxer who is in custody in the US.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. AI warning from doctors as families blame ChatGPT for sons' deaths
+### 6. Mother of Henry Nowak's killer refused bail
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
+Kiran Kaur was detained under immigration powers after she was released early from a jail sentence.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements
+### 7. Does the world still need OPEC?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.
+As OPEC Plus turns 10, a looming oil glut and increasing US and Chinese influence could reshape global energy markets.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss](https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss)
 
 ---
 
-### 8. An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions
+### 8. Sweden voted left. So why does the far right still hold the keys?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.
+From Sweden to Spain and Germany, analysts say mainstream parties are turning to the far right to win power.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/9/sweden-voted-left-so-why-does-the-far-right-still-hold-the-keys?traffic_source=rss](https://www.aljazeera.com/features/2026/12/9/sweden-voted-left-so-why-does-the-far-right-still-hold-the-keys?traffic_source=rss)
 
 ---
 
-### 9. Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site
+### 9. Denmark’s Christian Eriksen retires from professional football at 34
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Houthis warned people to evacuate Kingdom Tower, calling it a &#039;legitimate target&#039; ahead of Riyadh strike.
+Denmark midfielder Christian Eriksen announces his retirement from professional football.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone 06B
+### 10. Tropical Cyclone Kaani
 
 **Source:** NASA
 

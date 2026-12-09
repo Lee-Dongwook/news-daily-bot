@@ -1,177 +1,129 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-08 20:27:39
+**Last Update:** 2026-12-09 05:50:44
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. The Singularity
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.math.columbia.edu/~woit/wordpress/?p=16037">https://www.math.columbia.edu/~woit/wordpress/?p=16037</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810265">https://news.ycombinator.com/item?id=50810265</a></p>
-<p>Points: 13</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [https://www.math.columbia.edu/~woit/wordpress/?p=16037](https://www.math.columbia.edu/~woit/wordpress/?p=16037)
-
----
-
-### 2. LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/">https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810194">https://news.ycombinator.com/item?id=50810194</a></p>
-<p>Points: 29</p>
-<p># Comments: 6</p>
-
-🔗 **Read more:** [https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/](https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/)
-
----
-
-### 3. Plasma physics progress towards fusion energy
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria">https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810109">https://news.ycombinator.com/item?id=50810109</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria](https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria)
-
----
-
-### 4. I was 14. How could the man accused of raping me argue successfully I consented to sex?
+### 1. World on borrowed time with AI safety, Microsoft warns
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.
+Microsoft president Brad Smith says the world should not wait for "something truly catastrophic" before acting.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Thousands involved in online drug rape networks, says National Crime Agency
+### 2. E.coli levels cast doubt on River Thames super sewer's clean-up claims
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.
+Water pollution tests carried out along the Thames show E.coli spikes over the last year.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Far right takes power in German state for first time since World War Two
+### 3. AI warning from doctors as families blame ChatGPT for sons' deaths
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Germany's chancellor warns of a "profound turning-point" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.
+Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. How much will Lebanon pay for Hezbollah’s gamble?
+### 4. US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran wants leverage, Washington wants Hezbollah taken out, and both can afford to wait longer than Lebanon can.
+Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss)
 
 ---
 
-### 8. Inside one family’s fight against the US’s third-country deportations
+### 5. An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Eric Gonzalez Pena fled persecution in Cuba. Now, he fears for his safety after the US deported him to Central Africa.
+The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss](https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss)
 
 ---
 
-### 9. ‘Drowning in debt’: Two British sisters see little hope after university
+### 6. Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Many recent graduates leave university with high repayments and are struggling to find sustainable work.
+The Houthis warned people to evacuate Kingdom Tower, calling it a &#039;legitimate target&#039; ahead of Riyadh strike.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss)
 
 ---
 
-### 10. Iceberg A76C
+### 7. Tropical Cyclone 06B
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Severe Storms
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968)
 
 ---
 
-### 11. Iceberg A81
+### 8. Tropical Cyclone Xavier
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Severe Storms
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868)
 
 ---
 
-### 12. Iceberg D33A
+### 9. Tropical Cyclone Bertrand
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Severe Storms
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6423](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6423)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
 
 ---
 

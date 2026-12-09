@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-09T05:50:44+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "World on borrowed time with AI safety, Microsoft warns",
+            "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+            "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+            "fetched": "2026-12-09T05:50:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+            "description": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+            "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 01:21:51 GMT",
+            "fetched": "2026-12-09T05:50:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+            "description": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+            "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 23:21:10 GMT",
+            "fetched": "2026-12-09T05:50:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+            "description": "Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.",
+            "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 02:08:01 +0000",
+            "fetched": "2026-12-09T05:50:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+            "description": "The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.",
+            "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 02:02:52 +0000",
+            "fetched": "2026-12-09T05:50:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
+            "description": "The Houthis warned people to evacuate Kingdom Tower, calling it a &#039;legitimate target&#039; ahead of Riyadh strike.",
+            "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 02:02:32 +0000",
+            "fetched": "2026-12-09T05:50:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 06B",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-09T05:50:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-09T05:50:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-09T05:50:44+03:30"
+        }
+    ]
+}

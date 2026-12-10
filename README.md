@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-10 10:06:33
+**Last Update:** 2026-12-10 10:30:37
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** Al Jazeera, Hacker News, BBC, NASA
 
 ---
 
@@ -20,8 +20,8 @@
 <p>an introduction to magical technology known as ultra-wideband(uwb).</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50833907">https://news.ycombinator.com/item?id=50833907</a></p>
-<p>Points: 10</p>
-<p># Comments: 3</p>
+<p>Points: 12</p>
+<p># Comments: 4</p>
 
 🔗 **Read more:** [https://awill.co/uwb-pt1](https://awill.co/uwb-pt1)
 
@@ -36,8 +36,8 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/tiann/iDroid">https://github.com/tiann/iDroid</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50833569">https://news.ycombinator.com/item?id=50833569</a></p>
-<p>Points: 61</p>
-<p># Comments: 14</p>
+<p>Points: 81</p>
+<p># Comments: 21</p>
 
 🔗 **Read more:** [https://github.com/tiann/iDroid](https://github.com/tiann/iDroid)
 
@@ -52,8 +52,8 @@
 **Description:**
 <p>Article URL: <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50833479">https://news.ycombinator.com/item?id=50833479</a></p>
-<p>Points: 158</p>
-<p># Comments: 86</p>
+<p>Points: 180</p>
+<p># Comments: 110</p>
 
 🔗 **Read more:** [https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
 
@@ -98,7 +98,20 @@ After a series of scandals, a £70m investment in maternity care has been announ
 
 ---
 
-### 7. Bangladesh’s BNP is fighting the old regime with a self-inflicted handicap
+### 7. ‘Lives are like hell’: Gaza’s children forced to grow up before their time
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Children in Gaza shoulder adult responsibilities amid loss, displacement, and trauma.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss](https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss)
+
+---
+
+### 8. Bangladesh’s BNP is fighting the old regime with a self-inflicted handicap
 
 **Source:** Al Jazeera
 
@@ -111,7 +124,7 @@ By resisting voter-approved reforms, the BNP is undermining the gains of the Jul
 
 ---
 
-### 8. Tyson Fury wins coin toss during face-off with Anthony Joshua
+### 9. Tyson Fury wins coin toss during face-off with Anthony Joshua
 
 **Source:** Al Jazeera
 
@@ -121,19 +134,6 @@ By resisting voter-approved reforms, the BNP is undermining the gains of the Jul
 Joshua will walk first at Cardiff&#039;s Principality Stadium and then wait for &#039;Gypsy King&#039; Fury on Saturday at 01:00 GMT.
 
 🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss)
-
----
-
-### 9. Israeli who lost parents on October 7 holds government accountable
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Gadi Eisenkot’s pledge to investigate the October 7 attacks would be a relief for victims’ families.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss)
 
 ---
 

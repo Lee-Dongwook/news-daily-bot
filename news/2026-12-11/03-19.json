@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-11T03:19:50+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
+            "description": "<p>Article URL: <a href=\"https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/\">https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50845570\">https://news.ycombinator.com/item?id=50845570</a></p>\n<p>Points: 48</p>\n<p># Comments: 9</p>",
+            "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
+            "published": "Thu, 10 Dec 2026 22:24:02 +0000",
+            "fetched": "2026-12-11T03:19:50+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+            "description": "<p>Article URL: <a href=\"https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure\">https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50844617\">https://news.ycombinator.com/item?id=50844617</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
+            "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+            "published": "Thu, 10 Dec 2026 21:16:05 +0000",
+            "fetched": "2026-12-11T03:19:50+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Bring back netbooks please",
+            "description": "<p>Article URL: <a href=\"https://jetgirl.art/bring-back-netbooks-please/\">https://jetgirl.art/bring-back-netbooks-please/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50844197\">https://news.ycombinator.com/item?id=50844197</a></p>\n<p>Points: 97</p>\n<p># Comments: 100</p>",
+            "url": "https://jetgirl.art/bring-back-netbooks-please/",
+            "published": "Thu, 10 Dec 2026 20:48:43 +0000",
+            "fetched": "2026-12-11T03:19:50+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+            "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+            "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 23:23:00 GMT",
+            "fetched": "2026-12-11T03:19:50+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+            "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+            "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 20:27:58 GMT",
+            "fetched": "2026-12-11T03:19:50+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
+            "description": "Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.",
+            "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 21:08:33 GMT",
+            "fetched": "2026-12-11T03:19:50+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump awarded honorary FBI agent title despite felony convictions",
+            "description": "US President Donald Trump was named an honorary FBI special agent during a FBI graduation ceremony.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 23:39:32 +0000",
+            "fetched": "2026-12-11T03:19:50+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+            "description": "Brazil becomes the first Latin American nation to issue panda bonds, boosting economic collaboration with China.",
+            "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 23:07:06 +0000",
+            "fetched": "2026-12-11T03:19:50+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why is the UK blocking visitor visas for Eritreans?",
+            "description": "The most recent crackdown on immigration from the British government.",
+            "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 22:19:37 +0000",
+            "fetched": "2026-12-11T03:19:50+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-11T03:19:50+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-11T03:19:50+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006",
+            "published": "2026-12-07T09:39:00Z",
+            "fetched": "2026-12-11T03:19:50+03:30"
+        }
+    ]
+}

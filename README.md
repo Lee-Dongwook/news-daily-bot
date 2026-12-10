@@ -1,138 +1,139 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-09 20:35:50
+**Last Update:** 2026-12-10 10:06:33
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera, Hacker News
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. AI's water use is colossal – scientists are now revealing just how big
+### 1. Show HN: Ultra-wideband pt. 1 – how it works
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.nature.com/articles/d41586-026-04017-8">https://www.nature.com/articles/d41586-026-04017-8</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50824941">https://news.ycombinator.com/item?id=50824941</a></p>
-<p>Points: 24</p>
-<p># Comments: 7</p>
+<p>an introduction to magical technology known as ultra-wideband(uwb).</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50833907">https://news.ycombinator.com/item?id=50833907</a></p>
+<p>Points: 10</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://www.nature.com/articles/d41586-026-04017-8](https://www.nature.com/articles/d41586-026-04017-8)
+🔗 **Read more:** [https://awill.co/uwb-pt1](https://awill.co/uwb-pt1)
 
 ---
 
-### 2. Hetzner threatened to lock out BetterStack
+### 2. Run iOS 27 as an App on Android
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://betterstack.com/blog/hetzner-locks-our-servers/">https://betterstack.com/blog/hetzner-locks-our-servers/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50823972">https://news.ycombinator.com/item?id=50823972</a></p>
-<p>Points: 99</p>
-<p># Comments: 46</p>
+<p>Article URL: <a href="https://github.com/tiann/iDroid">https://github.com/tiann/iDroid</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50833569">https://news.ycombinator.com/item?id=50833569</a></p>
+<p>Points: 61</p>
+<p># Comments: 14</p>
 
-🔗 **Read more:** [https://betterstack.com/blog/hetzner-locks-our-servers/](https://betterstack.com/blog/hetzner-locks-our-servers/)
+🔗 **Read more:** [https://github.com/tiann/iDroid](https://github.com/tiann/iDroid)
 
 ---
 
-### 3. Theta. The first foundation model of neural networks
+### 3. US draft law that could restrict publication of open weights AI models [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://weightspacelabs.ai/theta/">https://weightspacelabs.ai/theta/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50823377">https://news.ycombinator.com/item?id=50823377</a></p>
-<p>Points: 167</p>
-<p># Comments: 78</p>
+<p>Article URL: <a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50833479">https://news.ycombinator.com/item?id=50833479</a></p>
+<p>Points: 158</p>
+<p># Comments: 86</p>
 
-🔗 **Read more:** [https://weightspacelabs.ai/theta/](https://weightspacelabs.ai/theta/)
+🔗 **Read more:** [https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
 
 ---
 
-### 4. Councils warn adding BBC levy to council tax could see non-payment rise
+### 4. Next year 'virtually certain' to be world's hottest on record, says Met Office
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister was asked about adding a charge to utility bills or streaming subscriptions, to replace the licence fee.
+The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Andrew Tate charged in UK with sexual activity with a child
+### 5. Why this super El Niño is raising new questions about our changing climate
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.
+A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. National Insurance numbers stolen in Hargreaves Lansdown cyber attack
+### 6. Every pregnant woman in England to have named midwife in maternity overhaul
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Other personal information including names and dates of birth have been compromised in the incident.
+After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Lawmakers strip US-Israel integration section from Pentagon funding package
+### 7. Bangladesh’s BNP is fighting the old regime with a self-inflicted handicap
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Advocates say new bill removes measure to integrate US-Israel military industries, in major victory.
+By resisting voter-approved reforms, the BNP is undermining the gains of the July revolution.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/10/bangladeshs-bnp-is-fighting-the-old-regime-with-a-self-inflicted-handicap?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/10/bangladeshs-bnp-is-fighting-the-old-regime-with-a-self-inflicted-handicap?traffic_source=rss)
 
 ---
 
-### 8. Qatar sculpture sets Guinness World Record with 21,689 participants
+### 8. Tyson Fury wins coin toss during face-off with Anthony Joshua
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Qatar sculpture sets Guinness World Record with 21,689 participants
+Joshua will walk first at Cardiff&#039;s Principality Stadium and then wait for &#039;Gypsy King&#039; Fury on Saturday at 01:00 GMT.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/qatar-sculpture-sets-guinness-world-record-with-21689-participants?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/qatar-sculpture-sets-guinness-world-record-with-21689-participants?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss)
 
 ---
 
-### 9. Does the world still need OPEC?
+### 9. Israeli who lost parents on October 7 holds government accountable
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-As OPEC Plus turns 10, a looming oil glut and increasing US and Chinese influence could reshape global energy markets.
+Gadi Eisenkot’s pledge to investigate the October 7 attacks would be a relief for victims’ families.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss](https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss)
 
 ---
 
@@ -149,20 +150,7 @@ Natural event: Severe Storms
 
 ---
 
-### 11. Tropical Cyclone Xavier
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868)
-
----
-
-### 12. Tropical Cyclone Bertrand
+### 11. Tropical Cyclone Bertrand
 
 **Source:** NASA
 
@@ -172,6 +160,19 @@ Natural event: Severe Storms
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
+
+---
+
+### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866)
 
 ---
 

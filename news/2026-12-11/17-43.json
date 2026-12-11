@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-11T17:43:15+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+            "description": "<p>Article URL: <a href=\"https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants\">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50852005\">https://news.ycombinator.com/item?id=50852005</a></p>\n<p>Points: 470</p>\n<p># Comments: 196</p>",
+            "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+            "published": "Fri, 11 Dec 2026 12:28:05 +0000",
+            "fetched": "2026-12-11T17:43:15+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+            "description": "<p>Article URL: <a href=\"https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/\">https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50851912\">https://news.ycombinator.com/item?id=50851912</a></p>\n<p>Points: 174</p>\n<p># Comments: 60</p>",
+            "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+            "published": "Fri, 11 Dec 2026 12:16:48 +0000",
+            "fetched": "2026-12-11T17:43:15+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+            "description": "<p>Article URL: <a href=\"https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/\">https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50850750\">https://news.ycombinator.com/item?id=50850750</a></p>\n<p>Points: 152</p>\n<p># Comments: 73</p>",
+            "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+            "published": "Fri, 11 Dec 2026 09:42:28 +0000",
+            "fetched": "2026-12-11T17:43:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+            "description": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+            "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 09:45:23 GMT",
+            "fetched": "2026-12-11T17:43:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+            "description": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
+            "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 14:01:33 GMT",
+            "fetched": "2026-12-11T17:43:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+            "description": "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
+            "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 12:20:40 GMT",
+            "fetched": "2026-12-11T17:43:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Man City boss Maresca ‘cannot speak’ about Chelsea exit ahead of reunion",
+            "description": "Manchester City face Chelsea in the Premier League, but Enzo Maresca cannot expand on his &#039;worst 48 hours&#039; at the Blues.",
+            "url": "https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 14:03:39 +0000",
+            "fetched": "2026-12-11T17:43:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why is Canada launching its first foreign spy agency?",
+            "description": "Analysts say strained ties with Trump&#039;s US are prompting Ottawa to rely less on US intelligence.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 14:02:06 +0000",
+            "fetched": "2026-12-11T17:43:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "LIVE: FIFA Women’s World Cup 2027 draw",
+            "description": "Follow updates and live build-up to the draw for the 2027 FIFA Women&#039;s World Cup in Brazil.",
+            "url": "https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 13:57:45 +0000",
+            "fetched": "2026-12-11T17:43:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-11T17:43:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-11T17:43:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006",
+            "published": "2026-12-07T09:39:00Z",
+            "fetched": "2026-12-11T17:43:15+03:30"
+        }
+    ]
+}

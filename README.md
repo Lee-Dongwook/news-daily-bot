@@ -1,94 +1,142 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-11 03:56:38
+**Last Update:** 2026-12-11 17:43:15
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera
+**Sources:** Hacker News, BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote
+### 1. Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50852005">https://news.ycombinator.com/item?id=50852005</a></p>
+<p>Points: 470</p>
+<p># Comments: 196</p>
+
+🔗 **Read more:** [https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
+
+---
+
+### 2. Whoops We All Relied on Microsoft and Got Burned Again
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/">https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50851912">https://news.ycombinator.com/item?id=50851912</a></p>
+<p>Points: 174</p>
+<p># Comments: 60</p>
+
+🔗 **Read more:** [https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)
+
+---
+
+### 3. Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/">https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50850750">https://news.ycombinator.com/item?id=50850750</a></p>
+<p>Points: 152</p>
+<p># Comments: 73</p>
+
+🔗 **Read more:** [https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
+
+---
+
+### 4. Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister.
+Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. Gadi Eisenkot is Israel's new PM – how could it change the country?
+### 5. Car bomb kills three senior Ukrainian military figures in centre of Kyiv
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.
+Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a "terrorist act".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
+### 6. 'No siren, no warning': At scene of Kyiv car bomb attack
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.
+BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Kenya’s femicide crisis: When home is no longer safe
+### 7. Man City boss Maresca ‘cannot speak’ about Chelsea exit ahead of reunion
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Despite legal reforms, rights activists say gaps in protection and justice leave women at risk.
+Manchester City face Chelsea in the Premier League, but Enzo Maresca cannot expand on his &#039;worst 48 hours&#039; at the Blues.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss)
 
 ---
 
-### 5. Iran war live: Tehran closes some schools to save energy as shortages hit
+### 8. Why is Canada launching its first foreign spy agency?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Tehran closes some schools and universities to save energy as shortages worsen during nine months of war with US.
+Analysts say strained ties with Trump&#039;s US are prompting Ottawa to rely less on US intelligence.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss)
 
 ---
 
-### 6. Raging floods deluge parts of northeast Afghanistan
+### 9. LIVE: FIFA Women’s World Cup 2027 draw
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Afghanistan news outlets have published videos showing devastating floods in the northeastern province of Badakhshan.
+Follow updates and live build-up to the draw for the 2027 FIFA Women&#039;s World Cup in Brazil.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw?traffic_source=rss)
 
 ---
 
-### 7. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
+### 10. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Wildfires
 
 ---
 
-### 8. Tropical Cyclone Kaani
+### 11. Tropical Cyclone Kaani
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Severe Storms
 
 ---
 
-### 9. Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas
+### 12. Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas
 
 **Source:** NASA
 

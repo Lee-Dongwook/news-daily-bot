@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-11 17:43:15
+**Last Update:** 2026-12-11 19:00:22
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, NASA, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act
+### 1. Radius
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://earendil.com/posts/radius/">https://earendil.com/posts/radius/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50853931">https://news.ycombinator.com/item?id=50853931</a></p>
+<p>Points: 14</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://earendil.com/posts/radius/](https://earendil.com/posts/radius/)
+
+---
+
+### 2. HashiCorp hasn't updated about the breach since 44 hours
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://twitter.com/GergelyOrosz/status/2131369752366821563">https://twitter.com/GergelyOrosz/status/2131369752366821563</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50852885">https://news.ycombinator.com/item?id=50852885</a></p>
+<p>Points: 55</p>
+<p># Comments: 12</p>
+
+🔗 **Read more:** [https://twitter.com/GergelyOrosz/status/2131369752366821563](https://twitter.com/GergelyOrosz/status/2131369752366821563)
+
+---
+
+### 3. Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act
 
 **Source:** Hacker News
 
@@ -19,72 +51,14 @@
 **Description:**
 <p>Article URL: <a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50852005">https://news.ycombinator.com/item?id=50852005</a></p>
-<p>Points: 470</p>
-<p># Comments: 196</p>
+<p>Points: 1015</p>
+<p># Comments: 418</p>
 
 🔗 **Read more:** [https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
 
 ---
 
-### 2. Whoops We All Relied on Microsoft and Got Burned Again
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/">https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50851912">https://news.ycombinator.com/item?id=50851912</a></p>
-<p>Points: 174</p>
-<p># Comments: 60</p>
-
-🔗 **Read more:** [https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)
-
----
-
-### 3. Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/">https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50850750">https://news.ycombinator.com/item?id=50850750</a></p>
-<p>Points: 152</p>
-<p># Comments: 73</p>
-
-🔗 **Read more:** [https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
-
----
-
-### 4. Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. Car bomb kills three senior Ukrainian military figures in centre of Kyiv
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a "terrorist act".
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. 'No siren, no warning': At scene of Kyiv car bomb attack
+### 4. 'No siren, no warning': At scene of Kyiv car bomb attack
 
 **Source:** BBC
 
@@ -97,42 +71,68 @@ BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukra
 
 ---
 
-### 7. Man City boss Maresca ‘cannot speak’ about Chelsea exit ahead of reunion
+### 5. Worst A&Es for corridor care revealed - is your local hospital one of them?
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Manchester City face Chelsea in the Premier League, but Enzo Maresca cannot expand on his &#039;worst 48 hours&#039; at the Blues.
+Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. Why is Canada launching its first foreign spy agency?
+### 6. Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Analysts say strained ties with Trump&#039;s US are prompting Ottawa to rely less on US intelligence.
+After decades in politics, the mantra "we don't resign, we fight" still defines his zeitgeist, writes BBC's chief international correspondent.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 9. LIVE: FIFA Women’s World Cup 2027 draw
+### 7. Al Jazeera reports from scene of suspected Kyiv car bomb
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Follow updates and live build-up to the draw for the 2027 FIFA Women&#039;s World Cup in Brazil.
+Reports from Ukraine say three senior military figures were among four people killed in an explosion that struck Kyiv
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss)
+
+---
+
+### 8. DR Congo Ebola cases top 13,000 as insecurity plagues affected areas
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Escalating violence and lack of vaccine for Bundibugyo strain are hampering efforts to control the spread.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss)
+
+---
+
+### 9. ‘The era of colonial domination is over’ says Ghana’s president
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Ghana’s President John Mahama urged Africa to reap the rewards of its own mineral wealth.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss)
 
 ---
 
@@ -162,16 +162,16 @@ Natural event: Severe Storms
 
 ---
 
-### 12. Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas
+### 12. Karangtang Volcano, Indonesia
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Volcanoes
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010)
 
 ---
 

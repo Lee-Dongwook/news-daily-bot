@@ -1,64 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-11 03:19:50
+**Last Update:** 2026-12-11 03:56:38
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** BBC, Al Jazeera, NASA, Hacker News
+**Sources:** NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Foreign Hackers Reportedly Breached U.S. Cyber Command
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/">https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50845570">https://news.ycombinator.com/item?id=50845570</a></p>
-<p>Points: 48</p>
-<p># Comments: 9</p>
-
-🔗 **Read more:** [https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/](https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/)
-
----
-
-### 2. Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure">https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50844617">https://news.ycombinator.com/item?id=50844617</a></p>
-<p>Points: 0</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure](https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure)
-
----
-
-### 3. Bring back netbooks please
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://jetgirl.art/bring-back-netbooks-please/">https://jetgirl.art/bring-back-netbooks-please/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50844197">https://news.ycombinator.com/item?id=50844197</a></p>
-<p>Points: 97</p>
-<p># Comments: 100</p>
-
-🔗 **Read more:** [https://jetgirl.art/bring-back-netbooks-please/](https://jetgirl.art/bring-back-netbooks-please/)
-
----
-
-### 4. Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote
+### 1. Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote
 
 **Source:** BBC
 
@@ -71,7 +23,7 @@ The former military chief vowed to "change the course" of the country after repl
 
 ---
 
-### 5. Gadi Eisenkot is Israel's new PM – how could it change the country?
+### 2. Gadi Eisenkot is Israel's new PM – how could it change the country?
 
 **Source:** BBC
 
@@ -84,7 +36,7 @@ The former military chief has led the most diverse coalition in Israel's history
 
 ---
 
-### 6. Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
+### 3. Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67
 
 **Source:** BBC
 
@@ -97,46 +49,46 @@ Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This
 
 ---
 
-### 7. Trump awarded honorary FBI agent title despite felony convictions
+### 4. Kenya’s femicide crisis: When home is no longer safe
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Donald Trump was named an honorary FBI special agent during a FBI graduation ceremony.
+Despite legal reforms, rights activists say gaps in protection and justice leave women at risk.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss)
 
 ---
 
-### 8. Can Brazil’s ‘panda bonds’ in China undercut the US dollar?
+### 5. Iran war live: Tehran closes some schools to save energy as shortages hit
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Brazil becomes the first Latin American nation to issue panda bonds, boosting economic collaboration with China.
+Tehran closes some schools and universities to save energy as shortages worsen during nine months of war with US.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss](https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss)
 
 ---
 
-### 9. Why is the UK blocking visitor visas for Eritreans?
+### 6. Raging floods deluge parts of northeast Afghanistan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The most recent crackdown on immigration from the British government.
+Afghanistan news outlets have published videos showing devastating floods in the northeastern province of Badakhshan.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss](https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss)
 
 ---
 
-### 10. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
+### 7. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Tropical Cyclone Kaani
+### 8. Tropical Cyclone Kaani
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Severe Storms
 
 ---
 
-### 12. Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas
+### 9. Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas
 
 **Source:** NASA
 

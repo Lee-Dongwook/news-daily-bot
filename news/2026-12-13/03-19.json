@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-13T03:19:17+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+            "description": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+            "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 12 Dec 2026 21:08:28 GMT",
+            "fetched": "2026-12-13T03:19:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+            "description": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+            "url": "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 12 Dec 2026 17:03:36 GMT",
+            "fetched": "2026-12-13T03:19:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
+            "description": "The prime minister released a list of 54 events and meetings involving figures from the club on Friday",
+            "url": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 12 Dec 2026 12:37:23 GMT",
+            "fetched": "2026-12-13T03:19:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump condemns Milwaukee mosque shooting",
+            "description": "US President Donald Trump condemned the deadly Milwaukee mosque shooting, describing it as a &quot;terrible thing&quot;.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+            "published": "Sat, 12 Dec 2026 23:35:36 +0000",
+            "fetched": "2026-12-13T03:19:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+            "description": "Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
+            "published": "Sat, 12 Dec 2026 23:06:57 +0000",
+            "fetched": "2026-12-13T03:19:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Tens of thousands rally against far-right AfD across Germany",
+            "description": "Mass protests held after a far-right politician was elected state premier for the first time since the Nazi era.",
+            "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
+            "published": "Sat, 12 Dec 2026 22:55:58 +0000",
+            "fetched": "2026-12-13T03:19:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-13T03:19:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-13T03:19:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Karangtang Volcano, Indonesia",
+            "description": "Natural event: Volcanoes",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+            "published": "2026-12-08T00:00:00Z",
+            "fetched": "2026-12-13T03:19:17+03:30"
+        }
+    ]
+}

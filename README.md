@@ -1,142 +1,94 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-12 11:47:43
+**Last Update:** 2026-12-13 03:19:17
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Humans Have Rights. Machines Do Not
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://spectrum.ieee.org/human-vs-machine-rights">https://spectrum.ieee.org/human-vs-machine-rights</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50863491">https://news.ycombinator.com/item?id=50863491</a></p>
-<p>Points: 31</p>
-<p># Comments: 3</p>
-
-🔗 **Read more:** [https://spectrum.ieee.org/human-vs-machine-rights](https://spectrum.ieee.org/human-vs-machine-rights)
-
----
-
-### 2. Search smuggling: AI rigs its research to prove its point
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">https://www.danshapiro.com/blog/2026/12/search-smuggling/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50863065">https://news.ycombinator.com/item?id=50863065</a></p>
-<p>Points: 40</p>
-<p># Comments: 6</p>
-
-🔗 **Read more:** [https://www.danshapiro.com/blog/2026/12/search-smuggling/](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
-
----
-
-### 3. Notes on the TRACE Act
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://neilmacintyre.com/posts/trace-act/">https://neilmacintyre.com/posts/trace-act/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50862859">https://news.ycombinator.com/item?id=50862859</a></p>
-<p>Points: 75</p>
-<p># Comments: 19</p>
-
-🔗 **Read more:** [https://neilmacintyre.com/posts/trace-act/](https://neilmacintyre.com/posts/trace-act/)
-
----
-
-### 4. Burnham insists 10-year-plan will show he can face up to decisions
+### 1. Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister is due to set out his long-term vision for the country next week.
+The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Fury and Joshua - the end of an era, but not the farewell boxing wanted
+### 2. 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.
+A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.
 
-🔗 **Read more:** [https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Outdated 'no water' advice for surgery patients scrapped by NHS
+### 3. Chris Mason: Burnham's Manchester City dealings are about much more than football
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.
+The prime minister released a list of 54 events and meetings involving figures from the club on Friday
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. US Senate passes bill to avert government shutdown, sending it to Trump
+### 4. Trump condemns Milwaukee mosque shooting
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate.
+US President Donald Trump condemned the deadly Milwaukee mosque shooting, describing it as a &quot;terrible thing&quot;.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss)
 
 ---
 
-### 8. Hezbollah supporters close Beirut roads overnight before planned march
+### 5. Ben-Gvir sprayed with sewage water during anti-Eisenkot protest
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Standoff with the Lebanese government continues as protesters clash with security forces.
+Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss)
 
 ---
 
-### 9. Palestinian basketball player Musa killed in Israeli attack on Gaza
+### 6. Tens of thousands rally against far-right AfD across Germany
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.
+Mass protests held after a far-right politician was elected state premier for the first time since the Nazi era.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss)
 
 ---
 
-### 10. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
+### 7. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Tropical Cyclone Kaani
+### 8. Tropical Cyclone Kaani
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Severe Storms
 
 ---
 
-### 12. Karangtang Volcano, Indonesia
+### 9. Karangtang Volcano, Indonesia
 
 **Source:** NASA
 

@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-12 10:57:52
+**Last Update:** 2026-12-12 11:47:43
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Search Smuggling: How Your AI Rigs Its Research to Prove Its Point
+### 1. Humans Have Rights. Machines Do Not
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://spectrum.ieee.org/human-vs-machine-rights">https://spectrum.ieee.org/human-vs-machine-rights</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50863491">https://news.ycombinator.com/item?id=50863491</a></p>
+<p>Points: 31</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://spectrum.ieee.org/human-vs-machine-rights](https://spectrum.ieee.org/human-vs-machine-rights)
+
+---
+
+### 2. Search smuggling: AI rigs its research to prove its point
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">https://www.danshapiro.com/blog/2026/12/search-smuggling/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50863065">https://news.ycombinator.com/item?id=50863065</a></p>
-<p>Points: 8</p>
-<p># Comments: 0</p>
+<p>Points: 40</p>
+<p># Comments: 6</p>
 
 🔗 **Read more:** [https://www.danshapiro.com/blog/2026/12/search-smuggling/](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
 
 ---
 
-### 2. Notes on the TRACE Act
+### 3. Notes on the TRACE Act
 
 **Source:** Hacker News
 
@@ -35,43 +51,14 @@
 **Description:**
 <p>Article URL: <a href="https://neilmacintyre.com/posts/trace-act/">https://neilmacintyre.com/posts/trace-act/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50862859">https://news.ycombinator.com/item?id=50862859</a></p>
-<p>Points: 45</p>
-<p># Comments: 16</p>
+<p>Points: 75</p>
+<p># Comments: 19</p>
 
 🔗 **Read more:** [https://neilmacintyre.com/posts/trace-act/](https://neilmacintyre.com/posts/trace-act/)
 
 ---
 
-### 3. Interoperable Context
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://interoperable-context.org/en/letter">https://interoperable-context.org/en/letter</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50862783">https://news.ycombinator.com/item?id=50862783</a></p>
-<p>Points: 7</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [https://interoperable-context.org/en/letter](https://interoperable-context.org/en/letter)
-
----
-
-### 4. Burnham releases list of 54 events showing dealings with Manchester City
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The prime minister has insisted details of his dealings with the club will show he "acted in the right way".
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. Burnham insists 10-year-plan will show he can face up to decisions
+### 4. Burnham insists 10-year-plan will show he can face up to decisions
 
 **Source:** BBC
 
@@ -84,20 +71,59 @@ The prime minister is due to set out his long-term vision for the country next w
 
 ---
 
-### 6. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+### 5. Fury and Joshua - the end of an era, but not the farewell boxing wanted
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
+Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Palestinian basketball player Musa killed in Israeli attack on Gaza
+### 6. Outdated 'no water' advice for surgery patients scrapped by NHS
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 7. US Senate passes bill to avert government shutdown, sending it to Trump
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss)
+
+---
+
+### 8. Hezbollah supporters close Beirut roads overnight before planned march
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Standoff with the Lebanese government continues as protesters clash with security forces.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss)
+
+---
+
+### 9. Palestinian basketball player Musa killed in Israeli attack on Gaza
 
 **Source:** Al Jazeera
 
@@ -107,32 +133,6 @@ Putin and Zelensky held separate calls with Trump to discuss a planned prisoner 
 Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.
 
 🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss)
-
----
-
-### 8. Real-life ‘Up’ house lifts off in California with 600+ balloons
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Pilot Jonathan Trappe launched ‘The Challenge Cluster’, a house with 600+ helium balloons tied to it.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_real-life-up-house-lifts-off-with-600-balloons-121226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_real-life-up-house-lifts-off-with-600-balloons-121226?traffic_source=rss)
-
----
-
-### 9. Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-UNHCR and rights groups have warned that returnees face serious risks, including persecution.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss)
 
 ---
 

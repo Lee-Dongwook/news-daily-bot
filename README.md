@@ -1,16 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-13 03:19:17
+**Last Update:** 2026-12-13 03:49:15
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700
+### 1. Why JRR Tolkien never goes out of date
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date">https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50870982">https://news.ycombinator.com/item?id=50870982</a></p>
+<p>Points: 21</p>
+<p># Comments: 13</p>
+
+🔗 **Read more:** [https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date)
+
+---
+
+### 2. OpenAI's proof of the Extended Riemann Hypothesis passes lean checks
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://math.mit.edu/~drew/erh/">https://math.mit.edu/~drew/erh/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50870672">https://news.ycombinator.com/item?id=50870672</a></p>
+<p>Points: 59</p>
+<p># Comments: 9</p>
+
+🔗 **Read more:** [https://math.mit.edu/~drew/erh/](https://math.mit.edu/~drew/erh/)
+
+---
+
+### 3. Algebraic Independence of Odd Zeta Values [pdf]
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf">https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50870425">https://news.ycombinator.com/item?id=50870425</a></p>
+<p>Points: 16</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf)
+
+---
+
+### 4. Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700
 
 **Source:** BBC
 
@@ -23,7 +71,7 @@ The country's Seismological Survey says it recorded more than 10 detonations wit
 
 ---
 
-### 2. 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast
+### 5. 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast
 
 **Source:** BBC
 
@@ -36,20 +84,46 @@ A massive blast at a Serbian explosives factory has killed 11 people and injured
 
 ---
 
-### 3. Chris Mason: Burnham's Manchester City dealings are about much more than football
+### 6. A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister released a list of 54 events and meetings involving figures from the club on Friday
+Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Trump condemns Milwaukee mosque shooting
+### 7. Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss)
+
+---
+
+### 8. Ben-Gvir sprayed by water cannon during anti-Eisenkot protest
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss)
+
+---
+
+### 9. Trump condemns Milwaukee mosque shooting
 
 **Source:** Al Jazeera
 
@@ -62,33 +136,7 @@ US President Donald Trump condemned the deadly Milwaukee mosque shooting, descri
 
 ---
 
-### 5. Ben-Gvir sprayed with sewage water during anti-Eisenkot protest
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss)
-
----
-
-### 6. Tens of thousands rally against far-right AfD across Germany
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Mass protests held after a far-right politician was elected state premier for the first time since the Nazi era.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss)
-
----
-
-### 7. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
+### 10. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Wildfires
 
 ---
 
-### 8. Tropical Cyclone Kaani
+### 11. Tropical Cyclone Kaani
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Severe Storms
 
 ---
 
-### 9. Karangtang Volcano, Indonesia
+### 12. Karangtang Volcano, Indonesia
 
 **Source:** NASA
 

@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-13 03:49:15
+**Last Update:** 2026-12-13 15:53:47
 
 **Total News:** 12
 
@@ -10,129 +10,129 @@
 
 ## 📰 Latest News
 
-### 1. Why JRR Tolkien never goes out of date
+### 1. Disappearing White Christmas
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date">https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50870982">https://news.ycombinator.com/item?id=50870982</a></p>
-<p>Points: 21</p>
-<p># Comments: 13</p>
+<p>Article URL: <a href="https://www.adriankrebs.ch/blog/white-christmas/">https://www.adriankrebs.ch/blog/white-christmas/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50874752">https://news.ycombinator.com/item?id=50874752</a></p>
+<p>Points: 12</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date)
+🔗 **Read more:** [https://www.adriankrebs.ch/blog/white-christmas/](https://www.adriankrebs.ch/blog/white-christmas/)
 
 ---
 
-### 2. OpenAI's proof of the Extended Riemann Hypothesis passes lean checks
+### 2. Ace Music V1 Flash: Local open weight text to song
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://math.mit.edu/~drew/erh/">https://math.mit.edu/~drew/erh/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50870672">https://news.ycombinator.com/item?id=50870672</a></p>
-<p>Points: 59</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash">https://github.com/ACE-Music/ACE-Music-V1-Flash</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50874344">https://news.ycombinator.com/item?id=50874344</a></p>
+<p>Points: 31</p>
+<p># Comments: 39</p>
 
-🔗 **Read more:** [https://math.mit.edu/~drew/erh/](https://math.mit.edu/~drew/erh/)
+🔗 **Read more:** [https://github.com/ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)
 
 ---
 
-### 3. Algebraic Independence of Odd Zeta Values [pdf]
+### 3. Tracing PostgreSQL Production Builds with eBPF and Dwarf
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf">https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50870425">https://news.ycombinator.com/item?id=50870425</a></p>
-<p>Points: 16</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html">https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50874099">https://news.ycombinator.com/item?id=50874099</a></p>
+<p>Points: 17</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf)
+🔗 **Read more:** [https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html)
 
 ---
 
-### 4. Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700
+### 4. Buckingham Palace issued warning over Andrew bankers’ North Korea links
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
+The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast
+### 5. Watch: Smoke rises from site of Serbia blast as cause remains unclear
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.
+The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'
+### 6. Burnham says plan will address 'social vandalism' of austerity
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.
+Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza
+### 7. Nigerian presidential candidate survives assassination attempt, party says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.
+Former Vice President Atiku Abubakar is set to challenge President Bola Tinubu in January&#039;s election.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss)
 
 ---
 
-### 8. Ben-Gvir sprayed by water cannon during anti-Eisenkot protest
+### 8. How AI deepfakes are being used against Arab women
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.
+Arab women say they have few legal protections when deepfakes are used against them.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss)
 
 ---
 
-### 9. Trump condemns Milwaukee mosque shooting
+### 9. India, Canada announce trade deal: How do they each gain?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Donald Trump condemned the deadly Milwaukee mosque shooting, describing it as a &quot;terrible thing&quot;.
+PMs Narendra Modi and Mark Carney hail &#039;new momentum&#039; in relationship after finalising the free trade agreement.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss)
 
 ---
 

@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-13 15:53:47
+**Last Update:** 2026-12-13 17:09:37
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Disappearing White Christmas
+### 1. As medical bills crush Americans, healthcare CEOs take home $4.3B
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/">https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50875995">https://news.ycombinator.com/item?id=50875995</a></p>
+<p>Points: 32</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)
+
+---
+
+### 2. Engineered fabric cools skin by up to 12°C in extreme heat
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat">https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50875205">https://news.ycombinator.com/item?id=50875205</a></p>
+<p>Points: 32</p>
+<p># Comments: 23</p>
+
+🔗 **Read more:** [https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
+
+---
+
+### 3. Disappearing White Christmas
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://www.adriankrebs.ch/blog/white-christmas/">https://www.adriankrebs.ch/blog/white-christmas/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50874752">https://news.ycombinator.com/item?id=50874752</a></p>
-<p>Points: 12</p>
-<p># Comments: 6</p>
+<p>Points: 70</p>
+<p># Comments: 37</p>
 
 🔗 **Read more:** [https://www.adriankrebs.ch/blog/white-christmas/](https://www.adriankrebs.ch/blog/white-christmas/)
-
----
-
-### 2. Ace Music V1 Flash: Local open weight text to song
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash">https://github.com/ACE-Music/ACE-Music-V1-Flash</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50874344">https://news.ycombinator.com/item?id=50874344</a></p>
-<p>Points: 31</p>
-<p># Comments: 39</p>
-
-🔗 **Read more:** [https://github.com/ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)
-
----
-
-### 3. Tracing PostgreSQL Production Builds with eBPF and Dwarf
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html">https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50874099">https://news.ycombinator.com/item?id=50874099</a></p>
-<p>Points: 17</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html)
 
 ---
 
@@ -71,68 +71,68 @@ The Palace relayed information about ex-Prince Andrew's business associates to a
 
 ---
 
-### 5. Watch: Smoke rises from site of Serbia blast as cause remains unclear
+### 5. Serbian town of Baric shows widespread damage after factory explosion
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.
+Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Burnham says plan will address 'social vandalism' of austerity
+### 6. Sensible that BBC is funded by 'everyone', director general says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
+The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Nigerian presidential candidate survives assassination attempt, party says
+### 7. Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Former Vice President Atiku Abubakar is set to challenge President Bola Tinubu in January&#039;s election.
+South African side beat Brazil’s Palmeiras 5-4 on penalties to set up final with holders PSG.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss)
 
 ---
 
-### 8. How AI deepfakes are being used against Arab women
+### 8. Why Hezbollah explosives case triggered Beirut street protests and crisis
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Arab women say they have few legal protections when deepfakes are used against them.
+Hezbollah is worried the referral of the case is &#039;existential&#039;, analysts say.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss](https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss)
 
 ---
 
-### 9. India, Canada announce trade deal: How do they each gain?
+### 9. How war is reshaping business, trade and the economy in Sudan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-PMs Narendra Modi and Mark Carney hail &#039;new momentum&#039; in relationship after finalising the free trade agreement.
+Companies in Sudan are struggling to do business in a country divided by war.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss)
 
 ---
 

@@ -1,155 +1,142 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-14 08:40:10
+**Last Update:** 2026-12-15 01:34:18
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** BBC, Hacker News, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. MIT professors envision a new university to address engineer shortage
+### 1. Unauthorized access to the information system of France's Ministry of Finance
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57">https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50884989">https://news.ycombinator.com/item?id=50884989</a></p>
-<p>Points: 5</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/">https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50897197">https://news.ycombinator.com/item?id=50897197</a></p>
+<p>Points: 13</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57](https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57)
+🔗 **Read more:** [https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
 
 ---
 
-### 2. Young viewers are losing interest in AI-made content
+### 2. MacBooks can feel what you type: read keystrokes from the built-in motion sensor
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50883914">https://news.ycombinator.com/item?id=50883914</a></p>
-<p>Points: 240</p>
-<p># Comments: 250</p>
+<p>Article URL: <a href="https://github.com/ds-kimi/keytremor">https://github.com/ds-kimi/keytremor</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50896804">https://news.ycombinator.com/item?id=50896804</a></p>
+<p>Points: 64</p>
+<p># Comments: 18</p>
 
-🔗 **Read more:** [https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
+🔗 **Read more:** [https://github.com/ds-kimi/keytremor](https://github.com/ds-kimi/keytremor)
 
 ---
 
-### 3. Photographic VR at 30 FPS on a 90 MHz Pentium in 1994
+### 3. Show HN: SVG that boots Linux
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://colo.to/vtv.html">https://colo.to/vtv.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50883499">https://news.ycombinator.com/item?id=50883499</a></p>
-<p>Points: 55</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://svglinux.pages.dev">https://svglinux.pages.dev</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50896787">https://news.ycombinator.com/item?id=50896787</a></p>
+<p>Points: 18</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://colo.to/vtv.html](https://colo.to/vtv.html)
+🔗 **Read more:** [https://svglinux.pages.dev](https://svglinux.pages.dev)
 
 ---
 
-### 4. Burnham will call out Putin if he joins G20 via video
+### 4. 'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
+The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Survivors to address grooming gangs inquiry as public hearings begin
+### 5. A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.
+BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. BP agrees $3.6bn deal to exit North Sea after 60 years
+### 6. Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
+Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Trump ‘not happy’ with Houthi targeting of Saudi Arabia
+### 7. Lebanon judge acts on Beirut port blast: Who could be held responsible?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.
+Embattled judge has issued multiple summonses in the highly sensitive case, six years after the devastating blast.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss)
 
 ---
 
-### 8. Australia’s Albanese calls for human oversight as AI cyberattacks escalate
+### 8. EU’s Kallas headed to Israel for talks with new gov’t on potential reset
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Opposition says Australia is &#039;under cyber siege&#039; as data of millions exposed in tsunami of hacks.
+EU&#039;s chief diplomat calls first signs from new Israeli government on Gaza and occupied West Bank &#039;positive&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss)
 
 ---
 
-### 9. Earthquake in northwest China kills at least 39
+### 9. How do the Houthis keep attacking Saudi Arabia?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The quake in Gansu kills 37 in the province and two more in the neighbouring region of Ningxia, state media report.
+Yemen’s Houthis are attacking Saudi Arabia with increasing frequency and intensity.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss)
-
----
-
-### 10. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss)
 
 ---
 
-### 11. Tropical Cyclone Kaani
+### 10. Tropical Cyclone Yani
 
 **Source:** NASA
 
@@ -158,20 +145,33 @@ Natural event: Wildfires
 **Description:**
 Natural event: Severe Storms
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088)
 
 ---
 
-### 12. Karangtang Volcano, Indonesia
+### 11. Wildfire Marsh 2, Yuma, Arizona
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Volcanoes
+Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140)
+
+---
+
+### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141)
 
 ---
 

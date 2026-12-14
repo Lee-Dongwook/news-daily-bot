@@ -1,28 +1,28 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-14 07:42:24
+**Last Update:** 2026-12-14 08:40:10
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: A robot that physically operate an iPhone
+### 1. MIT professors envision a new university to address engineer shortage
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/physiclaw/PhysiClaw">https://github.com/physiclaw/PhysiClaw</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50884028">https://news.ycombinator.com/item?id=50884028</a></p>
-<p>Points: 11</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57">https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50884989">https://news.ycombinator.com/item?id=50884989</a></p>
+<p>Points: 5</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://github.com/physiclaw/PhysiClaw](https://github.com/physiclaw/PhysiClaw)
+🔗 **Read more:** [https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57](https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57)
 
 ---
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50883914">https://news.ycombinator.com/item?id=50883914</a></p>
-<p>Points: 159</p>
-<p># Comments: 159</p>
+<p>Points: 240</p>
+<p># Comments: 250</p>
 
 🔗 **Read more:** [https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://colo.to/vtv.html">https://colo.to/vtv.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50883499">https://news.ycombinator.com/item?id=50883499</a></p>
-<p>Points: 48</p>
-<p># Comments: 8</p>
+<p>Points: 55</p>
+<p># Comments: 9</p>
 
 🔗 **Read more:** [https://colo.to/vtv.html](https://colo.to/vtv.html)
 
@@ -84,16 +84,16 @@ The national inquiry is beginning a week of hearings - but continues to face sce
 
 ---
 
-### 6. MPs urge home secretary to 'urgently review' Prince Harry's family security
+### 6. BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".
+The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -130,7 +130,7 @@ Opposition says Australia is &#039;under cyber siege&#039; as data of millions e
 **Category:** world
 
 **Description:**
-State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings.
+The quake in Gansu kills 37 in the province and two more in the neighbouring region of Ningxia, state media report.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss)
 

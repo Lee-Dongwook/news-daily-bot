@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-15 01:34:18
+**Last Update:** 2026-12-15 02:31:28
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera, NASA
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/">https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50897197">https://news.ycombinator.com/item?id=50897197</a></p>
-<p>Points: 13</p>
-<p># Comments: 0</p>
+<p>Points: 42</p>
+<p># Comments: 6</p>
 
 🔗 **Read more:** [https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
 
@@ -35,26 +35,26 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/ds-kimi/keytremor">https://github.com/ds-kimi/keytremor</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50896804">https://news.ycombinator.com/item?id=50896804</a></p>
-<p>Points: 64</p>
-<p># Comments: 18</p>
+<p>Points: 99</p>
+<p># Comments: 30</p>
 
 🔗 **Read more:** [https://github.com/ds-kimi/keytremor](https://github.com/ds-kimi/keytremor)
 
 ---
 
-### 3. Show HN: SVG that boots Linux
+### 3. Ant Colony Simulation
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://svglinux.pages.dev">https://svglinux.pages.dev</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50896787">https://news.ycombinator.com/item?id=50896787</a></p>
-<p>Points: 18</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://antcolonysimulation.com/">https://antcolonysimulation.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50896194">https://news.ycombinator.com/item?id=50896194</a></p>
+<p>Points: 65</p>
+<p># Comments: 20</p>
 
-🔗 **Read more:** [https://svglinux.pages.dev](https://svglinux.pages.dev)
+🔗 **Read more:** [https://antcolonysimulation.com/](https://antcolonysimulation.com/)
 
 ---
 
@@ -97,42 +97,42 @@ Speaking to the gathering of world leaders by video link, Putin also blasts West
 
 ---
 
-### 7. Lebanon judge acts on Beirut port blast: Who could be held responsible?
+### 7. Qatar’s PM says country is committed to being an investor and mediator
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Embattled judge has issued multiple summonses in the highly sensitive case, six years after the devastating blast.
+At the G20 summit, Qatar&#039;s PM affirmed Qatar’s commitment to its role as an international investor and mediator.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss)
 
 ---
 
-### 8. EU’s Kallas headed to Israel for talks with new gov’t on potential reset
+### 8. US lawmakers, advocates push for reforms to prevent military suicides
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-EU&#039;s chief diplomat calls first signs from new Israeli government on Gaza and occupied West Bank &#039;positive&#039;.
+The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss)
 
 ---
 
-### 9. How do the Houthis keep attacking Saudi Arabia?
+### 9. What are the powers of Israel’s new October 7 commission?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Yemen’s Houthis are attacking Saudi Arabia with increasing frequency and intensity.
+The inquiry announced by Prime Minister Gadi Eisenkot&#039;s government is due to have a broad scope and consequences.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss)
 
 ---
 

@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-13 17:09:37
+**Last Update:** 2026-12-14 07:42:24
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. As medical bills crush Americans, healthcare CEOs take home $4.3B
+### 1. Show HN: A robot that physically operate an iPhone
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/">https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50875995">https://news.ycombinator.com/item?id=50875995</a></p>
-<p>Points: 32</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://github.com/physiclaw/PhysiClaw">https://github.com/physiclaw/PhysiClaw</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50884028">https://news.ycombinator.com/item?id=50884028</a></p>
+<p>Points: 11</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/)
+🔗 **Read more:** [https://github.com/physiclaw/PhysiClaw](https://github.com/physiclaw/PhysiClaw)
 
 ---
 
-### 2. Engineered fabric cools skin by up to 12°C in extreme heat
+### 2. Young viewers are losing interest in AI-made content
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat">https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50875205">https://news.ycombinator.com/item?id=50875205</a></p>
-<p>Points: 32</p>
-<p># Comments: 23</p>
+<p>Article URL: <a href="https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50883914">https://news.ycombinator.com/item?id=50883914</a></p>
+<p>Points: 159</p>
+<p># Comments: 159</p>
 
-🔗 **Read more:** [https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
+🔗 **Read more:** [https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
 
 ---
 
-### 3. Disappearing White Christmas
+### 3. Photographic VR at 30 FPS on a 90 MHz Pentium in 1994
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.adriankrebs.ch/blog/white-christmas/">https://www.adriankrebs.ch/blog/white-christmas/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50874752">https://news.ycombinator.com/item?id=50874752</a></p>
-<p>Points: 70</p>
-<p># Comments: 37</p>
+<p>Article URL: <a href="https://colo.to/vtv.html">https://colo.to/vtv.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50883499">https://news.ycombinator.com/item?id=50883499</a></p>
+<p>Points: 48</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://www.adriankrebs.ch/blog/white-christmas/](https://www.adriankrebs.ch/blog/white-christmas/)
+🔗 **Read more:** [https://colo.to/vtv.html](https://colo.to/vtv.html)
 
 ---
 
-### 4. Buckingham Palace issued warning over Andrew bankers’ North Korea links
+### 4. Burnham will call out Putin if he joins G20 via video
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.
+The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Serbian town of Baric shows widespread damage after factory explosion
+### 5. Survivors to address grooming gangs inquiry as public hearings begin
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.
+The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Sensible that BBC is funded by 'everyone', director general says
+### 6. MPs urge home secretary to 'urgently review' Prince Harry's family security
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee
+The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final
+### 7. Trump ‘not happy’ with Houthi targeting of Saudi Arabia
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-South African side beat Brazil’s Palmeiras 5-4 on penalties to set up final with holders PSG.
+US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss)
 
 ---
 
-### 8. Why Hezbollah explosives case triggered Beirut street protests and crisis
+### 8. Australia’s Albanese calls for human oversight as AI cyberattacks escalate
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah is worried the referral of the case is &#039;existential&#039;, analysts say.
+Opposition says Australia is &#039;under cyber siege&#039; as data of millions exposed in tsunami of hacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss](https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss)
 
 ---
 
-### 9. How war is reshaping business, trade and the economy in Sudan
+### 9. Earthquake in northwest China kills at least 39
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Companies in Sudan are struggling to do business in a country divided by war.
+State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss)
 
 ---
 

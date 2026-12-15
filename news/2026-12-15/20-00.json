@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-15T20:00:06+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Researcher releases iOS zero-day after no response from Apple",
+            "description": "<p>Article URL: <a href=\"https://github.com/lostfnm/hotd0g\">https://github.com/lostfnm/hotd0g</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50906571\">https://news.ycombinator.com/item?id=50906571</a></p>\n<p>Points: 141</p>\n<p># Comments: 28</p>",
+            "url": "https://github.com/lostfnm/hotd0g",
+            "published": "Tue, 15 Dec 2026 16:03:32 +0000",
+            "fetched": "2026-12-15T20:00:06+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/ProtonVPN/status/2132843995231666445\">https://twitter.com/ProtonVPN/status/2132843995231666445</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50906352\">https://news.ycombinator.com/item?id=50906352</a></p>\n<p>Points: 15</p>\n<p># Comments: 4</p>",
+            "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+            "published": "Tue, 15 Dec 2026 15:46:38 +0000",
+            "fetched": "2026-12-15T20:00:06+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: How do I stop getting dumber",
+            "description": "<p>I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50906074\">https://news.ycombinator.com/item?id=50906074</a></p>\n<p>Points: 65</p>\n<p># Comments: 60</p>",
+            "url": "https://news.ycombinator.com/item?id=50906074",
+            "published": "Tue, 15 Dec 2026 15:26:14 +0000",
+            "fetched": "2026-12-15T20:00:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+            "description": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 15:29:40 GMT",
+            "fetched": "2026-12-15T20:00:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+            "description": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+            "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 13:58:14 GMT",
+            "fetched": "2026-12-15T20:00:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+            "description": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
+            "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 10:02:22 GMT",
+            "fetched": "2026-12-15T20:00:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "More than 50 injured in explosion at concert in Colombia",
+            "description": "The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.",
+            "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 15:53:26 +0000",
+            "fetched": "2026-12-15T20:00:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
+            "description": "Civil rights group forced to shut down in Florida after &#039;terrorism&#039; designation, impact may not be limited to Muslims.",
+            "url": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 15:37:36 +0000",
+            "fetched": "2026-12-15T20:00:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Woman and child narrowly escape oncoming train in Australia",
+            "description": "A woman and child narrowly escaped being struck by a train after running across railway tracks at a station.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 15:24:36 +0000",
+            "fetched": "2026-12-15T20:00:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-15T20:00:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-15T20:00:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-15T20:00:06+03:30"
+        }
+    ]
+}

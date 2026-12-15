@@ -1,138 +1,139 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-15 02:31:28
+**Last Update:** 2026-12-15 20:00:06
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** BBC, Hacker News, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Unauthorized access to the information system of France's Ministry of Finance
+### 1. Researcher releases iOS zero-day after no response from Apple
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/">https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50897197">https://news.ycombinator.com/item?id=50897197</a></p>
-<p>Points: 42</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://github.com/lostfnm/hotd0g">https://github.com/lostfnm/hotd0g</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906571">https://news.ycombinator.com/item?id=50906571</a></p>
+<p>Points: 141</p>
+<p># Comments: 28</p>
 
-🔗 **Read more:** [https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
+🔗 **Read more:** [https://github.com/lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)
 
 ---
 
-### 2. MacBooks can feel what you type: read keystrokes from the built-in motion sensor
+### 2. Spanish court has ordered Proton to comply with LaLiga's request and block sites
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/ds-kimi/keytremor">https://github.com/ds-kimi/keytremor</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50896804">https://news.ycombinator.com/item?id=50896804</a></p>
-<p>Points: 99</p>
-<p># Comments: 30</p>
+<p>Article URL: <a href="https://twitter.com/ProtonVPN/status/2132843995231666445">https://twitter.com/ProtonVPN/status/2132843995231666445</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906352">https://news.ycombinator.com/item?id=50906352</a></p>
+<p>Points: 15</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://github.com/ds-kimi/keytremor](https://github.com/ds-kimi/keytremor)
+🔗 **Read more:** [https://twitter.com/ProtonVPN/status/2132843995231666445](https://twitter.com/ProtonVPN/status/2132843995231666445)
 
 ---
 
-### 3. Ant Colony Simulation
+### 3. Ask HN: How do I stop getting dumber
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://antcolonysimulation.com/">https://antcolonysimulation.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50896194">https://news.ycombinator.com/item?id=50896194</a></p>
+<p>I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906074">https://news.ycombinator.com/item?id=50906074</a></p>
 <p>Points: 65</p>
-<p># Comments: 20</p>
+<p># Comments: 60</p>
 
-🔗 **Read more:** [https://antcolonysimulation.com/](https://antcolonysimulation.com/)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50906074](https://news.ycombinator.com/item?id=50906074)
 
 ---
 
-### 4. 'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time
+### 4. Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge.
+Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter
+### 5. Millions of drivers face possible payment delays after car finance compensation scheme axed
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris.
+An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'
+### 6. 'Pretty brutal' social care system needs radical reform, says Baroness Casey
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.
+The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Qatar’s PM says country is committed to being an investor and mediator
+### 7. More than 50 injured in explosion at concert in Colombia
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-At the G20 summit, Qatar&#039;s PM affirmed Qatar’s commitment to its role as an international investor and mediator.
+The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss)
 
 ---
 
-### 8. US lawmakers, advocates push for reforms to prevent military suicides
+### 8. How Florida’s crackdown on CAIR could have consequences beyond US Muslims
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare.
+Civil rights group forced to shut down in Florida after &#039;terrorism&#039; designation, impact may not be limited to Muslims.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss)
 
 ---
 
-### 9. What are the powers of Israel’s new October 7 commission?
+### 9. Woman and child narrowly escape oncoming train in Australia
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The inquiry announced by Prime Minister Gadi Eisenkot&#039;s government is due to have a broad scope and consequences.
+A woman and child narrowly escaped being struck by a train after running across railway tracks at a station.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss)
 
 ---
 

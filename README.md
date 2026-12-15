@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-15 20:00:06
+**Last Update:** 2026-12-15 20:23:05
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera, NASA
+**Sources:** NASA, Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Researcher releases iOS zero-day after no response from Apple
+### 1. Amazon is stealing your voice
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/">https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906896">https://news.ycombinator.com/item?id=50906896</a></p>
+<p>Points: 16</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/](https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/)
+
+---
+
+### 2. Researcher releases iOS zero-day after no response from Apple
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/lostfnm/hotd0g">https://github.com/lostfnm/hotd0g</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906571">https://news.ycombinator.com/item?id=50906571</a></p>
-<p>Points: 141</p>
-<p># Comments: 28</p>
+<p>Points: 266</p>
+<p># Comments: 68</p>
 
 🔗 **Read more:** [https://github.com/lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)
 
 ---
 
-### 2. Spanish court has ordered Proton to comply with LaLiga's request and block sites
+### 3. Spanish court has ordered Proton to comply with LaLiga's request and block sites
 
 **Source:** Hacker News
 
@@ -35,40 +51,23 @@
 **Description:**
 <p>Article URL: <a href="https://twitter.com/ProtonVPN/status/2132843995231666445">https://twitter.com/ProtonVPN/status/2132843995231666445</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906352">https://news.ycombinator.com/item?id=50906352</a></p>
-<p>Points: 15</p>
-<p># Comments: 4</p>
+<p>Points: 33</p>
+<p># Comments: 13</p>
 
 🔗 **Read more:** [https://twitter.com/ProtonVPN/status/2132843995231666445](https://twitter.com/ProtonVPN/status/2132843995231666445)
 
 ---
 
-### 3. Ask HN: How do I stop getting dumber
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906074">https://news.ycombinator.com/item?id=50906074</a></p>
-<p>Points: 65</p>
-<p># Comments: 60</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50906074](https://news.ycombinator.com/item?id=50906074)
-
----
-
-### 4. Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row
+### 4. No 10 launches inquiry after leak of UK ambassador's Trump memo
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Former PM Boris Johnson has criticised Burnham for saying Britain does not seek "the strategic defeat of Russia".
+The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -98,42 +97,42 @@ The government has been urged to implement 'radical reform' within England's soc
 
 ---
 
-### 7. More than 50 injured in explosion at concert in Colombia
+### 7. Stellantis cuts North American production amid vehicle backlog
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.
+Production cutbacks will affect plants in Michigan, Ohio, Mexico, and Canada as unsold inventory rises.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss)
 
 ---
 
-### 8. How Florida’s crackdown on CAIR could have consequences beyond US Muslims
+### 8. Russia and Ukraine conduct largest prisoner swap of war
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Civil rights group forced to shut down in Florida after &#039;terrorism&#039; designation, impact may not be limited to Muslims.
+The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss)
 
 ---
 
-### 9. Woman and child narrowly escape oncoming train in Australia
+### 9. EU and Israel to reset ties as Kallas says new government ‘wants change’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A woman and child narrowly escaped being struck by a train after running across railway tracks at a station.
+Israel&#039;s foreign minister says the Eisenkot government will change policy towards the occupied West Bank.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss)
 
 ---
 

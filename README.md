@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-16 11:24:05
+**Last Update:** 2026-12-16 11:36:44
 
 **Total News:** 9
 
@@ -49,7 +49,20 @@ The Times has reported details of a memo sent to Prime Minister Andy Burnham by 
 
 ---
 
-### 4. Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back
+### 4. AI is opening a new frontier of exploitation in the Global South
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations.
+
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss)
+
+---
+
+### 5. Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back
 
 **Source:** Al Jazeera
 
@@ -62,7 +75,7 @@ US president takes centre stage in G20 photo, flanked by China&#039;s Xi and Tur
 
 ---
 
-### 5. Should AI be shaped by faith?
+### 6. Should AI be shaped by faith?
 
 **Source:** Al Jazeera
 
@@ -72,19 +85,6 @@ US president takes centre stage in G20 photo, flanked by China&#039;s Xi and Tur
 Should AI be shaped by faith?
 
 🔗 **Read more:** [https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss](https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss)
-
----
-
-### 6. India coal mine blast death toll rises to 18
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss)
 
 ---
 

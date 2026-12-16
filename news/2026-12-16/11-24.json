@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-16T11:24:05+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+            "description": "The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a \"universal fee\" for households to fund the BBC.",
+            "url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 06:05:32 GMT",
+            "fetched": "2026-12-16T11:24:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+            "description": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 22:00:03 GMT",
+            "fetched": "2026-12-16T11:24:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+            "description": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 22:17:57 GMT",
+            "fetched": "2026-12-16T11:24:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
+            "description": "US president takes centre stage in G20 photo, flanked by China&#039;s Xi and Turkiye&#039;s Erdogan.",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 07:24:57 +0000",
+            "fetched": "2026-12-16T11:24:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Should AI be shaped by faith?",
+            "description": "Should AI be shaped by faith?",
+            "url": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 07:12:22 +0000",
+            "fetched": "2026-12-16T11:24:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "India coal mine blast death toll rises to 18",
+            "description": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 06:55:11 +0000",
+            "fetched": "2026-12-16T11:24:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-16T11:24:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-16T11:24:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-16T11:24:05+03:30"
+        }
+    ]
+}

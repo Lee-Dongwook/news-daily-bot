@@ -1,64 +1,42 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-15 20:23:05
+**Last Update:** 2026-12-16 11:24:05
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, Al Jazeera, BBC, Hacker News
+**Sources:** BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Amazon is stealing your voice
+### 1. Watch: Burnham on importance of BBC in 'an era of misinformation'
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/">https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906896">https://news.ycombinator.com/item?id=50906896</a></p>
-<p>Points: 16</p>
-<p># Comments: 3</p>
+The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a "universal fee" for households to fund the BBC.
 
-🔗 **Read more:** [https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/](https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. Researcher releases iOS zero-day after no response from Apple
+### 2. West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://github.com/lostfnm/hotd0g">https://github.com/lostfnm/hotd0g</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906571">https://news.ycombinator.com/item?id=50906571</a></p>
-<p>Points: 266</p>
-<p># Comments: 68</p>
+The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.
 
-🔗 **Read more:** [https://github.com/lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. Spanish court has ordered Proton to comply with LaLiga's request and block sites
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://twitter.com/ProtonVPN/status/2132843995231666445">https://twitter.com/ProtonVPN/status/2132843995231666445</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50906352">https://news.ycombinator.com/item?id=50906352</a></p>
-<p>Points: 33</p>
-<p># Comments: 13</p>
-
-🔗 **Read more:** [https://twitter.com/ProtonVPN/status/2132843995231666445](https://twitter.com/ProtonVPN/status/2132843995231666445)
-
----
-
-### 4. No 10 launches inquiry after leak of UK ambassador's Trump memo
+### 3. No 10 launches inquiry after leak of UK ambassador's Trump memo
 
 **Source:** BBC
 
@@ -71,72 +49,46 @@ The Times has reported details of a memo sent to Prime Minister Andy Burnham by 
 
 ---
 
-### 5. Millions of drivers face possible payment delays after car finance compensation scheme axed
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. 'Pretty brutal' social care system needs radical reform, says Baroness Casey
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Stellantis cuts North American production amid vehicle backlog
+### 4. Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Production cutbacks will affect plants in Michigan, Ohio, Mexico, and Canada as unsold inventory rises.
+US president takes centre stage in G20 photo, flanked by China&#039;s Xi and Turkiye&#039;s Erdogan.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss)
 
 ---
 
-### 8. Russia and Ukraine conduct largest prisoner swap of war
+### 5. Should AI be shaped by faith?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.
+Should AI be shaped by faith?
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss](https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss)
 
 ---
 
-### 9. EU and Israel to reset ties as Kallas says new government ‘wants change’
+### 6. India coal mine blast death toll rises to 18
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel&#039;s foreign minister says the Eisenkot government will change policy towards the occupied West Bank.
+Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone Yani
+### 7. Tropical Cyclone Yani
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Severe Storms
 
 ---
 
-### 11. Wildfire Marsh 2, Yuma, Arizona
+### 8. Wildfire Marsh 2, Yuma, Arizona
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+### 9. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
 
 **Source:** NASA
 

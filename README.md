@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-16 22:13:44
+**Last Update:** 2026-12-16 22:30:59
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. You won't find me on LinkedIn anymore
+### 1. Claude's Constitution
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.anthropic.com/constitution">https://www.anthropic.com/constitution</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923923">https://news.ycombinator.com/item?id=50923923</a></p>
+<p>Points: 13</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://www.anthropic.com/constitution](https://www.anthropic.com/constitution)
+
+---
+
+### 2. You won't find me on LinkedIn anymore
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore">https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923785">https://news.ycombinator.com/item?id=50923785</a></p>
-<p>Points: 6</p>
-<p># Comments: 0</p>
+<p>Points: 23</p>
+<p># Comments: 8</p>
 
 🔗 **Read more:** [https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore](https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore)
 
 ---
 
-### 2. Hebrew Wikipedia's Erasure of Palestinians
+### 3. Hebrew Wikipedia's Erasure of Palestinians
 
 **Source:** Hacker News
 
@@ -35,26 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869">https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923220">https://news.ycombinator.com/item?id=50923220</a></p>
-<p>Points: 127</p>
-<p># Comments: 5</p>
-
-🔗 **Read more:** [https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869](https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869)
-
----
-
-### 3. SDR32 – A Modern RTL-SDR Alternative
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative">https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923155">https://news.ycombinator.com/item?id=50923155</a></p>
-<p>Points: 10</p>
+<p>Points: 146</p>
 <p># Comments: 7</p>
 
-🔗 **Read more:** [https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative](https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative)
+🔗 **Read more:** [https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869](https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869)
 
 ---
 
@@ -97,42 +97,42 @@ The Israeli military says the Nepalese peacekeepers were killed when artillery f
 
 ---
 
-### 7. PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar
+### 7. Conjoined babies die as Israeli restrictions delay Gaza evacuation
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain&#039;s 2-0 win over Mamelodi Sundowns of South Africa.
+Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss)
 
 ---
 
-### 8. UN Chief Guterres mourns two peacekeepers killed by Israeli fire
+### 8. Veto, sign or stay silent? Trump faces deadline on new Epstein legislation
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.
+A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss)
 
 ---
 
-### 9. Palestinian conjoined twins die in Gaza amid shortage of medical supplies
+### 9. As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.
+The PM will reveal his ‘Plan for Britain’ on Thursday.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss)
 
 ---
 

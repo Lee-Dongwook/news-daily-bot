@@ -1,64 +1,78 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-16 22:30:59
+**Last Update:** 2026-12-17 04:16:58
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Claude's Constitution
+### 1. Canada's Bill C-22 has received royal assent
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.anthropic.com/constitution">https://www.anthropic.com/constitution</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923923">https://news.ycombinator.com/item?id=50923923</a></p>
+<p>Article URL: <a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-22">https://www.parl.ca/legisinfo/en/bill/45-1/c-22</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928004">https://news.ycombinator.com/item?id=50928004</a></p>
+<p>Points: 8</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://www.parl.ca/legisinfo/en/bill/45-1/c-22](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
+
+---
+
+### 2. CU scientists discover first new land mammal from the US in 8 decades
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades">https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50927987">https://news.ycombinator.com/item?id=50927987</a></p>
 <p>Points: 13</p>
-<p># Comments: 4</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.anthropic.com/constitution](https://www.anthropic.com/constitution)
+🔗 **Read more:** [https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
 
 ---
 
-### 2. You won't find me on LinkedIn anymore
+### 3. Canada just passed privacy destroying Bill C-22, and companies are leaving
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore">https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923785">https://news.ycombinator.com/item?id=50923785</a></p>
-<p>Points: 23</p>
-<p># Comments: 8</p>
-
-🔗 **Read more:** [https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore](https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore)
-
----
-
-### 3. Hebrew Wikipedia's Erasure of Palestinians
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869">https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923220">https://news.ycombinator.com/item?id=50923220</a></p>
-<p>Points: 146</p>
+<p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p>https://ccla.org/take-action/civil-liberties-alerts/bill-c-22-lawful-access-threatens-your-privacy-and-security/<p>https://windscribe.com/blog/windscribe-is-leaving-canada/</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50927980">https://news.ycombinator.com/item?id=50927980</a></p>
+<p>Points: 32</p>
 <p># Comments: 7</p>
 
-🔗 **Read more:** [https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869](https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50927980](https://news.ycombinator.com/item?id=50927980)
 
 ---
 
-### 4. What does the new BBC funding plan mean for you?
+### 4. New BBC licence fee plan for every household set out by culture secretary
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+BBC director general Matt Brittin welcomed the plan saying the BBC now needed to "reinvent" how it delivered for the public.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. What does the new BBC funding plan mean for you?
 
 **Source:** BBC
 
@@ -71,68 +85,55 @@ The proposed changes will come into force at the start of 2028, when the BBC's n
 
 ---
 
-### 5. Man who plotted terror attacks jailed for 20 years
+### 6. Burnham to unveil 10-year plan to 'put power back into people's hands'
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Ilyas Akhtar's preparations had "reached an advanced stage and were near completion", a court hears.
+The prime minister says the blueprint would be "the biggest change to running Britain in our lifetimes".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Conjoined babies die as Israeli restrictions delay Gaza evacuation
+### 7. Israeli attack on UN troops raises questions over Syria mission
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery
+A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss)
 
 ---
 
-### 8. Veto, sign or stay silent? Trump faces deadline on new Epstein legislation
+### 8. US Supreme Court takes up New Jersey magazine cap in major gun-rights test
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.
+Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss)
 
 ---
 
-### 9. As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI
+### 9. Outrage after Israeli strike on UN facility in Syria kills four
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The PM will reveal his ‘Plan for Britain’ on Thursday.
+An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss)
 
 ---
 

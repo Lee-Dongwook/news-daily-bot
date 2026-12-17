@@ -1,28 +1,28 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 04:16:58
+**Last Update:** 2026-12-17 04:28:20
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Canada's Bill C-22 has received royal assent
+### 1. Linux privilege escalation on every kernel from v4.20
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-22">https://www.parl.ca/legisinfo/en/bill/45-1/c-22</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928004">https://news.ycombinator.com/item?id=50928004</a></p>
-<p>Points: 8</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://seclists.org/oss-sec/2026/q4/1214">https://seclists.org/oss-sec/2026/q4/1214</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928210">https://news.ycombinator.com/item?id=50928210</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.parl.ca/legisinfo/en/bill/45-1/c-22](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
+🔗 **Read more:** [https://seclists.org/oss-sec/2026/q4/1214](https://seclists.org/oss-sec/2026/q4/1214)
 
 ---
 
@@ -35,7 +35,7 @@
 **Description:**
 <p>Article URL: <a href="https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades">https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50927987">https://news.ycombinator.com/item?id=50927987</a></p>
-<p>Points: 13</p>
+<p>Points: 17</p>
 <p># Comments: 1</p>
 
 🔗 **Read more:** [https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
@@ -52,14 +52,27 @@
 <p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p>https://ccla.org/take-action/civil-liberties-alerts/bill-c-22-lawful-access-threatens-your-privacy-and-security/<p>https://windscribe.com/blog/windscribe-is-leaving-canada/</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50927980">https://news.ycombinator.com/item?id=50927980</a></p>
-<p>Points: 32</p>
-<p># Comments: 7</p>
+<p>Points: 68</p>
+<p># Comments: 13</p>
 
 🔗 **Read more:** [https://news.ycombinator.com/item?id=50927980](https://news.ycombinator.com/item?id=50927980)
 
 ---
 
-### 4. New BBC licence fee plan for every household set out by culture secretary
+### 4. Burnham to unveil 10-year plan to 'put power back into people's hands'
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The prime minister says the blueprint would be "the biggest change to running Britain in our lifetimes".
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. New BBC licence fee plan for every household set out by culture secretary
 
 **Source:** BBC
 
@@ -72,7 +85,7 @@ BBC director general Matt Brittin welcomed the plan saying the BBC now needed to
 
 ---
 
-### 5. What does the new BBC funding plan mean for you?
+### 6. What does the new BBC funding plan mean for you?
 
 **Source:** BBC
 
@@ -82,19 +95,6 @@ BBC director general Matt Brittin welcomed the plan saying the BBC now needed to
 The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Burnham to unveil 10-year plan to 'put power back into people's hands'
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The prime minister says the blueprint would be "the biggest change to running Britain in our lifetimes".
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss)
 
 ---
 

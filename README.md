@@ -1,142 +1,156 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 10:57:17
+**Last Update:** 2026-12-17 17:38:03
 
-**Total News:** 12
+**Total News:** 11
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Reflections on Xkcd's "Internet Friends"
+### 1. Thailand to charge $13 entry fee
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/">https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50931374">https://news.ycombinator.com/item?id=50931374</a></p>
-<p>Points: 22</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists">https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50935665">https://news.ycombinator.com/item?id=50935665</a></p>
+<p>Points: 10</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
+🔗 **Read more:** [https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)
 
 ---
 
-### 2. Condemn Alpöge and Anthropic's anti-scientific behavior
+### 2. TikTok Fined a Record $2B in Europe over 'Addictive Design'
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/">https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50930674">https://news.ycombinator.com/item?id=50930674</a></p>
-<p>Points: 216</p>
-<p># Comments: 176</p>
+<p>Article URL: <a href="https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html">https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50934184">https://news.ycombinator.com/item?id=50934184</a></p>
+<p>Points: 58</p>
+<p># Comments: 41</p>
 
-🔗 **Read more:** [https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/)
+🔗 **Read more:** [https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html](https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html)
 
 ---
 
-### 3. A woman buried in France 23k years ago carried Siberian DNA
+### 3. Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635">https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50929378">https://news.ycombinator.com/item?id=50929378</a></p>
-<p>Points: 63</p>
-<p># Comments: 18</p>
+<p>It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with.<p>Anyone else nervous for the period? I'm dreading the inevitable page during Christmas lunch but also quietly nervous that the usual "see you in the new year" might be optimistic this time</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50933620">https://news.ycombinator.com/item?id=50933620</a></p>
+<p>Points: 127</p>
+<p># Comments: 160</p>
 
-🔗 **Read more:** [https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50933620](https://news.ycombinator.com/item?id=50933620)
 
 ---
 
-### 4. UK had its warmest year in 2026, Met Office says data will show
+### 4. Analysis: Burnham's plan felt like the launch of a personal manifesto
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-This year is expected to beat the record average annual temperature for the second year in a row.
+The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Trump vetoes Epstein files bill minutes before deadline
+### 5. What's in the prime minister's 10-year plan?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The bill would have become a law compelling his administration to release more files connected to the late sex offender.
+The prime minister's plan claims to create a "clear vision" for the UK, with announcements on housing, transport and water.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Britain's tap water is overwhelmingly safe. So why are some people worried?
+### 6. BBC presses PM following plan announcement
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?
+The prime minister announced a raft of plans his government aims to achieve within 10 years.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Massive fire engulfs Texas petrochemical plant
+### 7. EU announces record $2bn fine against TikTok for ‘addictive design’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Thick black smoke billowed over Channelview, Texas, after a fire broke out at a petrochemical plant.
+European Union says the &#039;landmark decision&#039; sends a &#039;very, very strong signal to all online platforms&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss)
 
 ---
 
-### 8. Pre-schooler tempts fate with 100 kilogram pet python
+### 8. Indigenous leader Chief Raoni laid to rest in the Amazon forest
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A six-metre-long python named Abo has become an unlikely attraction in a village in Indonesia.
+Brazilian Indigenous leader Chief Raoni has been laid to rest in his ancestral village in the Amazon rainforest.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss)
 
 ---
 
-### 9. Asian stock markets climb amid renewed faith in AI boom
+### 9. A Model Predator
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Taiwan leads rally as Asian markets follow gains on Wall Street.
+Fault Lines investigates Jeffrey Epstein&#039;s links to the modelling industry and its role in his trafficking network.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss](https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone Yani
+### 10. Tropical Cyclone Bertrand
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
+
+---
+
+### 11. Tropical Cyclone Yani
 
 **Source:** NASA
 
@@ -146,32 +160,6 @@ Taiwan leads rally as Asian markets follow gains on Wall Street.
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088)
-
----
-
-### 11. Wildfire Marsh 2, Yuma, Arizona
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140)
-
----
-
-### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141)
 
 ---
 

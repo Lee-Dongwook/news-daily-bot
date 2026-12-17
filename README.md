@@ -1,73 +1,73 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 18:00:25
+**Last Update:** 2026-12-17 23:05:42
 
-**Total News:** 11
+**Total News:** 12
 
-**Sources:** BBC, Al Jazeera, NASA, Hacker News
+**Sources:** NASA, BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Christianity as an Alignment Technology
+### 1. Mistral 5 Nano and Flash
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology">https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50935726">https://news.ycombinator.com/item?id=50935726</a></p>
-<p>Points: 28</p>
-<p># Comments: 10</p>
+<p>Article URL: <a href="https://mistral.ai/news/mistral-5/">https://mistral.ai/news/mistral-5/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940325">https://news.ycombinator.com/item?id=50940325</a></p>
+<p>Points: 157</p>
+<p># Comments: 115</p>
 
-🔗 **Read more:** [https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology](https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology)
+🔗 **Read more:** [https://mistral.ai/news/mistral-5/](https://mistral.ai/news/mistral-5/)
 
 ---
 
-### 2. Thailand to charge $13 entry fee
+### 2. Finished 32GB DDR5 RDIMM spot prices fall roughly 38%
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists">https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50935665">https://news.ycombinator.com/item?id=50935665</a></p>
-<p>Points: 35</p>
-<p># Comments: 23</p>
+<p>Article URL: <a href="https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high">https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940265">https://news.ycombinator.com/item?id=50940265</a></p>
+<p>Points: 36</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)
+🔗 **Read more:** [https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high](https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high)
 
 ---
 
-### 3. TikTok Fined a Record $2B in Europe over 'Addictive Design'
+### 3. A newly discovered material superconducts at a record-breaking 0°C
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html">https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50934184">https://news.ycombinator.com/item?id=50934184</a></p>
-<p>Points: 67</p>
-<p># Comments: 50</p>
+<p>Article URL: <a href="https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c">https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50939470">https://news.ycombinator.com/item?id=50939470</a></p>
+<p>Points: 40</p>
+<p># Comments: 17</p>
 
-🔗 **Read more:** [https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html](https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html)
+🔗 **Read more:** [https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c](https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c)
 
 ---
 
-### 4. Analysis: Burnham's plan felt like the launch of a personal manifesto
+### 4. Watch: Will PM's 10-year plan build more council homes in England?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.
+Prime Minister Andy Burnham has unveiled his 10-year plan, including a scheme to invest £60bn in social and affordable housing over the next decade.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -84,72 +84,59 @@ The prime minister's plan claims to create a "clear vision" for the UK, with ann
 
 ---
 
-### 6. BBC presses PM following plan announcement
+### 6. Housing, health and welfare: BBC reporters on what PM's plan means for you
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister announced a raft of plans his government aims to achieve within 10 years.
+Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. LIVE: Congress to vote as Trump vows repeated vetoes against Epstein bills
+### 7. US House votes to approve Chinese car ban, sends to Trump
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Amid controversy, Trump opposes Epstein records bill, insisting it won&#039;t enhance public transparency as intended.
+The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss)
 
 ---
 
-### 8. EU announces record $2bn fine against TikTok for ‘addictive design’
+### 8. ‘We want life’: Tunisians rally against Saied on uprising anniversary
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-European Union says the &#039;landmark decision&#039; sends a &#039;very, very strong signal to all online platforms&#039;.
+Protesters denounce political repression, rising living costs and deteriorating public services.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss)
 
 ---
 
-### 9. Indigenous leader Chief Raoni laid to rest in the Amazon forest
+### 9. Qatar grant aims to ease Gaza’s fuel crisis
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Brazilian Indigenous leader Chief Raoni has been laid to rest in his ancestral village in the Amazon rainforest.
+Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone Bertrand
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss)
 
 ---
 
-### 11. Tropical Cyclone Yani
+### 10. Tropical Cyclone Yani
 
 **Source:** NASA
 
@@ -159,6 +146,32 @@ Natural event: Severe Storms
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088)
+
+---
+
+### 11. Wildfire Marsh 2, Yuma, Arizona
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140)
+
+---
+
+### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141)
 
 ---
 

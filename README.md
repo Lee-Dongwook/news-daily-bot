@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 02:56:04
+**Last Update:** 2026-12-18 03:12:50
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, BBC, Hacker News
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/FedNazar/KittenRed">https://github.com/FedNazar/KittenRed</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944081">https://news.ycombinator.com/item?id=50944081</a></p>
-<p>Points: 9</p>
-<p># Comments: 1</p>
+<p>Points: 16</p>
+<p># Comments: 3</p>
 
 🔗 **Read more:** [https://github.com/FedNazar/KittenRed](https://github.com/FedNazar/KittenRed)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://www.pangram.com/blog/false-positive-bounty-update-2026">https://www.pangram.com/blog/false-positive-bounty-update-2026</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944080">https://news.ycombinator.com/item?id=50944080</a></p>
-<p>Points: 33</p>
-<p># Comments: 4</p>
+<p>Points: 73</p>
+<p># Comments: 20</p>
 
 🔗 **Read more:** [https://www.pangram.com/blog/false-positive-bounty-update-2026](https://www.pangram.com/blog/false-positive-bounty-update-2026)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://lukstei.com/dsh-plugins/">https://lukstei.com/dsh-plugins/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50943885">https://news.ycombinator.com/item?id=50943885</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
+<p>Points: 11</p>
+<p># Comments: 1</p>
 
 🔗 **Read more:** [https://lukstei.com/dsh-plugins/](https://lukstei.com/dsh-plugins/)
 
@@ -97,7 +97,20 @@ The rare rebuke of Trump came hours after he vetoed the bill, arguing it put vic
 
 ---
 
-### 7. Tunisians march against Saied on Arab Spring’s 16th anniversary
+### 7. Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+In an onstage interview, the Canadian leader warned it was possible to see &#039;urban centres and others being shut off&#039;.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss)
+
+---
+
+### 8. Tunisians march against Saied on Arab Spring’s 16th anniversary
 
 **Source:** Al Jazeera
 
@@ -110,7 +123,7 @@ Protests erupted in central Tunis over worsening living conditions and curbed fr
 
 ---
 
-### 8. Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist
+### 9. Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist
 
 **Source:** Al Jazeera
 
@@ -123,16 +136,42 @@ A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by I
 
 ---
 
-### 9. Trump blasts Congress for overriding his Epstein files bill
+### 10. Tropical Cyclone Yani
 
-**Source:** Al Jazeera
+**Source:** NASA
 
-**Category:** world
+**Category:** nature
 
 **Description:**
-President Donald Trump criticised Congress after lawmakers overrode his veto.
+Natural event: Severe Storms
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088)
+
+---
+
+### 11. Wildfire Marsh 2, Yuma, Arizona
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140)
+
+---
+
+### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141)
 
 ---
 

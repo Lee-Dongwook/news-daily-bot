@@ -1,139 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 04:28:20
+**Last Update:** 2026-12-17 10:27:12
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Linux privilege escalation on every kernel from v4.20
+### 1. Reflections on Xkcd's "Internet Friends"
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://seclists.org/oss-sec/2026/q4/1214">https://seclists.org/oss-sec/2026/q4/1214</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928210">https://news.ycombinator.com/item?id=50928210</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://seclists.org/oss-sec/2026/q4/1214](https://seclists.org/oss-sec/2026/q4/1214)
-
----
-
-### 2. CU scientists discover first new land mammal from the US in 8 decades
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades">https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50927987">https://news.ycombinator.com/item?id=50927987</a></p>
-<p>Points: 17</p>
+<p>Article URL: <a href="https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/">https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50931374">https://news.ycombinator.com/item?id=50931374</a></p>
+<p>Points: 7</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
+🔗 **Read more:** [https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
 
 ---
 
-### 3. Canada just passed privacy destroying Bill C-22, and companies are leaving
+### 2. Condemn Alpöge and Anthropic's anti-scientific behavior
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p>https://ccla.org/take-action/civil-liberties-alerts/bill-c-22-lawful-access-threatens-your-privacy-and-security/<p>https://windscribe.com/blog/windscribe-is-leaving-canada/</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50927980">https://news.ycombinator.com/item?id=50927980</a></p>
-<p>Points: 68</p>
-<p># Comments: 13</p>
+<p>Article URL: <a href="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/">https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50930674">https://news.ycombinator.com/item?id=50930674</a></p>
+<p>Points: 175</p>
+<p># Comments: 127</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50927980](https://news.ycombinator.com/item?id=50927980)
+🔗 **Read more:** [https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/)
 
 ---
 
-### 4. Burnham to unveil 10-year plan to 'put power back into people's hands'
+### 3. A woman buried in France 23k years ago carried Siberian DNA
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635">https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50929378">https://news.ycombinator.com/item?id=50929378</a></p>
+<p>Points: 58</p>
+<p># Comments: 14</p>
+
+🔗 **Read more:** [https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
+
+---
+
+### 4. UK had its warmest year in 2026, Met Office says data will show
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister says the blueprint would be "the biggest change to running Britain in our lifetimes".
+This year is expected to beat the record average annual temperature for the second year in a row.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. New BBC licence fee plan for every household set out by culture secretary
+### 5. Trump vetoes Epstein files bill minutes before deadline
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-BBC director general Matt Brittin welcomed the plan saying the BBC now needed to "reinvent" how it delivered for the public.
+The bill would have become a law compelling his administration to release more files connected to the late sex offender.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. What does the new BBC funding plan mean for you?
+### 6. Britain's tap water is overwhelmingly safe. So why are some people worried?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.
+Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Israeli attack on UN troops raises questions over Syria mission
+### 7. Pre-schooler tempts fate with 100 kilogram pet python
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.
+A six-metre-long python named Abo has become an unlikely attraction in a village in Indonesia.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss)
 
 ---
 
-### 8. US Supreme Court takes up New Jersey magazine cap in major gun-rights test
+### 8. Asian stock markets climb amid renewed faith in AI boom
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.
+Taiwan leads rally as Asian markets follow gains on Wall Street.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss)
 
 ---
 
-### 9. Outrage after Israeli strike on UN facility in Syria kills four
+### 9. Tunisia is in revolt again, but this time it is different
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.
+Sixteen years after the revolution, Tunisians face the same injustices but no longer trust their political leaders.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss)
 
 ---
 

@@ -1,77 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 23:19:56
+**Last Update:** 2026-12-18 02:56:04
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. macOS Binaries for FFmpeg
+### 1. Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/jauderho/ffmpeg4apple">https://github.com/jauderho/ffmpeg4apple</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50941241">https://news.ycombinator.com/item?id=50941241</a></p>
-<p>Points: 5</p>
+<p>Article URL: <a href="https://github.com/FedNazar/KittenRed">https://github.com/FedNazar/KittenRed</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944081">https://news.ycombinator.com/item?id=50944081</a></p>
+<p>Points: 9</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://github.com/jauderho/ffmpeg4apple](https://github.com/jauderho/ffmpeg4apple)
+🔗 **Read more:** [https://github.com/FedNazar/KittenRed](https://github.com/FedNazar/KittenRed)
 
 ---
 
-### 2. Mojo v1.3.0 Release
+### 2. Pangram Bounty Claimed
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://mojolang.org/releases/v1.3.0/">https://mojolang.org/releases/v1.3.0/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940786">https://news.ycombinator.com/item?id=50940786</a></p>
-<p>Points: 11</p>
+<p>Article URL: <a href="https://www.pangram.com/blog/false-positive-bounty-update-2026">https://www.pangram.com/blog/false-positive-bounty-update-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944080">https://news.ycombinator.com/item?id=50944080</a></p>
+<p>Points: 33</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://www.pangram.com/blog/false-positive-bounty-update-2026](https://www.pangram.com/blog/false-positive-bounty-update-2026)
+
+---
+
+### 3. Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://lukstei.com/dsh-plugins/">https://lukstei.com/dsh-plugins/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50943885">https://news.ycombinator.com/item?id=50943885</a></p>
+<p>Points: 7</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://mojolang.org/releases/v1.3.0/](https://mojolang.org/releases/v1.3.0/)
+🔗 **Read more:** [https://lukstei.com/dsh-plugins/](https://lukstei.com/dsh-plugins/)
 
 ---
 
-### 3. Mistral 5 Nano and Flash
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://mistral.ai/news/mistral-5/">https://mistral.ai/news/mistral-5/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940325">https://news.ycombinator.com/item?id=50940325</a></p>
-<p>Points: 214</p>
-<p># Comments: 121</p>
-
-🔗 **Read more:** [https://mistral.ai/news/mistral-5/](https://mistral.ai/news/mistral-5/)
-
----
-
-### 4. Watch: Will PM's 10-year plan build more council homes in England?
+### 4. House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Prime Minister Andy Burnham has unveiled his 10-year plan, including a scheme to invest £60bn in social and affordable housing over the next decade.
+The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. What's in the prime minister's 10-year plan?
+### 5. What's in the prime minister's plan?
 
 **Source:** BBC
 
@@ -84,94 +84,55 @@ The prime minister's plan claims to create a "clear vision" for the UK, with ann
 
 ---
 
-### 6. Housing, health and welfare: BBC reporters on what PM's plan means for you
+### 6. New Epstein files bill becomes law after US Congress overrides Trump veto
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.
+The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Israeli settlers attempt to burn down mosque in occupied West Bank
+### 7. Tunisians march against Saied on Arab Spring’s 16th anniversary
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.
+Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss)
 
 ---
 
-### 8. US House votes to approve Chinese car ban, sends to Trump
+### 8. Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.
+A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss)
 
 ---
 
-### 9. ‘We want life’: Tunisians rally against Saied on uprising anniversary
+### 9. Trump blasts Congress for overriding his Epstein files bill
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Protesters denounce political repression, rising living costs and deteriorating public services.
+President Donald Trump criticised Congress after lawmakers overrode his veto.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone Yani
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088)
-
----
-
-### 11. Wildfire Marsh 2, Yuma, Arizona
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140)
-
----
-
-### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss)
 
 ---
 

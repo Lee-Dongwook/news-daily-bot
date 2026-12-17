@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 23:05:42
+**Last Update:** 2026-12-17 23:19:56
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Mistral 5 Nano and Flash
+### 1. macOS Binaries for FFmpeg
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/jauderho/ffmpeg4apple">https://github.com/jauderho/ffmpeg4apple</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50941241">https://news.ycombinator.com/item?id=50941241</a></p>
+<p>Points: 5</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://github.com/jauderho/ffmpeg4apple](https://github.com/jauderho/ffmpeg4apple)
+
+---
+
+### 2. Mojo v1.3.0 Release
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://mojolang.org/releases/v1.3.0/">https://mojolang.org/releases/v1.3.0/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940786">https://news.ycombinator.com/item?id=50940786</a></p>
+<p>Points: 11</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://mojolang.org/releases/v1.3.0/](https://mojolang.org/releases/v1.3.0/)
+
+---
+
+### 3. Mistral 5 Nano and Flash
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://mistral.ai/news/mistral-5/">https://mistral.ai/news/mistral-5/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940325">https://news.ycombinator.com/item?id=50940325</a></p>
-<p>Points: 157</p>
-<p># Comments: 115</p>
+<p>Points: 214</p>
+<p># Comments: 121</p>
 
 🔗 **Read more:** [https://mistral.ai/news/mistral-5/](https://mistral.ai/news/mistral-5/)
-
----
-
-### 2. Finished 32GB DDR5 RDIMM spot prices fall roughly 38%
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high">https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940265">https://news.ycombinator.com/item?id=50940265</a></p>
-<p>Points: 36</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high](https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high)
-
----
-
-### 3. A newly discovered material superconducts at a record-breaking 0°C
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c">https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50939470">https://news.ycombinator.com/item?id=50939470</a></p>
-<p>Points: 40</p>
-<p># Comments: 17</p>
-
-🔗 **Read more:** [https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c](https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c)
 
 ---
 
@@ -97,7 +97,20 @@ Our correspondents break down some of the key announcements made in Burnham’s 
 
 ---
 
-### 7. US House votes to approve Chinese car ban, sends to Trump
+### 7. Israeli settlers attempt to burn down mosque in occupied West Bank
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss)
+
+---
+
+### 8. US House votes to approve Chinese car ban, sends to Trump
 
 **Source:** Al Jazeera
 
@@ -110,7 +123,7 @@ The legislation allows the US to extend the ban on Chinese cars indefinitely on 
 
 ---
 
-### 8. ‘We want life’: Tunisians rally against Saied on uprising anniversary
+### 9. ‘We want life’: Tunisians rally against Saied on uprising anniversary
 
 **Source:** Al Jazeera
 
@@ -120,19 +133,6 @@ The legislation allows the US to extend the ban on Chinese cars indefinitely on 
 Protesters denounce political repression, rising living costs and deteriorating public services.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss)
-
----
-
-### 9. Qatar grant aims to ease Gaza’s fuel crisis
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss)
 
 ---
 

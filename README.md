@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 00:28:17
+**Last Update:** 2026-12-19 01:44:32
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** BBC, NASA, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. I resigned from Google today. I ran the AI interpretability team for 3 years
+### 1. The Issue with Nvidia No One Is Talking About
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/NeelNanda5/status/2134011578966216936">https://twitter.com/NeelNanda5/status/2134011578966216936</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50956920">https://news.ycombinator.com/item?id=50956920</a></p>
-<p>Points: 36</p>
-<p># Comments: 17</p>
+<p>Article URL: <a href="https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking">https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957659">https://news.ycombinator.com/item?id=50957659</a></p>
+<p>Points: 8</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://twitter.com/NeelNanda5/status/2134011578966216936](https://twitter.com/NeelNanda5/status/2134011578966216936)
+🔗 **Read more:** [https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking](https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking)
 
 ---
 
-### 2. Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)
+### 2. Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/V3sr/chonk.cpp">https://github.com/V3sr/chonk.cpp</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50956530">https://news.ycombinator.com/item?id=50956530</a></p>
-<p>Points: 22</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/">https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957554">https://news.ycombinator.com/item?id=50957554</a></p>
+<p>Points: 39</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/V3sr/chonk.cpp](https://github.com/V3sr/chonk.cpp)
+🔗 **Read more:** [https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
 
 ---
 
-### 3. M 7.1 – East of Hokkaido, Japan
+### 3. Muse Glimmer 30B
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive">https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955630">https://news.ycombinator.com/item?id=50955630</a></p>
-<p>Points: 109</p>
-<p># Comments: 20</p>
+<p>Article URL: <a href="https://dev.meta.ai/models/muse-glimmer">https://dev.meta.ai/models/muse-glimmer</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957517">https://news.ycombinator.com/item?id=50957517</a></p>
+<p>Points: 9</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)
+🔗 **Read more:** [https://dev.meta.ai/models/muse-glimmer](https://dev.meta.ai/models/muse-glimmer)
 
 ---
 
@@ -97,42 +97,42 @@ Concerns had been raised by relatives about the welfare of the 82-year-old Briti
 
 ---
 
-### 7. Drones, arms exports: What’s in Japan’s new national security strategy?
+### 7. China launches new remote sensing satellite
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.
+China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.
 
-🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss)
 
 ---
 
-### 8. Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN
+### 8. Luigi Mangione sentenced to over 35 years after health exec killing
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Chad on &#039;the front line of the world&#039;s largest displacement crisis&#039;, UN Refugee Agency official warns.
+The case has fuelled a broader debate over public anger towards the US healthcare industry.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss)
 
 ---
 
-### 9. How tricky will it be to scrap the House of Lords?
+### 9. UN approves UNIFIL withdrawal from Lebanon after nearly 50 years
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-UK PM Andy Burnham&#039;s surprise announcement raises rare royal reaction to political question.
+The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss)
 
 ---
 

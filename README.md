@@ -1,44 +1,44 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 14:28:57
+**Last Update:** 2026-12-18 16:36:45
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** NASA, Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep
+### 1. Show HN: Everything Is Shit Now
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://valuationvertigo.com/map">https://valuationvertigo.com/map</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50949528">https://news.ycombinator.com/item?id=50949528</a></p>
-<p>Points: 8</p>
+<p>Article URL: <a href="https://enshittification.peng.ly/">https://enshittification.peng.ly/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50950460">https://news.ycombinator.com/item?id=50950460</a></p>
+<p>Points: 17</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://valuationvertigo.com/map](https://valuationvertigo.com/map)
+🔗 **Read more:** [https://enshittification.peng.ly/](https://enshittification.peng.ly/)
 
 ---
 
-### 2. Show HN: Linear Algebra book (with Lean proofs)
+### 2. IP address retention by ISPs approved in Germany
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://math3.tamnd.com/read/a1/">https://math3.tamnd.com/read/a1/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50949129">https://news.ycombinator.com/item?id=50949129</a></p>
-<p>Points: 12</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328">https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50950000">https://news.ycombinator.com/item?id=50950000</a></p>
+<p>Points: 143</p>
+<p># Comments: 86</p>
 
-🔗 **Read more:** [https://math3.tamnd.com/read/a1/](https://math3.tamnd.com/read/a1/)
+🔗 **Read more:** [https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
 
 ---
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://www.fredrin.com">https://www.fredrin.com</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50948678">https://news.ycombinator.com/item?id=50948678</a></p>
-<p>Points: 19</p>
-<p># Comments: 12</p>
+<p>Points: 28</p>
+<p># Comments: 19</p>
 
 🔗 **Read more:** [https://www.fredrin.com](https://www.fredrin.com)
 
@@ -84,55 +84,55 @@ The rare rebuke of Trump came hours after he vetoed the bill, arguing it put vic
 
 ---
 
-### 6. Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down
+### 6. Ukraine strikes Russian bridge to Crimea, Moscow-installed official says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
+Train services were temporarily suspended following the strikes but the extent of the damage is unclear.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. How long can US hold out in Hormuz as Iran pushes back against blockade?
+### 7. Pochettino seeks ‘whole package’ in January to save Man Utd from relegation
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.
+United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss)
 
 ---
 
-### 8. Ukraine strikes key bridge that connects Russia with Crimea
+### 8. Putin defends war. Days later, Ukraine hits his prized Crimea bridge
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.
+Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss)
 
 ---
 
-### 9. ‘I want my brother back’: Families of missing Indian coal miners despair
+### 9. Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.
+Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss)
 
 ---
 

@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-18T20:12:03+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Gemini Helium",
+            "description": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953587\">https://news.ycombinator.com/item?id=50953587</a></p>\n<p>Points: 38</p>\n<p># Comments: 14</p>",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "published": "Fri, 18 Dec 2026 16:33:12 +0000",
+            "fetched": "2026-12-18T20:12:03+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: Intentional Typos on HN?",
+            "description": "<p>Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard.<p>Recently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes.<p>Perhaps there are a non-trivial number of users that are intentionally placing a typo in their comment to prove authenticity. This in theory could be the result of prompting the llm to include a spelling error (and the llm is bad at making 'good' typos), a manual edit after taking an output from an llm, or a comment that was not llm output but the commenter deliberately put a typo to show authenticity.<p>This is completely unscientific and I could be totally wrong. Also, I don't mean to be accusatory at all. The only issue would be if there are bots posting which means the comment isn't an idea connected to a real person at all.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953555\">https://news.ycombinator.com/item?id=50953555</a></p>\n<p>Points: 7</p>\n<p># Comments: 7</p>",
+            "url": "https://news.ycombinator.com/item?id=50953555",
+            "published": "Fri, 18 Dec 2026 16:31:04 +0000",
+            "fetched": "2026-12-18T20:12:03+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Gemini Helium",
+            "description": "<p>Article URL: <a href=\"https://docs.cloud.google.com/gemini/platform/models/gemini/helium\">https://docs.cloud.google.com/gemini/platform/models/gemini/helium</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953462\">https://news.ycombinator.com/item?id=50953462</a></p>\n<p>Points: 14</p>\n<p># Comments: 1</p>",
+            "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+            "published": "Fri, 18 Dec 2026 16:24:46 +0000",
+            "fetched": "2026-12-18T20:12:03+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+            "description": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
+            "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:03:19 GMT",
+            "fetched": "2026-12-18T20:12:03+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Why has the King got involved in Burnham's Lords plan?",
+            "description": "The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.",
+            "url": "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 13:00:09 GMT",
+            "fetched": "2026-12-18T20:12:03+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
+            "description": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
+            "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:29:25 GMT",
+            "fetched": "2026-12-18T20:12:03+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Argentine lawmaker tears UK flag during Falklands debate",
+            "description": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 15:38:16 +0000",
+            "fetched": "2026-12-18T20:12:03+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+            "description": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 15:33:47 +0000",
+            "fetched": "2026-12-18T20:12:03+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+            "description": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 14:55:45 +0000",
+            "fetched": "2026-12-18T20:12:03+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-18T20:12:03+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-18T20:12:03+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-18T20:12:03+03:30"
+        }
+    ]
+}

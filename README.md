@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 16:36:45
+**Last Update:** 2026-12-18 20:12:03
 
 **Total News:** 12
 
@@ -10,129 +10,130 @@
 
 ## 📰 Latest News
 
-### 1. Show HN: Everything Is Shit Now
+### 1. Gemini Helium
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://enshittification.peng.ly/">https://enshittification.peng.ly/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50950460">https://news.ycombinator.com/item?id=50950460</a></p>
-<p>Points: 17</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50953587">https://news.ycombinator.com/item?id=50953587</a></p>
+<p>Points: 38</p>
+<p># Comments: 14</p>
 
-🔗 **Read more:** [https://enshittification.peng.ly/](https://enshittification.peng.ly/)
+🔗 **Read more:** [https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 
 ---
 
-### 2. IP address retention by ISPs approved in Germany
+### 2. Ask HN: Intentional Typos on HN?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328">https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50950000">https://news.ycombinator.com/item?id=50950000</a></p>
-<p>Points: 143</p>
-<p># Comments: 86</p>
+<p>Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard.<p>Recently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes.<p>Perhaps there are a non-trivial number of users that are intentionally placing a typo in their comment to prove authenticity. This in theory could be the result of prompting the llm to include a spelling error (and the llm is bad at making 'good' typos), a manual edit after taking an output from an llm, or a comment that was not llm output but the commenter deliberately put a typo to show authenticity.<p>This is completely unscientific and I could be totally wrong. Also, I don't mean to be accusatory at all. The only issue would be if there are bots posting which means the comment isn't an idea connected to a real person at all.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50953555">https://news.ycombinator.com/item?id=50953555</a></p>
+<p>Points: 7</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50953555](https://news.ycombinator.com/item?id=50953555)
 
 ---
 
-### 3. Show HN: Fredrin.com – The Multiplayer Software Factory
+### 3. Gemini Helium
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.fredrin.com">https://www.fredrin.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50948678">https://news.ycombinator.com/item?id=50948678</a></p>
-<p>Points: 28</p>
-<p># Comments: 19</p>
+<p>Article URL: <a href="https://docs.cloud.google.com/gemini/platform/models/gemini/helium">https://docs.cloud.google.com/gemini/platform/models/gemini/helium</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50953462">https://news.ycombinator.com/item?id=50953462</a></p>
+<p>Points: 14</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.fredrin.com](https://www.fredrin.com)
+🔗 **Read more:** [https://docs.cloud.google.com/gemini/platform/models/gemini/helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium)
 
 ---
 
-### 4. Palace statement was 'reasonable', Burnham says
+### 4. Britain can't be a 'museum state', says Burnham on Lords plans
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister says the statement released by Buckingham Palace following his announcement was "very reasonable".
+The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
+### 5. Why has the King got involved in Burnham's Lords plan?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
+The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Ukraine strikes Russian bridge to Crimea, Moscow-installed official says
+### 6. Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Train services were temporarily suspended following the strikes but the extent of the damage is unclear.
+Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Pochettino seeks ‘whole package’ in January to save Man Utd from relegation
+### 7. Argentine lawmaker tears UK flag during Falklands debate
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.
+An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss)
 
 ---
 
-### 8. Putin defends war. Days later, Ukraine hits his prized Crimea bridge
+### 8. WHO chief urges end to conflict complicating Congo’s bid to beat Ebola
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.
+Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss)
 
 ---
 
-### 9. Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade
+### 9. Boat sinks off Italy’s Lampedusa killing at least 15 migrants
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.
+Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss)
 
 ---
 

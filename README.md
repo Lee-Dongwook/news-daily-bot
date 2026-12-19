@@ -1,65 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 09:28:55
+**Last Update:** 2026-12-19 10:09:55
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, Hacker News, Al Jazeera, BBC
+**Sources:** BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Ask HN: How can one help improve open models?
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960937">https://news.ycombinator.com/item?id=50960937</a></p>
-<p>Points: 116</p>
-<p># Comments: 36</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50960937](https://news.ycombinator.com/item?id=50960937)
-
----
-
-### 2. Expanding our safeguards on AI research
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">https://www.anthropic.com/news/expanding-safeguards-ai-research</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960304">https://news.ycombinator.com/item?id=50960304</a></p>
-<p>Points: 296</p>
-<p># Comments: 249</p>
-
-🔗 **Read more:** [https://www.anthropic.com/news/expanding-safeguards-ai-research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
-
----
-
-### 3. Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://weirdware.io/aurora/cyberpunk-performance.html">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960211">https://news.ycombinator.com/item?id=50960211</a></p>
-<p>Points: 132</p>
-<p># Comments: 80</p>
-
-🔗 **Read more:** [https://weirdware.io/aurora/cyberpunk-performance.html](https://weirdware.io/aurora/cyberpunk-performance.html)
-
----
-
-### 4. Cambridge chancellor denies misconduct towards students after university investigation
+### 1. Cambridge chancellor denies misconduct towards students after university investigation
 
 **Source:** BBC
 
@@ -72,7 +23,7 @@ The university says it has investigated Labour peer Lord Chris Smith over "inapp
 
 ---
 
-### 5. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+### 2. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
 
 **Source:** BBC
 
@@ -85,7 +36,7 @@ Before the sentence, Brian Thompson's family offered tearful testimony and Mangi
 
 ---
 
-### 6. Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
+### 3. Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
 
 **Source:** BBC
 
@@ -98,7 +49,20 @@ Luigi Mangione was sentenced to more than 35 years in prison after admitting to 
 
 ---
 
-### 7. ‘Shielding families from collapse’: Yemeni women take on low-paid jobs
+### 4. MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Defender Mathias Laborda scores in the ‌second half as the Vancouver Whitecaps win the 31st MLS Cup.
+
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss)
+
+---
+
+### 5. ‘Shielding families from collapse’: Yemeni women take on low-paid jobs
 
 **Source:** Al Jazeera
 
@@ -111,7 +75,7 @@ As wartime prices rise and the economy severely contracts, women are increasingl
 
 ---
 
-### 8. Hegseth casts himself apart from ‘boring’ conservatives
+### 6. Hegseth casts himself apart from ‘boring’ conservatives
 
 **Source:** Al Jazeera
 
@@ -124,20 +88,7 @@ US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning P
 
 ---
 
-### 9. Rubio clears way to deport Somali refugees without permanent residence
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-US State Department deems Somali refugees who lack green cards a potential threat to national security.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss)
-
----
-
-### 10. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 7. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 
@@ -150,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+### 8. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
 
 **Source:** NASA
 
@@ -163,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
+### 9. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
 
 **Source:** NASA
 

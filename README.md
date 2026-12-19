@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 15:21:31
+**Last Update:** 2026-12-19 16:55:59
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
@@ -21,8 +21,8 @@
 I filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.<p>_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._<p>Has anyone resolved a similar registrar lockout issue?</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50962809">https://news.ycombinator.com/item?id=50962809</a></p>
-<p>Points: 186</p>
-<p># Comments: 21</p>
+<p>Points: 400</p>
+<p># Comments: 80</p>
 
 🔗 **Read more:** [https://news.ycombinator.com/item?id=50962809](https://news.ycombinator.com/item?id=50962809)
 
@@ -38,26 +38,26 @@ I filed an ICANN complaint, but responses arrive only once every two-three weeks
 <p>I'm learning ML at the moment + having fun creating "news" sites where agents can do content discovery (see <a href="https://tradernews.fyi" rel="nofollow">https://tradernews.fyi</a> and <a href="https://venturenews.fyi" rel="nofollow">https://venturenews.fyi</a>).<p>ML News (<a href="https://mlnews.fyi/" rel="nofollow">https://mlnews.fyi/</a>) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts.<p>It also has:<p>* A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. <a href="https://mlnews.fyi/?eval=vending-bench-2" rel="nofollow">https://mlnews.fyi/?eval=vending-bench-2</a>.<p>* A place to quickly see OpenRouter's latest traffic + spend stats: <a href="https://mlnews.fyi/?mltab=traffic" rel="nofollow">https://mlnews.fyi/?mltab=traffic</a><p>Another fun thing I have the content research agents do is read the ML papers they find and produce very simple summaries of the underlying concepts (so you can learn something from them even if you are not a ML expert).<p>For example, this paper:<p><a href="https://arxiv.org/abs/2612.09835" rel="nofollow">https://arxiv.org/abs/2612.09835</a> (Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases) - pretty complicated unless you know about this part of ML post training/evaluation.<p>Comes with this simple explainer, which at least teaches you something basic/new: <a href="https://smalldocs.org/p/words-as-coordinates-simple-visual-explainer-UWHHx5hna9oCe68G" rel="nofollow">https://smalldocs.org/p/words-as-coordinates-simple-visual-e...</a></p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50962553">https://news.ycombinator.com/item?id=50962553</a></p>
-<p>Points: 12</p>
-<p># Comments: 6</p>
+<p>Points: 19</p>
+<p># Comments: 12</p>
 
 🔗 **Read more:** [https://mlnews.fyi/](https://mlnews.fyi/)
 
 ---
 
-### 3. Discord: Enabling Project Phoenix
+### 3. “Reject all” didn’t stop tracking on popular websites where the click worked
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/">http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50962124">https://news.ycombinator.com/item?id=50962124</a></p>
-<p>Points: 24</p>
-<p># Comments: 20</p>
+<p>Article URL: <a href="https://opendingo.com/research/2026-11-popular-websites">https://opendingo.com/research/2026-11-popular-websites</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50961743">https://news.ycombinator.com/item?id=50961743</a></p>
+<p>Points: 316</p>
+<p># Comments: 152</p>
 
-🔗 **Read more:** [http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/)
+🔗 **Read more:** [https://opendingo.com/research/2026-11-popular-websites](https://opendingo.com/research/2026-11-popular-websites)
 
 ---
 
@@ -87,55 +87,55 @@ The explorer's stepson tells the BBC that he expected any reunion to be "emotion
 
 ---
 
-### 6. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+### 6. Married at First Sight UK cast members urge Ofcom to investigate show
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
+The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission
+### 7. Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-UNIFIL is set to withdraw from Lebanon after 48 years. Al Jazeera revisits some of the deadliest attacks on its force.
+South Africa&#039;s Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss)
 
 ---
 
-### 8. Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups
+### 8. Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?
+Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.
 
-🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss)
 
 ---
 
-### 9. What is the scale of Israel’s ‘operation’ in the occupied West Bank?
+### 9. Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats&#039;.
+Nepal&#039;s FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss)
 
 ---
 

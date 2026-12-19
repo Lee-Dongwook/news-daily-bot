@@ -1,67 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 16:55:59
+**Last Update:** 2026-12-19 20:13:05
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** NASA, BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Wix refunded my com domain transfer, locked my account, and now claims ownership
+### 1. Low Tech Webring Directory
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).
-I filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.<p>_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._<p>Has anyone resolved a similar registrar lockout issue?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50962809">https://news.ycombinator.com/item?id=50962809</a></p>
-<p>Points: 400</p>
-<p># Comments: 80</p>
+<p>Article URL: <a href="https://emreed.net/LowTech_Directory">https://emreed.net/LowTech_Directory</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50966622">https://news.ycombinator.com/item?id=50966622</a></p>
+<p>Points: 7</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50962809](https://news.ycombinator.com/item?id=50962809)
+🔗 **Read more:** [https://emreed.net/LowTech_Directory](https://emreed.net/LowTech_Directory)
 
 ---
 
-### 2. Show HN: ML News – Hacker News for machine learning related content
+### 2. Mitnc – MIT for everyone except Anthropic license
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>I'm learning ML at the moment + having fun creating "news" sites where agents can do content discovery (see <a href="https://tradernews.fyi" rel="nofollow">https://tradernews.fyi</a> and <a href="https://venturenews.fyi" rel="nofollow">https://venturenews.fyi</a>).<p>ML News (<a href="https://mlnews.fyi/" rel="nofollow">https://mlnews.fyi/</a>) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts.<p>It also has:<p>* A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. <a href="https://mlnews.fyi/?eval=vending-bench-2" rel="nofollow">https://mlnews.fyi/?eval=vending-bench-2</a>.<p>* A place to quickly see OpenRouter's latest traffic + spend stats: <a href="https://mlnews.fyi/?mltab=traffic" rel="nofollow">https://mlnews.fyi/?mltab=traffic</a><p>Another fun thing I have the content research agents do is read the ML papers they find and produce very simple summaries of the underlying concepts (so you can learn something from them even if you are not a ML expert).<p>For example, this paper:<p><a href="https://arxiv.org/abs/2612.09835" rel="nofollow">https://arxiv.org/abs/2612.09835</a> (Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases) - pretty complicated unless you know about this part of ML post training/evaluation.<p>Comes with this simple explainer, which at least teaches you something basic/new: <a href="https://smalldocs.org/p/words-as-coordinates-simple-visual-explainer-UWHHx5hna9oCe68G" rel="nofollow">https://smalldocs.org/p/words-as-coordinates-simple-visual-e...</a></p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50962553">https://news.ycombinator.com/item?id=50962553</a></p>
-<p>Points: 19</p>
-<p># Comments: 12</p>
+<p>Article URL: <a href="https://github.com/the-shop/mitnc">https://github.com/the-shop/mitnc</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50966598">https://news.ycombinator.com/item?id=50966598</a></p>
+<p>Points: 20</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://mlnews.fyi/](https://mlnews.fyi/)
+🔗 **Read more:** [https://github.com/the-shop/mitnc](https://github.com/the-shop/mitnc)
 
 ---
 
-### 3. “Reject all” didn’t stop tracking on popular websites where the click worked
+### 3. Self-hosting your own media considered harmful according to YouTube (2025)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://opendingo.com/research/2026-11-popular-websites">https://opendingo.com/research/2026-11-popular-websites</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50961743">https://news.ycombinator.com/item?id=50961743</a></p>
-<p>Points: 316</p>
-<p># Comments: 152</p>
+<p>Article URL: <a href="https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/">https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50966333">https://news.ycombinator.com/item?id=50966333</a></p>
+<p>Points: 20</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://opendingo.com/research/2026-11-popular-websites](https://opendingo.com/research/2026-11-popular-websites)
+🔗 **Read more:** [https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/)
 
 ---
 
-### 4. Cambridge chancellor denies misconduct towards students after university investigation
+### 4. Romania accuses Russia of attacking three cargo ships in Nato country's waters
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Cambridge chancellor denies misconduct towards students after university investigation
 
 **Source:** BBC
 
@@ -74,68 +84,55 @@ The university says it has investigated Labour peer Lord Chris Smith over "inapp
 
 ---
 
-### 5. Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
+### 6. Glasgow carnival ride accident 'was like watching a car crash'
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
+A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Married at First Sight UK cast members urge Ofcom to investigate show
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting
+### 7. Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-South Africa&#039;s Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.
+The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss)
 
 ---
 
-### 8. Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US
+### 8. Jerusalem Daily: Israel tightens grip on occupied West Bank
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.
+Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss)
 
 ---
 
-### 9. Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers
+### 9. US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Nepal&#039;s FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.
+Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss)
 
 ---
 

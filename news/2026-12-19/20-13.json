@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-19T20:13:05+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Low Tech Webring Directory",
+            "description": "<p>Article URL: <a href=\"https://emreed.net/LowTech_Directory\">https://emreed.net/LowTech_Directory</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966622\">https://news.ycombinator.com/item?id=50966622</a></p>\n<p>Points: 7</p>\n<p># Comments: 1</p>",
+            "url": "https://emreed.net/LowTech_Directory",
+            "published": "Sat, 19 Dec 2026 16:16:56 +0000",
+            "fetched": "2026-12-19T20:13:05+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Mitnc – MIT for everyone except Anthropic license",
+            "description": "<p>Article URL: <a href=\"https://github.com/the-shop/mitnc\">https://github.com/the-shop/mitnc</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966598\">https://news.ycombinator.com/item?id=50966598</a></p>\n<p>Points: 20</p>\n<p># Comments: 2</p>",
+            "url": "https://github.com/the-shop/mitnc",
+            "published": "Sat, 19 Dec 2026 16:14:51 +0000",
+            "fetched": "2026-12-19T20:13:05+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+            "description": "<p>Article URL: <a href=\"https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/\">https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966333\">https://news.ycombinator.com/item?id=50966333</a></p>\n<p>Points: 20</p>\n<p># Comments: 2</p>",
+            "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+            "published": "Sat, 19 Dec 2026 15:58:33 +0000",
+            "fetched": "2026-12-19T20:13:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+            "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 16:20:25 GMT",
+            "fetched": "2026-12-19T20:13:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+            "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 14:49:15 GMT",
+            "fetched": "2026-12-19T20:13:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+            "description": "A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.",
+            "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 16:21:38 GMT",
+            "fetched": "2026-12-19T20:13:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+            "description": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 15:45:05 +0000",
+            "fetched": "2026-12-19T20:13:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+            "description": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 15:11:58 +0000",
+            "fetched": "2026-12-19T20:13:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+            "description": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 15:11:18 +0000",
+            "fetched": "2026-12-19T20:13:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T20:13:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T20:13:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T20:13:05+03:30"
+        }
+    ]
+}

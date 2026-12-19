@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 20:13:05
+**Last Update:** 2026-12-19 21:14:21
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, NASA, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Low Tech Webring Directory
+### 1. Google releases an open-source tool that reduces coding agent token usage
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50967147">https://news.ycombinator.com/item?id=50967147</a></p>
+<p>Points: 6</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)
+
+---
+
+### 2. Low Tech Webring Directory
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://emreed.net/LowTech_Directory">https://emreed.net/LowTech_Directory</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50966622">https://news.ycombinator.com/item?id=50966622</a></p>
-<p>Points: 7</p>
-<p># Comments: 1</p>
+<p>Points: 24</p>
+<p># Comments: 3</p>
 
 🔗 **Read more:** [https://emreed.net/LowTech_Directory](https://emreed.net/LowTech_Directory)
 
 ---
 
-### 2. Mitnc – MIT for everyone except Anthropic license
+### 3. Mitnc – MIT for everyone except Anthropic license
 
 **Source:** Hacker News
 
@@ -35,26 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/the-shop/mitnc">https://github.com/the-shop/mitnc</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50966598">https://news.ycombinator.com/item?id=50966598</a></p>
-<p>Points: 20</p>
-<p># Comments: 2</p>
+<p>Points: 353</p>
+<p># Comments: 115</p>
 
 🔗 **Read more:** [https://github.com/the-shop/mitnc](https://github.com/the-shop/mitnc)
-
----
-
-### 3. Self-hosting your own media considered harmful according to YouTube (2025)
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/">https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50966333">https://news.ycombinator.com/item?id=50966333</a></p>
-<p>Points: 20</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/)
 
 ---
 
@@ -84,55 +84,55 @@ The university says it has investigated Labour peer Lord Chris Smith over "inapp
 
 ---
 
-### 6. Glasgow carnival ride accident 'was like watching a car crash'
+### 6. Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.
+The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit
+### 7. Gas station explosion injures several and destroys cars in Nigeria
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.
+An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss)
 
 ---
 
-### 8. Jerusalem Daily: Israel tightens grip on occupied West Bank
+### 8. Gaza family mourns mother and daughter killed in Israeli strike
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.
+A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss)
 
 ---
 
-### 9. US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others
+### 9. Saudi-led strikes hit Sanaa as Houthis target Saudi power stations
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.
+Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss)
 
 ---
 

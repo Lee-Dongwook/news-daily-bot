@@ -1,60 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 21:14:21
+**Last Update:** 2026-12-19 23:35:40
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, BBC, Hacker News
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Google releases an open-source tool that reduces coding agent token usage
+### 1. Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50967147">https://news.ycombinator.com/item?id=50967147</a></p>
-<p>Points: 6</p>
-<p># Comments: 1</p>
+<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>> Details: [bio]<p>There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What's surprising is that Fable 5.2 continues to work (for now).<p>There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my "machine learning for biology" code.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50968353">https://news.ycombinator.com/item?id=50968353</a></p>
+<p>Points: 229</p>
+<p># Comments: 81</p>
 
-🔗 **Read more:** [https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50968353](https://news.ycombinator.com/item?id=50968353)
 
 ---
 
-### 2. Low Tech Webring Directory
+### 2. SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://emreed.net/LowTech_Directory">https://emreed.net/LowTech_Directory</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50966622">https://news.ycombinator.com/item?id=50966622</a></p>
-<p>Points: 24</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege">https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50968279">https://news.ycombinator.com/item?id=50968279</a></p>
+<p>Points: 47</p>
+<p># Comments: 12</p>
 
-🔗 **Read more:** [https://emreed.net/LowTech_Directory](https://emreed.net/LowTech_Directory)
+🔗 **Read more:** [https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege)
 
 ---
 
-### 3. Mitnc – MIT for everyone except Anthropic license
+### 3. Brilliant Computer Chip Diné Weaving
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/the-shop/mitnc">https://github.com/the-shop/mitnc</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50966598">https://news.ycombinator.com/item?id=50966598</a></p>
-<p>Points: 353</p>
-<p># Comments: 115</p>
+<p>Article URL: <a href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html">http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50967977">https://news.ycombinator.com/item?id=50967977</a></p>
+<p>Points: 43</p>
+<p># Comments: 10</p>
 
-🔗 **Read more:** [https://github.com/the-shop/mitnc](https://github.com/the-shop/mitnc)
+🔗 **Read more:** [http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
 
 ---
 
@@ -97,42 +98,42 @@ The explorer's stepson tells the BBC that he expected any reunion to be "emotion
 
 ---
 
-### 7. Gas station explosion injures several and destroys cars in Nigeria
+### 7. Why Nigeria’s battleground state is split ahead of January elections
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.
+Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss)
 
 ---
 
-### 8. Gaza family mourns mother and daughter killed in Israeli strike
+### 8. Jerusalem’s Latin Patriarch visits Gaza City
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.
+Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss)
 
 ---
 
-### 9. Saudi-led strikes hit Sanaa as Houthis target Saudi power stations
+### 9. China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.
+Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss)
 
 ---
 

@@ -1,64 +1,78 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 04:57:06
+**Last Update:** 2026-12-19 09:28:55
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Three bugs in Anthropic's verified Rattle parser
+### 1. Ask HN: How can one help improve open models?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">https://modulovalue.com/blog/bugs-in-a-verified-parser/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50958822">https://news.ycombinator.com/item?id=50958822</a></p>
-<p>Points: 207</p>
-<p># Comments: 50</p>
+<p>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960937">https://news.ycombinator.com/item?id=50960937</a></p>
+<p>Points: 116</p>
+<p># Comments: 36</p>
 
-🔗 **Read more:** [https://modulovalue.com/blog/bugs-in-a-verified-parser/](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50960937](https://news.ycombinator.com/item?id=50960937)
 
 ---
 
-### 2. LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels
+### 2. Expanding our safeguards on AI research
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2612.14168">https://arxiv.org/abs/2612.14168</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50958793">https://news.ycombinator.com/item?id=50958793</a></p>
-<p>Points: 17</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">https://www.anthropic.com/news/expanding-safeguards-ai-research</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960304">https://news.ycombinator.com/item?id=50960304</a></p>
+<p>Points: 296</p>
+<p># Comments: 249</p>
 
-🔗 **Read more:** [https://arxiv.org/abs/2612.14168](https://arxiv.org/abs/2612.14168)
+🔗 **Read more:** [https://www.anthropic.com/news/expanding-safeguards-ai-research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
 ---
 
-### 3. Next-token prediction in 0.76 milliseconds on a single CPU core
+### 3. Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2612.28930">https://arxiv.org/abs/2612.28930</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50958326">https://news.ycombinator.com/item?id=50958326</a></p>
-<p>Points: 29</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://weirdware.io/aurora/cyberpunk-performance.html">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960211">https://news.ycombinator.com/item?id=50960211</a></p>
+<p>Points: 132</p>
+<p># Comments: 80</p>
 
-🔗 **Read more:** [https://arxiv.org/abs/2612.28930](https://arxiv.org/abs/2612.28930)
+🔗 **Read more:** [https://weirdware.io/aurora/cyberpunk-performance.html](https://weirdware.io/aurora/cyberpunk-performance.html)
 
 ---
 
-### 4. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+### 4. Cambridge chancellor denies misconduct towards students after university investigation
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
 
 **Source:** BBC
 
@@ -71,68 +85,55 @@ Before the sentence, Brian Thompson's family offered tearful testimony and Mangi
 
 ---
 
-### 5. Married at First Sight UK cast members urge Ofcom to investigate show
+### 6. Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
+Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Britain can't be a 'museum state', says Burnham on Lords plans
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Trump threatens to pull US troops in meeting with South Korean leader
+### 7. ‘Shielding families from collapse’: Yemeni women take on low-paid jobs
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Trump threatens to pull US troops in meeting with South Korean leader
+As wartime prices rise and the economy severely contracts, women are increasingly burdened.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss)
 
 ---
 
-### 8. Chile firefighters, forestry workers get long jail terms for fatal arson
+### 8. Hegseth casts himself apart from ‘boring’ conservatives
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.
+US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA’s AmericaFest.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss)
 
 ---
 
-### 9. Mangione sentenced to 35 years in killing of UnitedHealthcare CEO
+### 9. Rubio clears way to deport Somali refugees without permanent residence
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.
+US State Department deems Somali refugees who lack green cards a potential threat to national security.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss)
 
 ---
 

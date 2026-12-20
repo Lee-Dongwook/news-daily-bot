@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 04:42:53
+**Last Update:** 2026-12-20 07:42:07
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Finding a zero-day RCE in Zoom's custom video codec
+### 1. AMD's Venice SoC: Navigating the Data Canals
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://mrbruh.com/zoom/#exploitation">https://mrbruh.com/zoom/#exploitation</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971585">https://news.ycombinator.com/item?id=50971585</a></p>
-<p>Points: 6</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50973175">https://news.ycombinator.com/item?id=50973175</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://mrbruh.com/zoom/#exploitation](https://mrbruh.com/zoom/#exploitation)
+🔗 **Read more:** [https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
 
 ---
 
-### 2. Don't pay Claude API rates
+### 2. Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971112">https://news.ycombinator.com/item?id=50971112</a></p>
-<p>Points: 310</p>
-<p># Comments: 158</p>
+<p>Article URL: <a href="https://compute.cheap/models/deepseek-v4-1-flash">https://compute.cheap/models/deepseek-v4-1-flash</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972876">https://news.ycombinator.com/item?id=50972876</a></p>
+<p>Points: 47</p>
+<p># Comments: 17</p>
 
-🔗 **Read more:** [https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
+🔗 **Read more:** [https://compute.cheap/models/deepseek-v4-1-flash](https://compute.cheap/models/deepseek-v4-1-flash)
 
 ---
 
-### 3. SSHush – a policy-aware SSH agent
+### 3. Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://sshu.sh/">https://sshu.sh/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50970919">https://news.ycombinator.com/item?id=50970919</a></p>
-<p>Points: 20</p>
-<p># Comments: 8</p>
+<p>Article URL: <a href="https://github.com/gianklug/esp-dect">https://github.com/gianklug/esp-dect</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972864">https://news.ycombinator.com/item?id=50972864</a></p>
+<p>Points: 10</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://sshu.sh/](https://sshu.sh/)
+🔗 **Read more:** [https://github.com/gianklug/esp-dect](https://github.com/gianklug/esp-dect)
 
 ---
 
@@ -97,42 +97,42 @@ Thomas Massie had accused Donald Trump of resisting allowing files relating to J
 
 ---
 
-### 7. Iraqi militias protest government disarmament order
+### 7. Australia’s Department of Home Affairs hit by cyberattack
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.
+Australia’s most powerful government department has come under cyber attack.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss)
 
 ---
 
-### 8. Jordan to execute three men for deadly church attack, state media say
+### 8. US Vice President JD Vance jeered at conservative convention
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.
+When Vance takes the stage at the Turning Point event, young men in the crowd chant &#039;Never Vance&#039; and &#039;End the war&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss)
 
 ---
 
-### 9. Cuban president warns of ‘Hell on Earth’ if US invades
+### 9. Thief robs Brazilian reporter live on air
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.
+A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss)
 
 ---
 

@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 10:13:09
+**Last Update:** 2026-12-20 14:08:25
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, NASA, BBC
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. AMD's Venice SoC: Navigating the Data Canals
+### 1. TypeScript's new Content Mapper API is a big deal
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://colinhacks.com/essays/typescript-content-mappers">https://colinhacks.com/essays/typescript-content-mappers</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50974454">https://news.ycombinator.com/item?id=50974454</a></p>
+<p>Points: 133</p>
+<p># Comments: 28</p>
+
+🔗 **Read more:** [https://colinhacks.com/essays/typescript-content-mappers](https://colinhacks.com/essays/typescript-content-mappers)
+
+---
+
+### 2. AMD's Venice SoC: Navigating the Data Canals
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50973175">https://news.ycombinator.com/item?id=50973175</a></p>
-<p>Points: 34</p>
-<p># Comments: 0</p>
+<p>Points: 66</p>
+<p># Comments: 11</p>
 
 🔗 **Read more:** [https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
 
 ---
 
-### 2. Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s
+### 3. Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s
 
 **Source:** Hacker News
 
@@ -35,26 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://compute.cheap/models/deepseek-v4-1-flash">https://compute.cheap/models/deepseek-v4-1-flash</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972876">https://news.ycombinator.com/item?id=50972876</a></p>
-<p>Points: 205</p>
-<p># Comments: 91</p>
+<p>Points: 413</p>
+<p># Comments: 173</p>
 
 🔗 **Read more:** [https://compute.cheap/models/deepseek-v4-1-flash](https://compute.cheap/models/deepseek-v4-1-flash)
-
----
-
-### 3. Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/gianklug/esp-dect">https://github.com/gianklug/esp-dect</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972864">https://news.ycombinator.com/item?id=50972864</a></p>
-<p>Points: 41</p>
-<p># Comments: 5</p>
-
-🔗 **Read more:** [https://github.com/gianklug/esp-dect](https://github.com/gianklug/esp-dect)
 
 ---
 
@@ -71,7 +71,7 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 5. Dozens injured as Israel anti-government protests turn violent
+### 5. Eisenkot says government 'will not surrender' as Israel protests turn violent
 
 **Source:** BBC
 
@@ -97,42 +97,42 @@ The vice-president was speaking at AmericaFest, put on by Turning Point USA, the
 
 ---
 
-### 7. Heavy rain triggers powerful mudslide in Ecuador
+### 7. JD Vance booed and heckled at conservative conference in Arizona
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.
+US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss)
 
 ---
 
-### 8. Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka
+### 8. Huge storm threatening Christmas travels in US East Coast: What to know
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.
+Severe weather is sweeping across the United States, with the risk of travel disruptions over the holiday period.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss)
 
 ---
 
-### 9. ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg
+### 9. War and poverty put pregnant women’s lives at risk in Yemen
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Police across Uttar Pradesh shoot the accused in &#039;half encounters&#039; as part of a pattern of extrajudicial punishment.
+As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss](https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss](https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss)
 
 ---
 

@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-20T14:08:25+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "TypeScript's new Content Mapper API is a big deal",
+            "description": "<p>Article URL: <a href=\"https://colinhacks.com/essays/typescript-content-mappers\">https://colinhacks.com/essays/typescript-content-mappers</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50974454\">https://news.ycombinator.com/item?id=50974454</a></p>\n<p>Points: 133</p>\n<p># Comments: 28</p>",
+            "url": "https://colinhacks.com/essays/typescript-content-mappers",
+            "published": "Sun, 20 Dec 2026 07:48:49 +0000",
+            "fetched": "2026-12-20T14:08:25+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "AMD's Venice SoC: Navigating the Data Canals",
+            "description": "<p>Article URL: <a href=\"https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data\">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50973175\">https://news.ycombinator.com/item?id=50973175</a></p>\n<p>Points: 66</p>\n<p># Comments: 11</p>",
+            "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+            "published": "Sun, 20 Dec 2026 03:36:13 +0000",
+            "fetched": "2026-12-20T14:08:25+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+            "description": "<p>Article URL: <a href=\"https://compute.cheap/models/deepseek-v4-1-flash\">https://compute.cheap/models/deepseek-v4-1-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972876\">https://news.ycombinator.com/item?id=50972876</a></p>\n<p>Points: 413</p>\n<p># Comments: 173</p>",
+            "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+            "published": "Sun, 20 Dec 2026 02:44:21 +0000",
+            "fetched": "2026-12-20T14:08:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Briefings against King over Lords plan must stop, says No 10",
+            "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+            "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 23:21:26 GMT",
+            "fetched": "2026-12-20T14:08:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+            "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+            "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 09:24:29 GMT",
+            "fetched": "2026-12-20T14:08:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Vance calls out hecklers as he's booed at conservative conference",
+            "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+            "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 04:15:07 GMT",
+            "fetched": "2026-12-20T14:08:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "JD Vance booed and heckled at conservative conference in Arizona",
+            "description": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 10:34:46 +0000",
+            "fetched": "2026-12-20T14:08:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Huge storm threatening Christmas travels in US East Coast: What to know",
+            "description": "Severe weather is sweeping across the United States, with the risk of travel disruptions over the holiday period.",
+            "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 10:05:09 +0000",
+            "fetched": "2026-12-20T14:08:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "War and poverty put pregnant women’s lives at risk in Yemen",
+            "description": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
+            "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 10:01:03 +0000",
+            "fetched": "2026-12-20T14:08:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-20T14:08:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-20T14:08:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-20T14:08:25+03:30"
+        }
+    ]
+}

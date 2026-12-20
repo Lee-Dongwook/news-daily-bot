@@ -1,64 +1,78 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 17:06:01
+**Last Update:** 2026-12-20 19:28:59
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, NASA, BBC
+**Sources:** Hacker News, BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Block Anthropic traffic from your websites
+### 1. Show HN: Open list of 51 direct cancellation links and refund dispute scripts
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/LEXUGE/robotic">https://github.com/LEXUGE/robotic</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50976255">https://news.ycombinator.com/item?id=50976255</a></p>
-<p>Points: 195</p>
-<p># Comments: 91</p>
+<p>Article URL: <a href="https://github.com/hitxueliang/cancel-without-pain">https://github.com/hitxueliang/cancel-without-pain</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50977377">https://news.ycombinator.com/item?id=50977377</a></p>
+<p>Points: 21</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/LEXUGE/robotic](https://github.com/LEXUGE/robotic)
+🔗 **Read more:** [https://github.com/hitxueliang/cancel-without-pain](https://github.com/hitxueliang/cancel-without-pain)
 
 ---
 
-### 2. Cloudflare blocks users who try to avoid being fingerprinted
+### 2. Future of AI
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975635">https://news.ycombinator.com/item?id=50975635</a></p>
-<p>Points: 145</p>
-<p># Comments: 82</p>
+<p>Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50977135">https://news.ycombinator.com/item?id=50977135</a></p>
+<p>Points: 55</p>
+<p># Comments: 69</p>
 
-🔗 **Read more:** [https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50977135](https://news.ycombinator.com/item?id=50977135)
 
 ---
 
-### 3. US found forever chemicals, sewage sludge in milk, beef; downplayed risk
+### 3. What RLHF and human in the loop mean
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388">https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975457">https://news.ycombinator.com/item?id=50975457</a></p>
-<p>Points: 84</p>
-<p># Comments: 30</p>
+<p>Article URL: <a href="https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean">https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50976694">https://news.ycombinator.com/item?id=50976694</a></p>
+<p>Points: 16</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
+🔗 **Read more:** [https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean](https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean)
 
 ---
 
-### 4. Briefings against King over Lords plan must stop, says No 10
+### 4. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Briefings against King over Lords plan must stop, says No 10
 
 **Source:** BBC
 
@@ -68,19 +82,6 @@
 The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. Israeli PM Eisenkot says government 'will not surrender' as protests turn violent
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +98,42 @@ The vice-president was speaking at AmericaFest, put on by Turning Point USA, the
 
 ---
 
-### 7. Arsenal vs Manchester United LIVE: Premier League
+### 7. Trump’s Iran dilemma: Is ‘no war, no peace’ working?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.
+Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be &#039;politically costly&#039; at home.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss](https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss)
 
 ---
 
-### 8. Trump admin moves to deport Somali refugees: Why has it raised alarm?
+### 8. Rohingya ‘held for ransom’ on uninhabited Thai island
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.
+Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss)
 
 ---
 
-### 9. Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again
+### 9. Explosion near Tehran kills two in suspected assassination
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.
+Iran&#039;s judiciary orders an inquiry into the blast that killed &#039;senior expert&#039; and his driver.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss)
 
 ---
 

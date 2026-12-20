@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 14:08:25
+**Last Update:** 2026-12-20 17:06:01
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. TypeScript's new Content Mapper API is a big deal
+### 1. Block Anthropic traffic from your websites
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://colinhacks.com/essays/typescript-content-mappers">https://colinhacks.com/essays/typescript-content-mappers</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50974454">https://news.ycombinator.com/item?id=50974454</a></p>
-<p>Points: 133</p>
-<p># Comments: 28</p>
+<p>Article URL: <a href="https://github.com/LEXUGE/robotic">https://github.com/LEXUGE/robotic</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50976255">https://news.ycombinator.com/item?id=50976255</a></p>
+<p>Points: 195</p>
+<p># Comments: 91</p>
 
-🔗 **Read more:** [https://colinhacks.com/essays/typescript-content-mappers](https://colinhacks.com/essays/typescript-content-mappers)
+🔗 **Read more:** [https://github.com/LEXUGE/robotic](https://github.com/LEXUGE/robotic)
 
 ---
 
-### 2. AMD's Venice SoC: Navigating the Data Canals
+### 2. Cloudflare blocks users who try to avoid being fingerprinted
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50973175">https://news.ycombinator.com/item?id=50973175</a></p>
-<p>Points: 66</p>
-<p># Comments: 11</p>
+<p>Article URL: <a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975635">https://news.ycombinator.com/item?id=50975635</a></p>
+<p>Points: 145</p>
+<p># Comments: 82</p>
 
-🔗 **Read more:** [https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
+🔗 **Read more:** [https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
 
 ---
 
-### 3. Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s
+### 3. US found forever chemicals, sewage sludge in milk, beef; downplayed risk
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://compute.cheap/models/deepseek-v4-1-flash">https://compute.cheap/models/deepseek-v4-1-flash</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972876">https://news.ycombinator.com/item?id=50972876</a></p>
-<p>Points: 413</p>
-<p># Comments: 173</p>
+<p>Article URL: <a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388">https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975457">https://news.ycombinator.com/item?id=50975457</a></p>
+<p>Points: 84</p>
+<p># Comments: 30</p>
 
-🔗 **Read more:** [https://compute.cheap/models/deepseek-v4-1-flash](https://compute.cheap/models/deepseek-v4-1-flash)
+🔗 **Read more:** [https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
 
 ---
 
@@ -71,7 +71,7 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 5. Eisenkot says government 'will not surrender' as Israel protests turn violent
+### 5. Israeli PM Eisenkot says government 'will not surrender' as protests turn violent
 
 **Source:** BBC
 
@@ -84,7 +84,7 @@ Thousands took to the streets in Tel Aviv following calls from the former prime 
 
 ---
 
-### 6. Vance calls out hecklers as he's booed at conservative conference
+### 6. 'Get yourself up here!': Vance calls out heckler after being booed during speech
 
 **Source:** BBC
 
@@ -97,42 +97,42 @@ The vice-president was speaking at AmericaFest, put on by Turning Point USA, the
 
 ---
 
-### 7. JD Vance booed and heckled at conservative conference in Arizona
+### 7. Arsenal vs Manchester United LIVE: Premier League
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.
+Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss)
 
 ---
 
-### 8. Huge storm threatening Christmas travels in US East Coast: What to know
+### 8. Trump admin moves to deport Somali refugees: Why has it raised alarm?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Severe weather is sweeping across the United States, with the risk of travel disruptions over the holiday period.
+The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss)
 
 ---
 
-### 9. War and poverty put pregnant women’s lives at risk in Yemen
+### 9. Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.
+Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss](https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss)
 
 ---
 

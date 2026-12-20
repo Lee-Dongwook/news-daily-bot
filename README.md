@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 07:42:07
+**Last Update:** 2026-12-20 10:13:09
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
@@ -19,7 +19,7 @@
 **Description:**
 <p>Article URL: <a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50973175">https://news.ycombinator.com/item?id=50973175</a></p>
-<p>Points: 5</p>
+<p>Points: 34</p>
 <p># Comments: 0</p>
 
 🔗 **Read more:** [https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://compute.cheap/models/deepseek-v4-1-flash">https://compute.cheap/models/deepseek-v4-1-flash</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972876">https://news.ycombinator.com/item?id=50972876</a></p>
-<p>Points: 47</p>
-<p># Comments: 17</p>
+<p>Points: 205</p>
+<p># Comments: 91</p>
 
 🔗 **Read more:** [https://compute.cheap/models/deepseek-v4-1-flash](https://compute.cheap/models/deepseek-v4-1-flash)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/gianklug/esp-dect">https://github.com/gianklug/esp-dect</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972864">https://news.ycombinator.com/item?id=50972864</a></p>
-<p>Points: 10</p>
-<p># Comments: 0</p>
+<p>Points: 41</p>
+<p># Comments: 5</p>
 
 🔗 **Read more:** [https://github.com/gianklug/esp-dect](https://github.com/gianklug/esp-dect)
 
@@ -71,7 +71,7 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 5. Police officers injured as Israel anti-government protests turn violent
+### 5. Dozens injured as Israel anti-government protests turn violent
 
 **Source:** BBC
 
@@ -84,55 +84,55 @@ Thousands took to the streets in Tel Aviv following calls from the former prime 
 
 ---
 
-### 6. First Lady Melania Trump calls Republican's Epstein allegations 'lies'
+### 6. Vance calls out hecklers as he's booed at conservative conference
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
+The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Australia’s Department of Home Affairs hit by cyberattack
+### 7. Heavy rain triggers powerful mudslide in Ecuador
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Australia’s most powerful government department has come under cyber attack.
+Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss)
 
 ---
 
-### 8. US Vice President JD Vance jeered at conservative convention
+### 8. Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-When Vance takes the stage at the Turning Point event, young men in the crowd chant &#039;Never Vance&#039; and &#039;End the war&#039;.
+India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss)
 
 ---
 
-### 9. Thief robs Brazilian reporter live on air
+### 9. ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.
+Police across Uttar Pradesh shoot the accused in &#039;half encounters&#039; as part of a pattern of extrajudicial punishment.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss](https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss)
 
 ---
 

@@ -1,32 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 03:16:10
+**Last Update:** 2026-12-20 04:42:53
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, NASA, BBC
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Fuck Dario Amodei
+### 1. Finding a zero-day RCE in Zoom's custom video codec
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://fuckdarioamodei.com">https://fuckdarioamodei.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971192">https://news.ycombinator.com/item?id=50971192</a></p>
-<p>Points: 11</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://mrbruh.com/zoom/#exploitation">https://mrbruh.com/zoom/#exploitation</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971585">https://news.ycombinator.com/item?id=50971585</a></p>
+<p>Points: 6</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://fuckdarioamodei.com](https://fuckdarioamodei.com)
+🔗 **Read more:** [https://mrbruh.com/zoom/#exploitation](https://mrbruh.com/zoom/#exploitation)
 
 ---
 
-### 2. Don't Pay Claude API Rates
+### 2. Don't pay Claude API rates
 
 **Source:** Hacker News
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971112">https://news.ycombinator.com/item?id=50971112</a></p>
-<p>Points: 97</p>
-<p># Comments: 25</p>
+<p>Points: 310</p>
+<p># Comments: 158</p>
 
 🔗 **Read more:** [https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://sshu.sh/">https://sshu.sh/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50970919">https://news.ycombinator.com/item?id=50970919</a></p>
-<p>Points: 6</p>
-<p># Comments: 0</p>
+<p>Points: 20</p>
+<p># Comments: 8</p>
 
 🔗 **Read more:** [https://sshu.sh/](https://sshu.sh/)
 
@@ -71,16 +71,16 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 5. Romania accuses Russia of attacking three cargo ships in Nato country's waters
+### 5. Police officers injured as Israel anti-government protests turn violent
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +97,42 @@ Thomas Massie had accused Donald Trump of resisting allowing files relating to J
 
 ---
 
-### 7. UN set for caretaker leader: Here’s what we know
+### 7. Iraqi militias protest government disarmament order
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.
+Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss)
 
 ---
 
-### 8. Arsenal vs Manchester United: Premier League – teams, prediction, lineups
+### 8. Jordan to execute three men for deadly church attack, state media say
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.
+The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss)
 
 ---
 
-### 9. Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests
+### 9. Cuban president warns of ‘Hell on Earth’ if US invades
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.
+Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss)
 
 ---
 

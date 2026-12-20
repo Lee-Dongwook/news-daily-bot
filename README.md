@@ -1,61 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 19:28:59
+**Last Update:** 2026-12-20 22:10:16
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, NASA, Al Jazeera
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: Open list of 51 direct cancellation links and refund dispute scripts
+### 1. 3FS: High Performance Distributed Filesystem
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/hitxueliang/cancel-without-pain">https://github.com/hitxueliang/cancel-without-pain</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50977377">https://news.ycombinator.com/item?id=50977377</a></p>
-<p>Points: 21</p>
+<p>Article URL: <a href="https://github.com/deepseek-ai/3fs">https://github.com/deepseek-ai/3fs</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979897">https://news.ycombinator.com/item?id=50979897</a></p>
+<p>Points: 5</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/hitxueliang/cancel-without-pain](https://github.com/hitxueliang/cancel-without-pain)
+🔗 **Read more:** [https://github.com/deepseek-ai/3fs](https://github.com/deepseek-ai/3fs)
 
 ---
 
-### 2. Future of AI
+### 2. Luxir: Open-source, Full-text, vector and faceted search with analytics engine
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50977135">https://news.ycombinator.com/item?id=50977135</a></p>
-<p>Points: 55</p>
-<p># Comments: 69</p>
+<p>Article URL: <a href="https://luxir.org/">https://luxir.org/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979538">https://news.ycombinator.com/item?id=50979538</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50977135](https://news.ycombinator.com/item?id=50977135)
+🔗 **Read more:** [https://luxir.org/](https://luxir.org/)
 
 ---
 
-### 3. What RLHF and human in the loop mean
+### 3. Lode Runner 2099 (now with online vs/coop play)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean">https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50976694">https://news.ycombinator.com/item?id=50976694</a></p>
-<p>Points: 16</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://loderunner2099.techpique.com">https://loderunner2099.techpique.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979374">https://news.ycombinator.com/item?id=50979374</a></p>
+<p>Points: 3</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean](https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean)
+🔗 **Read more:** [https://loderunner2099.techpique.com](https://loderunner2099.techpique.com)
 
 ---
 
@@ -72,7 +71,20 @@ The protest by the armed group's supporters comes amid the worst confrontation w
 
 ---
 
-### 5. Briefings against King over Lords plan must stop, says No 10
+### 5. Watch: BBC reports from Hezbollah protest in Beirut
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Briefings against King over Lords plan must stop, says No 10
 
 **Source:** BBC
 
@@ -85,55 +97,42 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 6. 'Get yourself up here!': Vance calls out heckler after being booed during speech
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Trump’s Iran dilemma: Is ‘no war, no peace’ working?
+### 7. Jerusalem Daily: Israeli protests against Eisenkot government intensify
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be &#039;politically costly&#039; at home.
+Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss](https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss)
 
 ---
 
-### 8. Rohingya ‘held for ransom’ on uninhabited Thai island
+### 8. Chile suspends Anglo American copper mine after toxic river spill
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.
+Chile ordered Anglo American&#039;s Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss)
 
 ---
 
-### 9. Explosion near Tehran kills two in suspected assassination
+### 9. Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran&#039;s judiciary orders an inquiry into the blast that killed &#039;senior expert&#039; and his driver.
+US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss)
 
 ---
 

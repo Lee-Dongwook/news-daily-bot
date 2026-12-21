@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-21 08:12:27
+**Last Update:** 2026-12-21 12:47:17
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
@@ -19,30 +19,14 @@
 **Description:**
 <p>Article URL: <a href="https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661">https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984976">https://news.ycombinator.com/item?id=50984976</a></p>
-<p>Points: 36</p>
-<p># Comments: 22</p>
+<p>Points: 93</p>
+<p># Comments: 73</p>
 
 🔗 **Read more:** [https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
 
 ---
 
-### 2. Anthropic designed Rattle to prevent ML research
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://twitter.com/macintogdev/status/2134722652149358923">https://twitter.com/macintogdev/status/2134722652149358923</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984921">https://news.ycombinator.com/item?id=50984921</a></p>
-<p>Points: 91</p>
-<p># Comments: 27</p>
-
-🔗 **Read more:** [https://twitter.com/macintogdev/status/2134722652149358923](https://twitter.com/macintogdev/status/2134722652149358923)
-
----
-
-### 3. MIT IAP 2027
+### 2. MIT IAP 2027
 
 **Source:** Hacker News
 
@@ -51,88 +35,104 @@
 **Description:**
 <p>Article URL: <a href="https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/">https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984568">https://news.ycombinator.com/item?id=50984568</a></p>
-<p>Points: 13</p>
-<p># Comments: 0</p>
+<p>Points: 46</p>
+<p># Comments: 7</p>
 
 🔗 **Read more:** [https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
 
 ---
 
-### 4. Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+### 3. Yubikey-Agent, Now with Post-Quantum SSH Keys
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://words.filippo.io/yubikey-agent-pqc/">https://words.filippo.io/yubikey-agent-pqc/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984249">https://news.ycombinator.com/item?id=50984249</a></p>
+<p>Points: 65</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://words.filippo.io/yubikey-agent-pqc/](https://words.filippo.io/yubikey-agent-pqc/)
+
+---
+
+### 4. Husband of Joanne Young to be sentenced for drugging and raping her over 13 years
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Services across the bridge have been suspended as officials inspect the structure for damage.
+Former councillor Philip Young and five other men will be sentenced over two days, starting later.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. UK warns Saudi Arabia that diplomats must obey law after report two fled country
+### 5. Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+### 6. Councils confident they can offer all rough sleepers route off street by Christmas
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
+The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Iraq, Kurdish authorities reach border deal amid tensions
+### 7. Gaza at a crossroads: Can Palestinians move beyond survival?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.
+Gaza looks to 2027 as people suffer in the winter rain without shelter, while Israel&#039;s new leaders offer little hope.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss)
 
 ---
 
-### 8. The giant winter waves of Nazare, Portugal are back
+### 8. Two more ships attacked in Hormuz as Iran remains defiant
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.
+Foreign Minister Abbas Araghchi says Iran won&#039;t &#039;kneel before the enemy&#039; despite US pressure.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss)
 
 ---
 
-### 9. Copper mine in Chile still spilling contaminated water into river
+### 9. Lebanon judge issues arrest warrant for ex-army chief over Beirut blast
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.
+Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss)
 
 ---
 

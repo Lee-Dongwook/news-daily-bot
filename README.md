@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-21 12:47:17
+**Last Update:** 2026-12-21 16:14:37
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Multiple Bangladeshi banks suspend digital services to address cyberattack risks
+### 1. ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661">https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984976">https://news.ycombinator.com/item?id=50984976</a></p>
-<p>Points: 93</p>
-<p># Comments: 73</p>
+<p>Article URL: <a href="https://actionmeshv2.rsabathier.com/">https://actionmeshv2.rsabathier.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50989370">https://news.ycombinator.com/item?id=50989370</a></p>
+<p>Points: 8</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
+🔗 **Read more:** [https://actionmeshv2.rsabathier.com/](https://actionmeshv2.rsabathier.com/)
 
 ---
 
-### 2. MIT IAP 2027
+### 2. Working on Servo and improving the web platform for everyone
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/">https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984568">https://news.ycombinator.com/item?id=50984568</a></p>
-<p>Points: 46</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/">https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50988234">https://news.ycombinator.com/item?id=50988234</a></p>
+<p>Points: 153</p>
+<p># Comments: 34</p>
 
-🔗 **Read more:** [https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
+🔗 **Read more:** [https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 
 ---
 
-### 3. Yubikey-Agent, Now with Post-Quantum SSH Keys
+### 3. To Anthropic: "Not a great way for paying back what you learned from others"
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://words.filippo.io/yubikey-agent-pqc/">https://words.filippo.io/yubikey-agent-pqc/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984249">https://news.ycombinator.com/item?id=50984249</a></p>
-<p>Points: 65</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://twitter.com/arthurmensch/status/2134902728568774739">https://twitter.com/arthurmensch/status/2134902728568774739</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50988103">https://news.ycombinator.com/item?id=50988103</a></p>
+<p>Points: 408</p>
+<p># Comments: 158</p>
 
-🔗 **Read more:** [https://words.filippo.io/yubikey-agent-pqc/](https://words.filippo.io/yubikey-agent-pqc/)
+🔗 **Read more:** [https://twitter.com/arthurmensch/status/2134902728568774739](https://twitter.com/arthurmensch/status/2134902728568774739)
 
 ---
 
-### 4. Husband of Joanne Young to be sentenced for drugging and raping her over 13 years
+### 4. Man who ran towards my car seemed like 'hostile threat', Andrew tells court
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Former councillor Philip Young and five other men will be sentenced over two days, starting later.
+Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92
+### 5. Briefings against King over Lords plan are unacceptable, Rayner says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.
+The housing secretary says an investigation is under way to find the person responsible.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Councils confident they can offer all rough sleepers route off street by Christmas
+### 6. OpenAI shuts down AI model after it created virtual world for 'wedding'
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.
+The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Gaza at a crossroads: Can Palestinians move beyond survival?
+### 7. Philippine’s president picks ex-comedian Vicente ‌Sotto as VP
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Gaza looks to 2027 as people suffer in the winter rain without shelter, while Israel&#039;s new leaders offer little hope.
+Philippine’s president picks ex-comedian Vicente ‌Sotto as VP
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss)
 
 ---
 
-### 8. Two more ships attacked in Hormuz as Iran remains defiant
+### 8. North Korea’s growing nuclear and missile arsenal, visualised
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Foreign Minister Abbas Araghchi says Iran won&#039;t &#039;kneel before the enemy&#039; despite US pressure.
+Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss)
 
 ---
 
-### 9. Lebanon judge issues arrest warrant for ex-army chief over Beirut blast
+### 9. ‘Door to Gaza is open’: French FM calls on Israel to lift blockade
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials.
+Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss)
 
 ---
 

@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-21 16:14:37
+**Last Update:** 2026-12-21 22:45:32
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation
+### 1. Claude sabotaged latest Strata 0.2.35 release
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://actionmeshv2.rsabathier.com/">https://actionmeshv2.rsabathier.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50989370">https://news.ycombinator.com/item?id=50989370</a></p>
-<p>Points: 8</p>
+<p>Article URL: <a href="https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235">https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50994725">https://news.ycombinator.com/item?id=50994725</a></p>
+<p>Points: 95</p>
+<p># Comments: 15</p>
+
+🔗 **Read more:** [https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
+
+---
+
+### 2. CBC/Radio-Canada to drop online gambling ads, citing 'public trust'
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473">https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50994683">https://news.ycombinator.com/item?id=50994683</a></p>
+<p>Points: 9</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://actionmeshv2.rsabathier.com/](https://actionmeshv2.rsabathier.com/)
+🔗 **Read more:** [https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473](https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473)
 
 ---
 
-### 2. Working on Servo and improving the web platform for everyone
+### 3. Lost John le Carré novella featuring George Smiley discovered in Oxford
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/">https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50988234">https://news.ycombinator.com/item?id=50988234</a></p>
-<p>Points: 153</p>
-<p># Comments: 34</p>
+<p>Article URL: <a href="https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford">https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50994499">https://news.ycombinator.com/item?id=50994499</a></p>
+<p>Points: 13</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
-
----
-
-### 3. To Anthropic: "Not a great way for paying back what you learned from others"
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://twitter.com/arthurmensch/status/2134902728568774739">https://twitter.com/arthurmensch/status/2134902728568774739</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50988103">https://news.ycombinator.com/item?id=50988103</a></p>
-<p>Points: 408</p>
-<p># Comments: 158</p>
-
-🔗 **Read more:** [https://twitter.com/arthurmensch/status/2134902728568774739](https://twitter.com/arthurmensch/status/2134902728568774739)
+🔗 **Read more:** [https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
 
 ---
 
-### 4. Man who ran towards my car seemed like 'hostile threat', Andrew tells court
+### 4. Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
+Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Briefings against King over Lords plan are unacceptable, Rayner says
+### 5. 'There is hope and there is a life after this' - Joanne Young speaks after sentencing
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The housing secretary says an investigation is under way to find the person responsible.
+Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. PM vows to take action after anonymous briefings against the King
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. OpenAI shuts down AI model after it created virtual world for 'wedding'
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Philippine’s president picks ex-comedian Vicente ‌Sotto as VP
+### 7. Will Benjamin Netanyahu be able to make a comeback?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Philippine’s president picks ex-comedian Vicente ‌Sotto as VP
+Israel’s former prime minister calls on supporters to demonstrate.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss)
 
 ---
 
-### 8. North Korea’s growing nuclear and missile arsenal, visualised
+### 8. Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.
+US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss)
 
 ---
 
-### 9. ‘Door to Gaza is open’: French FM calls on Israel to lift blockade
+### 9. Sudan gold mine collapse kills at least 30 people
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.
+The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss)
 
 ---
 

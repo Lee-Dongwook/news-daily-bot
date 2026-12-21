@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-22T01:01:07+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Don't cancel your subscriptions, open-source your traces",
+            "description": "<p>Article URL: <a href=\"https://www.jonat.li/writing/share-your-traces\">https://www.jonat.li/writing/share-your-traces</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50997088\">https://news.ycombinator.com/item?id=50997088</a></p>\n<p>Points: 41</p>\n<p># Comments: 9</p>",
+            "url": "https://www.jonat.li/writing/share-your-traces",
+            "published": "Mon, 21 Dec 2026 20:45:25 +0000",
+            "fetched": "2026-12-22T01:01:07+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+            "description": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=-x8V1sE9WLc\">https://www.youtube.com/watch?v=-x8V1sE9WLc</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50996897\">https://news.ycombinator.com/item?id=50996897</a></p>\n<p>Points: 11</p>\n<p># Comments: 0</p>",
+            "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+            "published": "Mon, 21 Dec 2026 20:35:49 +0000",
+            "fetched": "2026-12-22T01:01:07+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Upload your agent logs to accelerate open-source LLM research",
+            "description": "<p>Article URL: <a href=\"https://commontraces.org/\">https://commontraces.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50996047\">https://news.ycombinator.com/item?id=50996047</a></p>\n<p>Points: 13</p>\n<p># Comments: 0</p>",
+            "url": "https://commontraces.org/",
+            "published": "Mon, 21 Dec 2026 19:52:37 +0000",
+            "fetched": "2026-12-22T01:01:07+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+            "description": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 19:25:27 GMT",
+            "fetched": "2026-12-22T01:01:07+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
+            "description": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+            "url": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 17:07:34 GMT",
+            "fetched": "2026-12-22T01:01:07+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "PM vows to take action after anonymous briefings against the King",
+            "description": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
+            "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 12:58:47 GMT",
+            "fetched": "2026-12-22T01:01:07+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+            "description": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
+            "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 21:21:22 +0000",
+            "fetched": "2026-12-22T01:01:07+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Four people killed in drone attack on Iraq highway",
+            "description": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 21:05:29 +0000",
+            "fetched": "2026-12-22T01:01:07+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+            "description": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
+            "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 20:59:07 +0000",
+            "fetched": "2026-12-22T01:01:07+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-22T01:01:07+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-22T01:01:07+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-22T01:01:07+03:30"
+        }
+    ]
+}

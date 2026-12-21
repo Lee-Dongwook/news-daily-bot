@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-21 22:45:32
+**Last Update:** 2026-12-22 01:01:07
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Claude sabotaged latest Strata 0.2.35 release
+### 1. Don't cancel your subscriptions, open-source your traces
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235">https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50994725">https://news.ycombinator.com/item?id=50994725</a></p>
-<p>Points: 95</p>
-<p># Comments: 15</p>
+<p>Article URL: <a href="https://www.jonat.li/writing/share-your-traces">https://www.jonat.li/writing/share-your-traces</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50997088">https://news.ycombinator.com/item?id=50997088</a></p>
+<p>Points: 41</p>
+<p># Comments: 9</p>
 
-🔗 **Read more:** [https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
+🔗 **Read more:** [https://www.jonat.li/writing/share-your-traces](https://www.jonat.li/writing/share-your-traces)
 
 ---
 
-### 2. CBC/Radio-Canada to drop online gambling ads, citing 'public trust'
+### 2. Anthropic Just Exposed the Whole AI Shitshow [video]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473">https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50994683">https://news.ycombinator.com/item?id=50994683</a></p>
-<p>Points: 9</p>
+<p>Article URL: <a href="https://www.youtube.com/watch?v=-x8V1sE9WLc">https://www.youtube.com/watch?v=-x8V1sE9WLc</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50996897">https://news.ycombinator.com/item?id=50996897</a></p>
+<p>Points: 11</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473](https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473)
+🔗 **Read more:** [https://www.youtube.com/watch?v=-x8V1sE9WLc](https://www.youtube.com/watch?v=-x8V1sE9WLc)
 
 ---
 
-### 3. Lost John le Carré novella featuring George Smiley discovered in Oxford
+### 3. Upload your agent logs to accelerate open-source LLM research
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford">https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50994499">https://news.ycombinator.com/item?id=50994499</a></p>
+<p>Article URL: <a href="https://commontraces.org/">https://commontraces.org/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50996047">https://news.ycombinator.com/item?id=50996047</a></p>
 <p>Points: 13</p>
-<p># Comments: 1</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
+🔗 **Read more:** [https://commontraces.org/](https://commontraces.org/)
 
 ---
 
@@ -71,7 +71,7 @@ Philip Young has been handed a minimum 25-year term for drugging and raping his 
 
 ---
 
-### 5. 'There is hope and there is a life after this' - Joanne Young speaks after sentencing
+### 5. 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing
 
 **Source:** BBC
 
@@ -97,46 +97,59 @@ Over the weekend an unnamed government figure criticised the King for intervenin
 
 ---
 
-### 7. Will Benjamin Netanyahu be able to make a comeback?
+### 7. Israel orders Palestinians near Jerusalem to demolish their own homes
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel’s former prime minister calls on supporters to demonstrate.
+Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss)
 
 ---
 
-### 8. Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails
+### 8. Four people killed in drone attack on Iraq highway
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.
+At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss)
 
 ---
 
-### 9. Sudan gold mine collapse kills at least 30 people
+### 9. British court sentences man to life for raping ex-wife in Pelicot-like case
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.
+Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss)
 
 ---
 
-### 10. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 10. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 11. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 
@@ -149,7 +162,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+### 12. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
 
 **Source:** NASA
 
@@ -159,19 +172,6 @@ Natural event: Wildfires
 Natural event: Wildfires
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
-
----
-
-### 12. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299)
 
 ---
 

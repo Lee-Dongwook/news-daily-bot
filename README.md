@@ -1,61 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-22 22:25:58
+**Last Update:** 2026-12-23 01:44:01
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera, Hacker News
+**Sources:** Al Jazeera, NASA, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Ask HN: Are you going to stop using Claude at work?
+### 1. Post-Millennium Problems
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior.<p>If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage.<p>If you've cancelled Claude for yourself, are you planning to try this out, too?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51010756">https://news.ycombinator.com/item?id=51010756</a></p>
-<p>Points: 39</p>
-<p># Comments: 8</p>
+<p>Article URL: <a href="https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/">https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51014113">https://news.ycombinator.com/item?id=51014113</a></p>
+<p>Points: 6</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51010756](https://news.ycombinator.com/item?id=51010756)
+🔗 **Read more:** [https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/](https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/)
 
 ---
 
-### 2. Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments
+### 2. BOOX Picco
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://japannews.yomiuri.co.jp/business/companies/20261211-363556/">https://japannews.yomiuri.co.jp/business/companies/20261211-363556/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51010736">https://news.ycombinator.com/item?id=51010736</a></p>
-<p>Points: 33</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://shop.boox.com/products/picco">https://shop.boox.com/products/picco</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51014069">https://news.ycombinator.com/item?id=51014069</a></p>
+<p>Points: 6</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://japannews.yomiuri.co.jp/business/companies/20261211-363556/](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/)
+🔗 **Read more:** [https://shop.boox.com/products/picco](https://shop.boox.com/products/picco)
 
 ---
 
-### 3. Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?
+### 3. The NSF wants to fast-track PhDs
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.garygitton.com/notes/rattle-lineage-audit">https://www.garygitton.com/notes/rattle-lineage-audit</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51010508">https://news.ycombinator.com/item?id=51010508</a></p>
-<p>Points: 118</p>
-<p># Comments: 44</p>
+<p>Article URL: <a href="https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12">https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51014014">https://news.ycombinator.com/item?id=51014014</a></p>
+<p>Points: 21</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.garygitton.com/notes/rattle-lineage-audit](https://www.garygitton.com/notes/rattle-lineage-audit)
+🔗 **Read more:** [https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)
 
 ---
 
@@ -72,68 +71,68 @@ Police are still trying to identify an unknown seventh suspect as part of their 
 
 ---
 
-### 5. Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+### 5. What we know about Ukraine's new ballistic missile
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Man convicted of threatening Andrew Mountbatten-Windsor
+### 6. Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
+Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. ‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’
+### 7. Maradona’s medical team sentenced over football legend’s death
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.
+A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss)
 
 ---
 
-### 8. India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine
+### 8. Father tries to build a life in Spain after Israel killed his wife and son
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-India&#039;s Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.
+Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss)
 
 ---
 
-### 9. Israeli attacks kill five Palestinians across Gaza
+### 9. Are Hezbollah protests an existential fight?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.
+“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss)
 
 ---
 

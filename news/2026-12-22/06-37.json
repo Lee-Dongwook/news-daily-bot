@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-22T06:37:10+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+            "description": "<p>Article URL: <a href=\"https://mutable.cc/blog/deepseek-is-crushing-anthropic/\">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000839\">https://news.ycombinator.com/item?id=51000839</a></p>\n<p>Points: 49</p>\n<p># Comments: 16</p>",
+            "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+            "published": "Tue, 22 Dec 2026 02:18:16 +0000",
+            "fetched": "2026-12-22T06:37:10+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Kimi K3.2 Flash",
+            "description": "<p>Article URL: <a href=\"https://www.kimi.ai/blog/kimi-k3-2-flash\">https://www.kimi.ai/blog/kimi-k3-2-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000756\">https://news.ycombinator.com/item?id=51000756</a></p>\n<p>Points: 136</p>\n<p># Comments: 36</p>",
+            "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+            "published": "Tue, 22 Dec 2026 02:10:43 +0000",
+            "fetched": "2026-12-22T06:37:10+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+            "description": "<p>Article URL: <a href=\"https://mesmer.tools/free-tools/tts-generator\">https://mesmer.tools/free-tools/tts-generator</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000025\">https://news.ycombinator.com/item?id=51000025</a></p>\n<p>Points: 30</p>\n<p># Comments: 15</p>",
+            "url": "https://mesmer.tools/free-tools/tts-generator",
+            "published": "Tue, 22 Dec 2026 00:48:53 +0000",
+            "fetched": "2026-12-22T06:37:10+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+            "description": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 19:25:27 GMT",
+            "fetched": "2026-12-22T06:37:10+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
+            "description": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+            "url": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 17:07:34 GMT",
+            "fetched": "2026-12-22T06:37:10+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+            "description": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+            "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 00:08:36 GMT",
+            "fetched": "2026-12-22T06:37:10+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "SpaceX catches Starship booster, part one of double catch",
+            "description": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 02:33:04 +0000",
+            "fetched": "2026-12-22T06:37:10+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Eisenkot leaves for first meeting with President Trump",
+            "description": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 02:26:20 +0000",
+            "fetched": "2026-12-22T06:37:10+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+            "description": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 02:17:27 +0000",
+            "fetched": "2026-12-22T06:37:10+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-22T06:37:10+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-22T06:37:10+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-22T06:37:10+03:30"
+        }
+    ]
+}

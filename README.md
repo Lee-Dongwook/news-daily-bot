@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-22 01:01:07
+**Last Update:** 2026-12-22 05:10:06
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Don't cancel your subscriptions, open-source your traces
+### 1. Cwaude's Constitution
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.jonat.li/writing/share-your-traces">https://www.jonat.li/writing/share-your-traces</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50997088">https://news.ycombinator.com/item?id=50997088</a></p>
+<p>Article URL: <a href="https://anthwopic.com/constitution-2026">https://anthwopic.com/constitution-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000311">https://news.ycombinator.com/item?id=51000311</a></p>
+<p>Points: 10</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://anthwopic.com/constitution-2026](https://anthwopic.com/constitution-2026)
+
+---
+
+### 2. Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999634">https://news.ycombinator.com/item?id=50999634</a></p>
 <p>Points: 41</p>
-<p># Comments: 9</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://www.jonat.li/writing/share-your-traces](https://www.jonat.li/writing/share-your-traces)
+🔗 **Read more:** [https://simonwillison.net/2026/Dec/21/claude-5-6/](https://simonwillison.net/2026/Dec/21/claude-5-6/)
 
 ---
 
-### 2. Anthropic Just Exposed the Whole AI Shitshow [video]
+### 3. Opus 5.6 blocks any research in number theory and algebraic geometry
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.youtube.com/watch?v=-x8V1sE9WLc">https://www.youtube.com/watch?v=-x8V1sE9WLc</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50996897">https://news.ycombinator.com/item?id=50996897</a></p>
-<p>Points: 11</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://twitter.com/littmath/status/2135122318204526837">https://twitter.com/littmath/status/2135122318204526837</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999499">https://news.ycombinator.com/item?id=50999499</a></p>
+<p>Points: 43</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://www.youtube.com/watch?v=-x8V1sE9WLc](https://www.youtube.com/watch?v=-x8V1sE9WLc)
-
----
-
-### 3. Upload your agent logs to accelerate open-source LLM research
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://commontraces.org/">https://commontraces.org/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50996047">https://news.ycombinator.com/item?id=50996047</a></p>
-<p>Points: 13</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://commontraces.org/](https://commontraces.org/)
+🔗 **Read more:** [https://twitter.com/littmath/status/2135122318204526837](https://twitter.com/littmath/status/2135122318204526837)
 
 ---
 
@@ -84,55 +84,55 @@ Joanne Young speaks outside court after her husband and four other men were sent
 
 ---
 
-### 6. PM vows to take action after anonymous briefings against the King
+### 6. Routine baby checks carried out by less qualified staff in parts of England, analysis finds
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.
+Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Israel orders Palestinians near Jerusalem to demolish their own homes
+### 7. Poland detains four suspected of Russia-linked arson plots
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.
+Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a &#039;prepared ambush&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss)
 
 ---
 
-### 8. Four people killed in drone attack on Iraq highway
+### 8. Sirens sound as Kuwait comes under Iranian attack
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.
+Sirens sounded across Kuwait City as the military responded to missile and drone threats.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss)
 
 ---
 
-### 9. British court sentences man to life for raping ex-wife in Pelicot-like case
+### 9. Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.
+IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss)
 
 ---
 

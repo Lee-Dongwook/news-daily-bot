@@ -1,138 +1,140 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-22 06:37:10
+**Last Update:** 2026-12-22 12:46:59
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, BBC, Hacker News
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. DeepSeek prices may be causing Anthropic to influence government regulations
+### 1. ASML Statement on Match Act
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000839">https://news.ycombinator.com/item?id=51000839</a></p>
-<p>Points: 49</p>
-<p># Comments: 16</p>
+<p>Article URL: <a href="https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act">https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51002999">https://news.ycombinator.com/item?id=51002999</a></p>
+<p>Points: 48</p>
+<p># Comments: 28</p>
 
-🔗 **Read more:** [https://mutable.cc/blog/deepseek-is-crushing-anthropic/](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+🔗 **Read more:** [https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
 
 ---
 
-### 2. Kimi K3.2 Flash
+### 2. I'm canceling my Anthropic Max subscription
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.kimi.ai/blog/kimi-k3-2-flash">https://www.kimi.ai/blog/kimi-k3-2-flash</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000756">https://news.ycombinator.com/item?id=51000756</a></p>
-<p>Points: 136</p>
-<p># Comments: 36</p>
+<p>In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51002983">https://news.ycombinator.com/item?id=51002983</a></p>
+<p>Points: 153</p>
+<p># Comments: 19</p>
 
-🔗 **Read more:** [https://www.kimi.ai/blog/kimi-k3-2-flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51002983](https://news.ycombinator.com/item?id=51002983)
 
 ---
 
-### 3. Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS
+### 3. Ask HN: Where did you move to from Claude Code
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://mesmer.tools/free-tools/tts-generator">https://mesmer.tools/free-tools/tts-generator</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000025">https://news.ycombinator.com/item?id=51000025</a></p>
-<p>Points: 30</p>
-<p># Comments: 15</p>
+<p>For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?<p>Thanks!</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51002896">https://news.ycombinator.com/item?id=51002896</a></p>
+<p>Points: 196</p>
+<p># Comments: 100</p>
 
-🔗 **Read more:** [https://mesmer.tools/free-tools/tts-generator](https://mesmer.tools/free-tools/tts-generator)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51002896](https://news.ycombinator.com/item?id=51002896)
 
 ---
 
-### 4. Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
+### 4. US Congress passes AI chip export restrictions in wake of Nvidia scandal
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.
+China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Bodycam shows parents pleading with boy, 14, to talk about murdering teenager
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. 'Silence isn't an option': Joanne Young urges men to speak up after ex-husband jailed for life
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Routine baby checks carried out by less qualified staff in parts of England, analysis finds
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. SpaceX catches Starship booster, part one of double catch
+### 7. The German government risks losing the public on foreign policy
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.
+The political centre has lost the language of peace to the fringes on the right and left.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss)
 
 ---
 
-### 8. Eisenkot leaves for first meeting with President Trump
+### 8. Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.
+Iran&#039;s Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss)
 
 ---
 
-### 9. Kabila-led rebels reportedly seize key DR Congo town near Uvira
+### 9. MERS cases confirmed in China: Here’s what you need to know
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.
+Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss)
 
 ---
 

@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-23T16:50:46+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Companies Race to Make Their Cochlear Implants Invisible",
+            "description": "<p>Article URL: <a href=\"https://spectrum.ieee.org/fully-implantable-cochlear-implant-device\">https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022222\">https://news.ycombinator.com/item?id=51022222</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
+            "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+            "published": "Wed, 23 Dec 2026 12:36:47 +0000",
+            "fetched": "2026-12-23T16:50:46+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The UK Web Archive: continuing our work behind the scenes",
+            "description": "<p>Article URL: <a href=\"https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes\">https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022194\">https://news.ycombinator.com/item?id=51022194</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
+            "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+            "published": "Wed, 23 Dec 2026 12:33:51 +0000",
+            "fetched": "2026-12-23T16:50:46+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Building a Flying Whale",
+            "description": "<p>Article URL: <a href=\"https://uzupan.com/projects/flying-whale/\">https://uzupan.com/projects/flying-whale/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51021960\">https://news.ycombinator.com/item?id=51021960</a></p>\n<p>Points: 12</p>\n<p># Comments: 2</p>",
+            "url": "https://uzupan.com/projects/flying-whale/",
+            "published": "Wed, 23 Dec 2026 12:14:13 +0000",
+            "fetched": "2026-12-23T16:50:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+            "description": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
+            "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 05:21:15 GMT",
+            "fetched": "2026-12-23T16:50:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+            "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+            "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 13:01:38 GMT",
+            "fetched": "2026-12-23T16:50:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Joanne Young praised for 'remarkable' volunteering during court case",
+            "description": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination.",
+            "url": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 12:48:59 GMT",
+            "fetched": "2026-12-23T16:50:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+            "description": "Palestinian Prisoners Club says the arrest campaign targeted released prisoners and other citizens.",
+            "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 12:42:18 +0000",
+            "fetched": "2026-12-23T16:50:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+            "description": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
+            "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 11:45:11 +0000",
+            "fetched": "2026-12-23T16:50:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli attacks kill at least five people in Gaza",
+            "description": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.",
+            "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 10:39:05 +0000",
+            "fetched": "2026-12-23T16:50:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-23T16:50:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-23T16:50:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-23T16:50:46+03:30"
+        }
+    ]
+}

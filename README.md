@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-23 21:30:20
+**Last Update:** 2026-12-23 23:19:50
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Inference Engineering for Decision Models
+### 1. Auditors Got a Peek Inside Anthropic. They Came Away Spooked
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.baseten.co/blog/inference-engineering-for-decision-models/">https://www.baseten.co/blog/inference-engineering-for-decision-models/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51025904">https://news.ycombinator.com/item?id=51025904</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/">https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51027369">https://news.ycombinator.com/item?id=51027369</a></p>
+<p>Points: 38</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://www.baseten.co/blog/inference-engineering-for-decision-models/](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
+🔗 **Read more:** [https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/)
 
 ---
 
-### 2. Shellvetica
+### 2. No human or AI has collected our security bounty yet
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://eieio.games/shellvetica/">https://eieio.games/shellvetica/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51025885">https://news.ycombinator.com/item?id=51025885</a></p>
-<p>Points: 96</p>
-<p># Comments: 15</p>
+<p>Article URL: <a href="https://blog.okturtles.org/2026/12/chelonia-bounty/">https://blog.okturtles.org/2026/12/chelonia-bounty/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51026753">https://news.ycombinator.com/item?id=51026753</a></p>
+<p>Points: 37</p>
+<p># Comments: 21</p>
 
-🔗 **Read more:** [https://eieio.games/shellvetica/](https://eieio.games/shellvetica/)
+🔗 **Read more:** [https://blog.okturtles.org/2026/12/chelonia-bounty/](https://blog.okturtles.org/2026/12/chelonia-bounty/)
 
 ---
 
-### 3. OSS Scanner: Early results and updates
+### 3. What happened to SkyMall's IP addresses?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.anthropic.com/research/oss-scanner-dec-2026">https://www.anthropic.com/research/oss-scanner-dec-2026</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51025439">https://news.ycombinator.com/item?id=51025439</a></p>
-<p>Points: 20</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://quin.fyi/posts/skymall.html">https://quin.fyi/posts/skymall.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51026488">https://news.ycombinator.com/item?id=51026488</a></p>
+<p>Points: 46</p>
+<p># Comments: 10</p>
 
-🔗 **Read more:** [https://www.anthropic.com/research/oss-scanner-dec-2026](https://www.anthropic.com/research/oss-scanner-dec-2026)
+🔗 **Read more:** [https://quin.fyi/posts/skymall.html](https://quin.fyi/posts/skymall.html)
 
 ---
 
@@ -97,42 +97,81 @@ Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor a
 
 ---
 
-### 7. Argentina approves tax breaks to attract AI data centre investment
+### 7. Six killed in South Africa by lightning strike during football match
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Milei seeks to boost the economy ahead of next year&#039;s elections, but critics warn of risks to water and energy supplies.
+The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss)
 
 ---
 
-### 8. Is NATO still fit for purpose? Military chief on a changing threat
+### 8. The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-NATO&#039;s military chief says the alliance is investing in filling gaps as the US scales down its commitments.
+Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss)
 
 ---
 
-### 9. People in Lebanon adapt to protests and road closures
+### 9. England’s Ollie Robinson named cricket’s world number one Test bowler
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.
+England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is &#039;surreal&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss)
+
+---
+
+### 10. Tropical Cyclone 08P
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+
+---
+
+### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 

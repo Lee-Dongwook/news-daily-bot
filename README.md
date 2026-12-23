@@ -1,77 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-23 23:19:50
+**Last Update:** 2026-12-24 02:49:46
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Auditors Got a Peek Inside Anthropic. They Came Away Spooked
+### 1. The Tragedy of WebRTC
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/">https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51027369">https://news.ycombinator.com/item?id=51027369</a></p>
-<p>Points: 38</p>
-<p># Comments: 13</p>
+<p>Article URL: <a href="https://pion.ly/blog/the-tragedy-of-webrtc/">https://pion.ly/blog/the-tragedy-of-webrtc/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51029680">https://news.ycombinator.com/item?id=51029680</a></p>
+<p>Points: 9</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/)
+🔗 **Read more:** [https://pion.ly/blog/the-tragedy-of-webrtc/](https://pion.ly/blog/the-tragedy-of-webrtc/)
 
 ---
 
-### 2. No human or AI has collected our security bounty yet
+### 2. Ironies of Automation [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.okturtles.org/2026/12/chelonia-bounty/">https://blog.okturtles.org/2026/12/chelonia-bounty/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51026753">https://news.ycombinator.com/item?id=51026753</a></p>
-<p>Points: 37</p>
-<p># Comments: 21</p>
+<p>Article URL: <a href="https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf">https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51029408">https://news.ycombinator.com/item?id=51029408</a></p>
+<p>Points: 20</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://blog.okturtles.org/2026/12/chelonia-bounty/](https://blog.okturtles.org/2026/12/chelonia-bounty/)
+🔗 **Read more:** [https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf)
 
 ---
 
-### 3. What happened to SkyMall's IP addresses?
+### 3. DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://quin.fyi/posts/skymall.html">https://quin.fyi/posts/skymall.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51026488">https://news.ycombinator.com/item?id=51026488</a></p>
-<p>Points: 46</p>
-<p># Comments: 10</p>
+<p>Article URL: <a href="https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e">https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51029028">https://news.ycombinator.com/item?id=51029028</a></p>
+<p>Points: 36</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://quin.fyi/posts/skymall.html](https://quin.fyi/posts/skymall.html)
+🔗 **Read more:** [https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
 
 ---
 
-### 4. Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
+### 4. Two-day Christmas ceasefire between Ukraine and Russia begins
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
+Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Deadly Russian strike on Kyiv damages residential buildings and a school
+### 5. Deadly strike on Kyiv damages homes and school ahead of ceasefire
 
 **Source:** BBC
 
@@ -97,42 +97,42 @@ Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor a
 
 ---
 
-### 7. Six killed in South Africa by lightning strike during football match
+### 7. Chile shuts down major copper mine amid environmental contamination crisis
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.
+Anglo American executives face legal scrutiny over the country&#039;s &#039;greatest environmental tragedy&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss)
 
 ---
 
-### 8. The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests
+### 8. Why are Democrats calling out Trump’s $25m Red Cross building deal?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.
+The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss)
 
 ---
 
-### 9. England’s Ollie Robinson named cricket’s world number one Test bowler
+### 9. South Korean students protest ousting of Supreme Court chief justice
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is &#039;surreal&#039;.
+Thousands of South Korean students protest the government&#039;s push to oust the Supreme Court chief justice.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss)
 
 ---
 

@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-23T08:49:57+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+            "description": "<p>Article URL: <a href=\"https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/\">https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51018481\">https://news.ycombinator.com/item?id=51018481</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+            "published": "Wed, 23 Dec 2026 04:46:16 +0000",
+            "fetched": "2026-12-23T08:49:57+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+            "description": "<p>Article URL: <a href=\"https://github.com/utmapp/UTM/releases/tag/v5.0.8\">https://github.com/utmapp/UTM/releases/tag/v5.0.8</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51018472\">https://news.ycombinator.com/item?id=51018472</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+            "published": "Wed, 23 Dec 2026 04:44:21 +0000",
+            "fetched": "2026-12-23T08:49:57+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Claude's constitution – Our vision for Claude's character",
+            "description": "<p>Article URL: <a href=\"https://www.anthropic.com/constitution\">https://www.anthropic.com/constitution</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51018462\">https://news.ycombinator.com/item?id=51018462</a></p>\n<p>Points: 3</p>\n<p># Comments: 2</p>",
+            "url": "https://www.anthropic.com/constitution",
+            "published": "Wed, 23 Dec 2026 04:42:19 +0000",
+            "fetched": "2026-12-23T08:49:57+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+            "description": "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.",
+            "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 04:51:32 GMT",
+            "fetched": "2026-12-23T08:49:57+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+            "description": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+            "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 02:27:39 GMT",
+            "fetched": "2026-12-23T08:49:57+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+            "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 01:08:35 GMT",
+            "fetched": "2026-12-23T08:49:57+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UK man filmed threatening to ‘go to mosque and kill’",
+            "description": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 04:38:18 +0000",
+            "fetched": "2026-12-23T08:49:57+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Clint Eastwood dead at 96",
+            "description": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 04:34:14 +0000",
+            "fetched": "2026-12-23T08:49:57+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Plane’s dicey landing in Las Vegas",
+            "description": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 03:10:49 +0000",
+            "fetched": "2026-12-23T08:49:57+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-23T08:49:57+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-23T08:49:57+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-23T08:49:57+03:30"
+        }
+    ]
+}

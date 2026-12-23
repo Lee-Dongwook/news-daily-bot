@@ -1,77 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-23 16:50:46
+**Last Update:** 2026-12-23 21:30:20
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, Al Jazeera, NASA, BBC
+**Sources:** Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Companies Race to Make Their Cochlear Implants Invisible
+### 1. Inference Engineering for Decision Models
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://spectrum.ieee.org/fully-implantable-cochlear-implant-device">https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51022222">https://news.ycombinator.com/item?id=51022222</a></p>
-<p>Points: 4</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.baseten.co/blog/inference-engineering-for-decision-models/">https://www.baseten.co/blog/inference-engineering-for-decision-models/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51025904">https://news.ycombinator.com/item?id=51025904</a></p>
+<p>Points: 3</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://spectrum.ieee.org/fully-implantable-cochlear-implant-device](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
+🔗 **Read more:** [https://www.baseten.co/blog/inference-engineering-for-decision-models/](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
 
 ---
 
-### 2. The UK Web Archive: continuing our work behind the scenes
+### 2. Shellvetica
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes">https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51022194">https://news.ycombinator.com/item?id=51022194</a></p>
-<p>Points: 8</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://eieio.games/shellvetica/">https://eieio.games/shellvetica/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51025885">https://news.ycombinator.com/item?id=51025885</a></p>
+<p>Points: 96</p>
+<p># Comments: 15</p>
 
-🔗 **Read more:** [https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
+🔗 **Read more:** [https://eieio.games/shellvetica/](https://eieio.games/shellvetica/)
 
 ---
 
-### 3. Building a Flying Whale
+### 3. OSS Scanner: Early results and updates
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://uzupan.com/projects/flying-whale/">https://uzupan.com/projects/flying-whale/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51021960">https://news.ycombinator.com/item?id=51021960</a></p>
-<p>Points: 12</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://www.anthropic.com/research/oss-scanner-dec-2026">https://www.anthropic.com/research/oss-scanner-dec-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51025439">https://news.ycombinator.com/item?id=51025439</a></p>
+<p>Points: 20</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://uzupan.com/projects/flying-whale/](https://uzupan.com/projects/flying-whale/)
-
----
-
-### 4. Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.anthropic.com/research/oss-scanner-dec-2026](https://www.anthropic.com/research/oss-scanner-dec-2026)
 
 ---
 
-### 5. Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire
+### 4. Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
 
 **Source:** BBC
 
@@ -84,94 +71,68 @@ Those killed include a mother and her two daughters in Zaporizhzhia, as a sustai
 
 ---
 
-### 6. Joanne Young praised for 'remarkable' volunteering during court case
+### 5. Deadly Russian strike on Kyiv damages residential buildings and a school
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.
+The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Israeli forces intensify occupied West Bank raids, arrest dozens
+### 6. Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 7. Argentina approves tax breaks to attract AI data centre investment
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Palestinian Prisoners Club says the arrest campaign targeted released prisoners and other citizens.
+Milei seeks to boost the economy ahead of next year&#039;s elections, but critics warn of risks to water and energy supplies.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss)
 
 ---
 
-### 8. Why sale of the US Red Cross building to Trump foundation prompted backlash
+### 8. Is NATO still fit for purpose? Military chief on a changing threat
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.
+NATO&#039;s military chief says the alliance is investing in filling gaps as the US scales down its commitments.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss)
 
 ---
 
-### 9. Israeli attacks kill at least five people in Gaza
+### 9. People in Lebanon adapt to protests and road closures
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.
+People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone 08P
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
-
----
-
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
-
----
-
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss)
 
 ---
 

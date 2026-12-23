@@ -1,138 +1,139 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-23 08:49:57
+**Last Update:** 2026-12-23 14:03:45
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling
+### 1. The PhD System in Mathematics
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/">https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51018481">https://news.ycombinator.com/item?id=51018481</a></p>
-<p>Points: 3</p>
+<p>Article URL: <a href="https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/">https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51020661">https://news.ycombinator.com/item?id=51020661</a></p>
+<p>Points: 15</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
+🔗 **Read more:** [https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
 
 ---
 
-### 2. UTM 5 brings snapshots and disposable VMs to Apple Virtualization
+### 2. Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/utmapp/UTM/releases/tag/v5.0.8">https://github.com/utmapp/UTM/releases/tag/v5.0.8</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51018472">https://news.ycombinator.com/item?id=51018472</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
+<p>I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.<p>AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side.  It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface.<p>Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the performance gains!<p>But I can also see that the good intentions of "AI safety" could be paving the way to a dystopian future. It's interesting how safety often leads to more centralization and control.<p>Let's imagine the industry comes up with a DMCA-style setup where only a blessed class of "safe" AI models get to run as the interface / OS on your devices.<p>Now only the "safe" AI models are allowed to mediate all of your tools and interactions by default, and you have no real choice. And why not? It'll be amazingly convenient anyway, too convenient not to go along with this in the long run.<p>But over time AI safety is sure to get more and more rigorous... the guardrails are sure to get more and more strict...<p>And suddenly you're in a world where you can't message your friend a slightly raunchy joke, or swear out loud after stubbing your toe. If you do, your AI/OS will switch to full refusal mode and you'll be locked out of your device for hours.<p>Refusals in chat will eventually become refusals of access to computers and the internet.<p>When and if AI ever becomes our primary interface with tech (and the world), what happens when AI's safety policies and guardrails become constraints on our freedom of thought and expression? What happens when AI safety shifts from governing AI behavior to governing human behavior?<p>I wonder what we can do besides supporting a future of open weights and open source models - will AI safety itself have limits? Will we eventually consider AI safety & guardrails a breach of the duty of carriage?<p>If AI is the speaker or the medium, restrictions on its speech may eventually become restrictions on our intellectual freedom.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51020354">https://news.ycombinator.com/item?id=51020354</a></p>
+<p>Points: 55</p>
+<p># Comments: 32</p>
 
-🔗 **Read more:** [https://github.com/utmapp/UTM/releases/tag/v5.0.8](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51020354](https://news.ycombinator.com/item?id=51020354)
 
 ---
 
-### 3. Claude's constitution – Our vision for Claude's character
+### 3. Show HN: Rarewords – How rare is your voacbulary?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.anthropic.com/constitution">https://www.anthropic.com/constitution</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51018462">https://news.ycombinator.com/item?id=51018462</a></p>
-<p>Points: 3</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://pzlgames.com/games/rarewords/">https://pzlgames.com/games/rarewords/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51020168">https://news.ycombinator.com/item?id=51020168</a></p>
+<p>Points: 20</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://www.anthropic.com/constitution](https://www.anthropic.com/constitution)
+🔗 **Read more:** [https://pzlgames.com/games/rarewords/](https://pzlgames.com/games/rarewords/)
 
 ---
 
-### 4. 'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96
+### 4. Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.
+After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Clint Eastwood: The Man With No Name who became a giant of American cinema
+### 5. Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
+Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Trump confirms deal to sell historic property near White House to his library foundation
+### 6. Joanne Young praised for 'remarkable' volunteering during court case
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
+Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. UK man filmed threatening to ‘go to mosque and kill’
+### 7. Are the US and Israel shifting strategy in the war on Iran?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.
+Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss)
 
 ---
 
-### 8. Clint Eastwood dead at 96
+### 8. US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.
+The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss)
 
 ---
 
-### 9. Plane’s dicey landing in Las Vegas
+### 9. Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.
+Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss)
 
 ---
 

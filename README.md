@@ -1,90 +1,78 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-23 03:14:11
+**Last Update:** 2026-12-23 06:09:30
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Insectothopter, a tiny robot from the 70s by the CIA
+### 1. Clint Eastwood Dead at 96
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.cia.gov/legacy/museum/artifact/insectothopter/">https://www.cia.gov/legacy/museum/artifact/insectothopter/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51015578">https://news.ycombinator.com/item?id=51015578</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html">https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51017091">https://news.ycombinator.com/item?id=51017091</a></p>
+<p>Points: 109</p>
+<p># Comments: 16</p>
 
-🔗 **Read more:** [https://www.cia.gov/legacy/museum/artifact/insectothopter/](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
+🔗 **Read more:** [https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
 
 ---
 
-### 2. Web images leak private information
+### 2. Tiny Hat Linux – the new distro for old computers
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://johnaugust.com/2026/web-images-quietly-leak-private-information">https://johnaugust.com/2026/web-images-quietly-leak-private-information</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51015316">https://news.ycombinator.com/item?id=51015316</a></p>
-<p>Points: 14</p>
+<p>Article URL: <a href="https://github.com/xyproto/tinyhat">https://github.com/xyproto/tinyhat</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51016887">https://news.ycombinator.com/item?id=51016887</a></p>
+<p>Points: 10</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://johnaugust.com/2026/web-images-quietly-leak-private-information](https://johnaugust.com/2026/web-images-quietly-leak-private-information)
+🔗 **Read more:** [https://github.com/xyproto/tinyhat](https://github.com/xyproto/tinyhat)
 
 ---
 
-### 3. VioletOS: Smartphone operating system built on the seL4 microkernel
+### 3. Cloudflare's Responsible AI page stops saying they don't train LLMs on your data
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://tellviolet.com/">https://tellviolet.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51015197">https://news.ycombinator.com/item?id=51015197</a></p>
-<p>Points: 25</p>
-<p># Comments: 6</p>
+<p>On December 8, the page said:<p>> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href="https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/" rel="nofollow">https://web.archive.org/web/20261208220914/https://www.cloud...</a><p>By December 15 (the next archive.org snapshot), that sentence had been removed.<p><a href="https://web.archive.org/web/20261215162727/https://www.cloudflare.com/trust-hub/responsible-ai/" rel="nofollow">https://web.archive.org/web/20261215162727/https://www.cloud...</a><p>Does anyone know what LLMs they're now training on customers' data?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51016411">https://news.ycombinator.com/item?id=51016411</a></p>
+<p>Points: 141</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://tellviolet.com/](https://tellviolet.com/)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51016411](https://news.ycombinator.com/item?id=51016411)
 
 ---
 
-### 4. Police hunt seventh suspect in Joanne Young case
+### 4. Clint Eastwood: gunslinging Hollywood giant turned Oscar-winning director
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.
+Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. What we know about Ukraine's new ballistic missile
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Trump confirms deal to sell historic building near White House to his library foundation
+### 5. Trump confirms deal to sell historic property near White House to his library foundation
 
 **Source:** BBC
 
@@ -97,42 +85,55 @@ Critics say the $25m price tag is a fraction of the value of the Red Cross headq
 
 ---
 
-### 7. Eisenkot arrives at Mar-a-Lago for first meeting with Trump
+### 6. An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.
+The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. US approves $12bn ballistic warning system for Saudi Arabia: What we know
+### 7. Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The State Department said the proposed sale would advance US foreign policy and national security goals.
+US president meets Israel&#039;s Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss](https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss)
 
 ---
 
-### 9. Crane falls onto six-storey apartment building in Istanbul
+### 8. Anti-Eisenkot government protests in Israel
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.
+Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss)
+
+---
+
+### 9. Eisenkot thanks ‘best friend of Israel’ Trump
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Israel&#039;s new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump&#039;s support.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss)
 
 ---
 

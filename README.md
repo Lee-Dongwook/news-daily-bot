@@ -1,73 +1,73 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-24 10:39:19
+**Last Update:** 2026-12-24 15:16:20
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, Hacker News, NASA
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)
+### 1. New technology can diagnose four deadly diseases in an hour with little blood
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c">https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51034329">https://news.ycombinator.com/item?id=51034329</a></p>
-<p>Points: 0</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/">https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51035653">https://news.ycombinator.com/item?id=51035653</a></p>
+<p>Points: 23</p>
+<p># Comments: 12</p>
 
-🔗 **Read more:** [https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
+🔗 **Read more:** [https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
 
 ---
 
-### 2. Neutrino-2: Frontier 26B Reasoning in 4.8 GB
+### 2. Samsung moves SmartThings API access behind paywall
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.fermionresearch.com/research/neutrino-2/">https://www.fermionresearch.com/research/neutrino-2/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51033885">https://news.ycombinator.com/item?id=51033885</a></p>
-<p>Points: 55</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942">https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51034783">https://news.ycombinator.com/item?id=51034783</a></p>
+<p>Points: 61</p>
+<p># Comments: 19</p>
 
-🔗 **Read more:** [https://www.fermionresearch.com/research/neutrino-2/](https://www.fermionresearch.com/research/neutrino-2/)
+🔗 **Read more:** [https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
 
 ---
 
-### 3. Did OpenAI just ban Codex from composing music through code?
+### 3. Derek Lowe: A Clinical Trial Nightmare
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/">https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51033607">https://news.ycombinator.com/item?id=51033607</a></p>
-<p>Points: 62</p>
-<p># Comments: 34</p>
+<p>Article URL: <a href="https://www.science.org/content/blog-post/clinical-trial-nightmare">https://www.science.org/content/blog-post/clinical-trial-nightmare</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51034426">https://news.ycombinator.com/item?id=51034426</a></p>
+<p>Points: 41</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
+🔗 **Read more:** [https://www.science.org/content/blog-post/clinical-trial-nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
 
 ---
 
-### 4. Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment
+### 4. Ukraine and European allies call for 48-hour truce to extend into January
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
+Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +97,42 @@ A country music superstar, a British cinema icon and a US civil rights pioneer a
 
 ---
 
-### 7. Chilean police clash with protestors over copper mine spill
+### 7. Pakistan Super League: Multan Sultans retain Australian batter Steve Smith
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.
+Steve Smith&#039;s base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss)
 
 ---
 
-### 8. Why I find little comfort in the Christmas truce in Ukraine
+### 8. Israeli strike kills two in Gaza as children’s hospital generator fails
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.
+A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss)
 
 ---
 
-### 9. ‘He wants to tell stories again’: How reading sessions help Gaza children
+### 9. International Stabilisation Force to deploy in Gaza by February
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.
+International Stabilisation Force to deploy in Gaza by February
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss)
 
 ---
 

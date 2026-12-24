@@ -1,0 +1,65 @@
+{
+    "update_time": "2026-12-24T03:30:38+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 6,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+            "description": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 23:27:13 GMT",
+            "fetched": "2026-12-24T03:30:38+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+            "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+            "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 14:08:12 GMT",
+            "fetched": "2026-12-24T03:30:38+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+            "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+            "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 16:02:19 GMT",
+            "fetched": "2026-12-24T03:30:38+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+            "description": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 23:23:27 +0000",
+            "fetched": "2026-12-24T03:30:38+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+            "description": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem&#039;s separation wall.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 23:08:24 +0000",
+            "fetched": "2026-12-24T03:30:38+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+            "description": "Anglo American executives face legal scrutiny over the country&#039;s &#039;greatest environmental tragedy&#039;.",
+            "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 22:32:54 +0000",
+            "fetched": "2026-12-24T03:30:38+03:30"
+        }
+    ]
+}

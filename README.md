@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-24 15:16:20
+**Last Update:** 2026-12-24 19:00:41
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** Hacker News, BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. New technology can diagnose four deadly diseases in an hour with little blood
+### 1. Rust 1.101.0
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/">https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51035653">https://news.ycombinator.com/item?id=51035653</a></p>
-<p>Points: 23</p>
-<p># Comments: 12</p>
+<p>Article URL: <a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51037898">https://news.ycombinator.com/item?id=51037898</a></p>
+<p>Points: 47</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
+🔗 **Read more:** [https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
 
 ---
 
-### 2. Samsung moves SmartThings API access behind paywall
+### 2. Loyal Puli 1.5
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942">https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51034783">https://news.ycombinator.com/item?id=51034783</a></p>
-<p>Points: 61</p>
-<p># Comments: 19</p>
+<p>Article URL: <a href="https://loyal.ai/puli1.5">https://loyal.ai/puli1.5</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51037432">https://news.ycombinator.com/item?id=51037432</a></p>
+<p>Points: 58</p>
+<p># Comments: 18</p>
 
-🔗 **Read more:** [https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
+🔗 **Read more:** [https://loyal.ai/puli1.5](https://loyal.ai/puli1.5)
 
 ---
 
-### 3. Derek Lowe: A Clinical Trial Nightmare
+### 3. Show HN: BUSE – Block Devices in Userspace
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.science.org/content/blog-post/clinical-trial-nightmare">https://www.science.org/content/blog-post/clinical-trial-nightmare</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51034426">https://news.ycombinator.com/item?id=51034426</a></p>
-<p>Points: 41</p>
-<p># Comments: 8</p>
+<p>Article URL: <a href="https://github.com/guilt/buse">https://github.com/guilt/buse</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51037202">https://news.ycombinator.com/item?id=51037202</a></p>
+<p>Points: 13</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://www.science.org/content/blog-post/clinical-trial-nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
+🔗 **Read more:** [https://github.com/guilt/buse](https://github.com/guilt/buse)
 
 ---
 
@@ -71,7 +71,20 @@ Kyiv, along with several nations including the UK and France, propose a current 
 
 ---
 
-### 5. Drone restrictions introduced at over 150 UK defence sites
+### 5. Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Drone restrictions introduced at over 150 UK defence sites
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ The airspace restrictions follow a string of high-profile incidents at military 
 
 ---
 
-### 6. Who died in 2026? Notable deaths of the year
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Pakistan Super League: Multan Sultans retain Australian batter Steve Smith
+### 7. Two killed, several injured in car explosion in Syria’s Damascus
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Steve Smith&#039;s base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.
+Syria&#039;s Internal Security Forces say blast took place &#039;in a taxi&#039; in the Mezzeh district.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss)
 
 ---
 
-### 8. Israeli strike kills two in Gaza as children’s hospital generator fails
+### 8. Man City, Arsenal footballers top list of most matches and minutes in 2026
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.
+2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss)
 
 ---
 
-### 9. International Stabilisation Force to deploy in Gaza by February
+### 9. Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-International Stabilisation Force to deploy in Gaza by February
+Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss)
 
 ---
 

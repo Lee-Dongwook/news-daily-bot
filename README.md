@@ -1,16 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-28 01:00:46
+**Last Update:** 2026-12-28 03:03:37
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Funeral held for Hezbollah commander killed in Israeli strike
+### 1. Anthropic engineer argues Claude should have conditional lethal authority
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&amp;s=20">https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&amp;s=20</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51079241">https://news.ycombinator.com/item?id=51079241</a></p>
+<p>Points: 12</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20](https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20)
+
+---
+
+### 2. My framework for AI-free game dev
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.joelotter.com/posts/2026/12/ai-free-dev/">https://www.joelotter.com/posts/2026/12/ai-free-dev/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51078967">https://news.ycombinator.com/item?id=51078967</a></p>
+<p>Points: 18</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://www.joelotter.com/posts/2026/12/ai-free-dev/](https://www.joelotter.com/posts/2026/12/ai-free-dev/)
+
+---
+
+### 3. Everything Wrong With Anubis('s default configuration)
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://hackerdude.tech/vault/Anubis/">https://hackerdude.tech/vault/Anubis/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51078422">https://news.ycombinator.com/item?id=51078422</a></p>
+<p>Points: 20</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://hackerdude.tech/vault/Anubis/](https://hackerdude.tech/vault/Anubis/)
+
+---
+
+### 4. Funeral held for Hezbollah commander killed in Israeli strike
 
 **Source:** BBC
 
@@ -23,72 +71,72 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 ---
 
-### 2. Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
+### 5. Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
+Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. Astronauts complete six-hour spacewalk to fix faulty pump on ISS
+### 6. Beau Greaves makes history as first woman to reach last 16 of World Darts Championship
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.
+Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Serbia’s student-backed Saicic projected to win presidential election
+### 7. Boat accident in Ecuador kills at least six during El Nino-fuelled storms
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.
+Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss)
 
 ---
 
-### 5. Trump threatens US remittance ban to stop alleged Somali ‘scammers’
+### 8. Arsenal draw at relegation-threated Crystal Palace as Disasi levels late
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.
+Kai Havertz opener cancelled out by Axel Disasi&#039;s dramatic equaliser as Premier League leaders and holders frustrated.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss)
 
 ---
 
-### 6. Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz
+### 9. Gaza doctor Hussam Abu Safia enters third year in Israeli detention
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Fighting has continued to intensify in the besieged city, as officials call for stricter protection.
+Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss)
 
 ---
 
-### 7. Tropical Cyclone 08P
+### 10. Tropical Cyclone 08P
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Severe Storms
 
 ---
 
-### 8. Prescribed Fire Rx Newton 0510, Newton, Texas
+### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Wildfires
 
 ---
 
-### 9. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 

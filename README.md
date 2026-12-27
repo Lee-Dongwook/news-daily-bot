@@ -1,65 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 22:58:50
+**Last Update:** 2026-12-28 01:00:46
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. New stool test detects 90% of colorectal cancer cases
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.sciencedaily.com/releases/2026/12/261220230524.htm">https://www.sciencedaily.com/releases/2026/12/261220230524.htm</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51076855">https://news.ycombinator.com/item?id=51076855</a></p>
-<p>Points: 15</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://www.sciencedaily.com/releases/2026/12/261220230524.htm](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
-
----
-
-### 2. Tell HN: Dot refuses to run sudo, lies about reason
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Has anyone else run into this issue?<p>Dot suddenly(?) refuses to run sudo on a machine with chatgpt desktop (codex) and Dot on it, but will run sudo on other machines.<p>It first claims this is just a technical limitation with systemd nonewprivileges, but then when I show Dot how to get around this limit, it says it wont circumvent it.<p>Mighty annoying to be served Claude when I'm trying to use OpenAI models.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51076681">https://news.ycombinator.com/item?id=51076681</a></p>
-<p>Points: 15</p>
-<p># Comments: 13</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51076681](https://news.ycombinator.com/item?id=51076681)
-
----
-
-### 3. Windows 3.1 source code leaked
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/">https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51075782">https://news.ycombinator.com/item?id=51075782</a></p>
-<p>Points: 36</p>
-<p># Comments: 4</p>
-
-🔗 **Read more:** [https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
-
----
-
-### 4. Funeral held for Hezbollah commander killed in Israeli strike
+### 1. Funeral held for Hezbollah commander killed in Israeli strike
 
 **Source:** BBC
 
@@ -72,7 +23,7 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 ---
 
-### 5. Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
+### 2. Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
 
 **Source:** BBC
 
@@ -85,59 +36,59 @@ Rail authorities have warned of "severe disruption" on popular routes in norther
 
 ---
 
-### 6. Two police motorcyclists seriously injured in M40 crash
+### 3. Astronauts complete six-hour spacewalk to fix faulty pump on ISS
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
+Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Manchester United beat Nottingham Forest 2-0 to move out of relegation zone
+### 4. Serbia’s student-backed Saicic projected to win presidential election
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.
+Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss)
 
 ---
 
-### 8. Rival protests erupt in Bangladesh over Hasina’s return plans
+### 5. Trump threatens US remittance ban to stop alleged Somali ‘scammers’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.
+The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss)
 
 ---
 
-### 9. Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’
+### 6. Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.
+Fighting has continued to intensify in the besieged city, as officials call for stricter protection.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone 08P
+### 7. Tropical Cyclone 08P
 
 **Source:** NASA
 
@@ -150,7 +101,7 @@ Natural event: Severe Storms
 
 ---
 
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+### 8. Prescribed Fire Rx Newton 0510, Newton, Texas
 
 **Source:** NASA
 
@@ -163,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 9. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 

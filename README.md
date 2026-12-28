@@ -1,60 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-28 03:03:37
+**Last Update:** 2026-12-28 05:44:43
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anthropic engineer argues Claude should have conditional lethal authority
+### 1. Ask HN: What are you building in your Christmas holidays?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&amp;s=20">https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&amp;s=20</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51079241">https://news.ycombinator.com/item?id=51079241</a></p>
-<p>Points: 12</p>
-<p># Comments: 1</p>
+<p>I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!<p>Still early stage, lots of bugs included, but that's what we're building things like this for, right?<p>Video: https://www.youtube.com/watch?v=cS_yhG3PGwI<p>PS: Also, belated Merry Christmas everyone!</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080177">https://news.ycombinator.com/item?id=51080177</a></p>
+<p>Points: 17</p>
+<p># Comments: 22</p>
 
-🔗 **Read more:** [https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20](https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51080177](https://news.ycombinator.com/item?id=51080177)
 
 ---
 
-### 2. My framework for AI-free game dev
+### 2. M4 Max on Linux: up to 2.8× the battery life
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.joelotter.com/posts/2026/12/ai-free-dev/">https://www.joelotter.com/posts/2026/12/ai-free-dev/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51078967">https://news.ycombinator.com/item?id=51078967</a></p>
-<p>Points: 18</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://axxzywastaken.github.io/aurora-feed/">https://axxzywastaken.github.io/aurora-feed/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080048">https://news.ycombinator.com/item?id=51080048</a></p>
+<p>Points: 61</p>
+<p># Comments: 23</p>
 
-🔗 **Read more:** [https://www.joelotter.com/posts/2026/12/ai-free-dev/](https://www.joelotter.com/posts/2026/12/ai-free-dev/)
+🔗 **Read more:** [https://axxzywastaken.github.io/aurora-feed/](https://axxzywastaken.github.io/aurora-feed/)
 
 ---
 
-### 3. Everything Wrong With Anubis('s default configuration)
+### 3. I want my MTV Rewind
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://hackerdude.tech/vault/Anubis/">https://hackerdude.tech/vault/Anubis/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51078422">https://news.ycombinator.com/item?id=51078422</a></p>
-<p>Points: 20</p>
+<p>Article URL: <a href="https://wantmymtv.org/">https://wantmymtv.org/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080029">https://news.ycombinator.com/item?id=51080029</a></p>
+<p>Points: 4</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://hackerdude.tech/vault/Anubis/](https://hackerdude.tech/vault/Anubis/)
+🔗 **Read more:** [https://wantmymtv.org/](https://wantmymtv.org/)
 
 ---
 
@@ -84,55 +85,55 @@ Donald Trump said the bill will damage the US relationship with China, but that 
 
 ---
 
-### 6. Beau Greaves makes history as first woman to reach last 16 of World Darts Championship
+### 6. Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
+Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
 
-🔗 **Read more:** [https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Boat accident in Ecuador kills at least six during El Nino-fuelled storms
+### 7. Third Christmas stampede in Nigeria kills 12
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.
+Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss)
 
 ---
 
-### 8. Arsenal draw at relegation-threated Crystal Palace as Disasi levels late
+### 8. Key Malaysian political coalition heeds king, agrees to stay in government
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Kai Havertz opener cancelled out by Axel Disasi&#039;s dramatic equaliser as Premier League leaders and holders frustrated.
+The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss)
 
 ---
 
-### 9. Gaza doctor Hussam Abu Safia enters third year in Israeli detention
+### 9. Serbia’s Saicic set to win presidential vote
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.
+Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss)
 
 ---
 

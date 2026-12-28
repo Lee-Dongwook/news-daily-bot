@@ -1,64 +1,91 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-28 19:23:19
+**Last Update:** 2026-12-29 00:26:47
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Yann LeCun "Give me one example where you think I was wrong."
+### 1. Linux man-pages are no longer maintained due to lack of funding
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://yann.ml/">https://yann.ml/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51088919">https://news.ycombinator.com/item?id=51088919</a></p>
-<p>Points: 11</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/">https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51093501">https://news.ycombinator.com/item?id=51093501</a></p>
+<p>Points: 65</p>
+<p># Comments: 19</p>
 
-🔗 **Read more:** [https://yann.ml/](https://yann.ml/)
+🔗 **Read more:** [https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
 
 ---
 
-### 2. OpenSSH 10.7 Released
+### 2. Tell HN: Read more "noob" stories and comments
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.openssh.org/releasenotes.html">https://www.openssh.org/releasenotes.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51087429">https://news.ycombinator.com/item?id=51087429</a></p>
-<p>Points: 214</p>
-<p># Comments: 34</p>
+<p>Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them.<p>Stories from new accounts ("<i>noobs</i>"):<p>https://news.ycombinator.com/noobstories<p>Comments from new accounts:<p>https://news.ycombinator.com/noobcomments</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51093184">https://news.ycombinator.com/item?id=51093184</a></p>
+<p>Points: 15</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://www.openssh.org/releasenotes.html](https://www.openssh.org/releasenotes.html)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51093184](https://news.ycombinator.com/item?id=51093184)
 
 ---
 
-### 3. Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account
+### 3. Old cRPGs on a Cheap Plastic Handheld
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g">https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51087392">https://news.ycombinator.com/item?id=51087392</a></p>
-<p>Points: 12</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://max.engineer/miyoo-flip-crpgs">https://max.engineer/miyoo-flip-crpgs</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51093092">https://news.ycombinator.com/item?id=51093092</a></p>
+<p>Points: 15</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g)
+🔗 **Read more:** [https://max.engineer/miyoo-flip-crpgs](https://max.engineer/miyoo-flip-crpgs)
 
 ---
 
-### 4. What we know so far about US attack on Cuba
+### 4. Trump chose a limited strike on Cuba - but what comes next is unclear
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. 'It's bombs, not thunder': Cubans at home and abroad react
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. What we know so far about US attack on Cuba
 
 **Source:** BBC
 
@@ -71,68 +98,42 @@ Trump says the US struck a naval facility in Havana after days of speculation th
 
 ---
 
-### 5. UK 'concerned' after US military strike on Cuba
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Indian students detained during protest against US strike on Cuba
+### 7. Six injured in ‘targeted’ attack at a Sikh temple in California
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Indian police detained students in New Delhi as they protested the US attack on Cuba.
+Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss](https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss)
 
 ---
 
-### 8. Jerusalem Daily: political divisions spill into Israeli classrooms
+### 8. Yemeni army commander leading troops against Houthis killed in Taiz
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.
+Major-General Hamdi Shukri was described as &#039;leading the battle to break the siege of Taiz&#039; by the Yemeni presidency.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss)
 
 ---
 
-### 9. Cubans in Miami celebrate US strikes on Cuba
+### 9. Experts say US strike on Cuba violates domestic and international law
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Cubans in Miami celebrate US strikes on Cuba
+Congressional Democrats vow action as international law experts call on the international community to condemn.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss)
 
 ---
 

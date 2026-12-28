@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-29T00:26:47+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Linux man-pages are no longer maintained due to lack of funding",
+            "description": "<p>Article URL: <a href=\"https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/\">https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093501\">https://news.ycombinator.com/item?id=51093501</a></p>\n<p>Points: 65</p>\n<p># Comments: 19</p>",
+            "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+            "published": "Mon, 28 Dec 2026 20:16:25 +0000",
+            "fetched": "2026-12-29T00:26:47+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tell HN: Read more \"noob\" stories and comments",
+            "description": "<p>Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them.<p>Stories from new accounts (\"<i>noobs</i>\"):<p>https://news.ycombinator.com/noobstories<p>Comments from new accounts:<p>https://news.ycombinator.com/noobcomments</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093184\">https://news.ycombinator.com/item?id=51093184</a></p>\n<p>Points: 15</p>\n<p># Comments: 7</p>",
+            "url": "https://news.ycombinator.com/item?id=51093184",
+            "published": "Mon, 28 Dec 2026 19:55:10 +0000",
+            "fetched": "2026-12-29T00:26:47+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Old cRPGs on a Cheap Plastic Handheld",
+            "description": "<p>Article URL: <a href=\"https://max.engineer/miyoo-flip-crpgs\">https://max.engineer/miyoo-flip-crpgs</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093092\">https://news.ycombinator.com/item?id=51093092</a></p>\n<p>Points: 15</p>\n<p># Comments: 6</p>",
+            "url": "https://max.engineer/miyoo-flip-crpgs",
+            "published": "Mon, 28 Dec 2026 19:48:43 +0000",
+            "fetched": "2026-12-29T00:26:47+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+            "description": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+            "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 20:12:48 GMT",
+            "fetched": "2026-12-29T00:26:47+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+            "description": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+            "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 20:14:24 GMT",
+            "fetched": "2026-12-29T00:26:47+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What we know so far about US attack on Cuba",
+            "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 20:28:25 GMT",
+            "fetched": "2026-12-29T00:26:47+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+            "description": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 20:28:00 +0000",
+            "fetched": "2026-12-29T00:26:47+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+            "description": "Major-General Hamdi Shukri was described as &#039;leading the battle to break the siege of Taiz&#039; by the Yemeni presidency.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 20:23:58 +0000",
+            "fetched": "2026-12-29T00:26:47+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Experts say US strike on Cuba violates domestic and international law",
+            "description": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 20:02:11 +0000",
+            "fetched": "2026-12-29T00:26:47+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-29T00:26:47+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-29T00:26:47+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-29T00:26:47+03:30"
+        }
+    ]
+}

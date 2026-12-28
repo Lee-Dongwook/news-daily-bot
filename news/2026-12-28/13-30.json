@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-28T13:30:55+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "US Has Attacked Cuba",
+            "description": "<p>Article URL: <a href=\"https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military\">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51084326\">https://news.ycombinator.com/item?id=51084326</a></p>\n<p>Points: 10</p>\n<p># Comments: 1</p>",
+            "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+            "published": "Mon, 28 Dec 2026 09:09:05 +0000",
+            "fetched": "2026-12-28T13:30:55+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Joining Thinking Machines",
+            "description": "<p>Article URL: <a href=\"https://www.andyrdt.com/posts/joining-thinking-machines\">https://www.andyrdt.com/posts/joining-thinking-machines</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51084032\">https://news.ycombinator.com/item?id=51084032</a></p>\n<p>Points: 29</p>\n<p># Comments: 6</p>",
+            "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+            "published": "Mon, 28 Dec 2026 08:42:48 +0000",
+            "fetched": "2026-12-28T13:30:55+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Playing Chess with Astra and Fable",
+            "description": "<p>Article URL: <a href=\"https://alexandershov.github.io/playing-chess-with-astra-and-fable/\">https://alexandershov.github.io/playing-chess-with-astra-and-fable/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51083908\">https://news.ycombinator.com/item?id=51083908</a></p>\n<p>Points: 31</p>\n<p># Comments: 9</p>",
+            "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+            "published": "Mon, 28 Dec 2026 08:31:20 +0000",
+            "fetched": "2026-12-28T13:30:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Why has the US struck Cuba and what do we know so far?",
+            "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 09:53:59 GMT",
+            "fetched": "2026-12-28T13:30:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cuba strike 'hasn't come out of nowhere', says Frank Gardner",
+            "description": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+            "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 09:35:35 GMT",
+            "fetched": "2026-12-28T13:30:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+            "description": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+            "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 09:09:15 GMT",
+            "fetched": "2026-12-28T13:30:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
+            "description": "After US strikes on Havana, we break down the island&#039;s people, economy, leadership and long feud with Washington.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 09:50:18 +0000",
+            "fetched": "2026-12-28T13:30:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Basketball court set on fire by flares during Turkish women’s cup final",
+            "description": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 09:41:47 +0000",
+            "fetched": "2026-12-28T13:30:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+            "description": "Foreign Ministry insists Taiwan&#039;s identity is separate to China, emphasising &#039;made in Taiwan means made in Taiwan.&#039;",
+            "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 09:06:26 +0000",
+            "fetched": "2026-12-28T13:30:55+03:30"
+        }
+    ]
+}

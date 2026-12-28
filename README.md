@@ -1,64 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-28 13:30:55
+**Last Update:** 2026-12-28 19:23:19
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. US Has Attacked Cuba
+### 1. Yann LeCun "Give me one example where you think I was wrong."
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51084326">https://news.ycombinator.com/item?id=51084326</a></p>
-<p>Points: 10</p>
+<p>Article URL: <a href="https://yann.ml/">https://yann.ml/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51088919">https://news.ycombinator.com/item?id=51088919</a></p>
+<p>Points: 11</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://yann.ml/](https://yann.ml/)
+
+---
+
+### 2. OpenSSH 10.7 Released
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.openssh.org/releasenotes.html">https://www.openssh.org/releasenotes.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51087429">https://news.ycombinator.com/item?id=51087429</a></p>
+<p>Points: 214</p>
+<p># Comments: 34</p>
+
+🔗 **Read more:** [https://www.openssh.org/releasenotes.html](https://www.openssh.org/releasenotes.html)
+
+---
+
+### 3. Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g">https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51087392">https://news.ycombinator.com/item?id=51087392</a></p>
+<p>Points: 12</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
+🔗 **Read more:** [https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g)
 
 ---
 
-### 2. Joining Thinking Machines
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.andyrdt.com/posts/joining-thinking-machines">https://www.andyrdt.com/posts/joining-thinking-machines</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51084032">https://news.ycombinator.com/item?id=51084032</a></p>
-<p>Points: 29</p>
-<p># Comments: 6</p>
-
-🔗 **Read more:** [https://www.andyrdt.com/posts/joining-thinking-machines](https://www.andyrdt.com/posts/joining-thinking-machines)
-
----
-
-### 3. Playing Chess with Astra and Fable
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://alexandershov.github.io/playing-chess-with-astra-and-fable/">https://alexandershov.github.io/playing-chess-with-astra-and-fable/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51083908">https://news.ycombinator.com/item?id=51083908</a></p>
-<p>Points: 31</p>
-<p># Comments: 9</p>
-
-🔗 **Read more:** [https://alexandershov.github.io/playing-chess-with-astra-and-fable/](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
-
----
-
-### 4. Why has the US struck Cuba and what do we know so far?
+### 4. What we know so far about US attack on Cuba
 
 **Source:** BBC
 
@@ -71,68 +71,107 @@ Trump says the US struck a naval facility in Havana after days of speculation th
 
 ---
 
-### 5. Cuba strike 'hasn't come out of nowhere', says Frank Gardner
+### 5. UK 'concerned' after US military strike on Cuba
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-In the hours before the attack, Cuba had accused the US of "dangerously" presenting the country as a security threat.
+US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Alcohol-related liver disease surges in over-60s in England, requiring more hospital care
+### 6. Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.
+Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. US strikes Cuba: The Caribbean island explained in maps and charts
+### 7. Indian students detained during protest against US strike on Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-After US strikes on Havana, we break down the island&#039;s people, economy, leadership and long feud with Washington.
+Indian police detained students in New Delhi as they protested the US attack on Cuba.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss](https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss)
 
 ---
 
-### 8. Basketball court set on fire by flares during Turkish women’s cup final
+### 8. Jerusalem Daily: political divisions spill into Israeli classrooms
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.
+A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss)
 
 ---
 
-### 9. Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China
+### 9. Cubans in Miami celebrate US strikes on Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Foreign Ministry insists Taiwan&#039;s identity is separate to China, emphasising &#039;made in Taiwan means made in Taiwan.&#039;
+Cubans in Miami celebrate US strikes on Cuba
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss)
+
+---
+
+### 10. Tropical Cyclone 08P
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+
+---
+
+### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 

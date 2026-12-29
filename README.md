@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 04:01:52
+**Last Update:** 2026-12-29 07:18:33
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike
+### 1. DeFormer: Latent-Based Music Source Separation Beyond Four Stems
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.petervijeh.com/projects/cuba-strike">https://www.petervijeh.com/projects/cuba-strike</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51095595">https://news.ycombinator.com/item?id=51095595</a></p>
-<p>Points: 87</p>
-<p># Comments: 26</p>
+<p>Article URL: <a href="https://facebookresearch.github.io/DeFormer/">https://facebookresearch.github.io/DeFormer/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51098063">https://news.ycombinator.com/item?id=51098063</a></p>
+<p>Points: 5</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.petervijeh.com/projects/cuba-strike](https://www.petervijeh.com/projects/cuba-strike)
+🔗 **Read more:** [https://facebookresearch.github.io/DeFormer/](https://facebookresearch.github.io/DeFormer/)
 
 ---
 
-### 2. The CIA's Covert Playbook in Cuba: An "Amtrunk" Precedent
+### 2. OpenRouter for Uncensored Models
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent">https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51095482">https://news.ycombinator.com/item?id=51095482</a></p>
-<p>Points: 33</p>
-<p># Comments: 29</p>
-
-🔗 **Read more:** [https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent)
-
----
-
-### 3. The recovery of the Morris Worm's original source code, after 38 years
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51095312">https://news.ycombinator.com/item?id=51095312</a></p>
-<p>Points: 49</p>
+<p>Article URL: <a href="https://openuncensored.com">https://openuncensored.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51097527">https://news.ycombinator.com/item?id=51097527</a></p>
+<p>Points: 22</p>
 <p># Comments: 8</p>
 
-🔗 **Read more:** [https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
+🔗 **Read more:** [https://openuncensored.com](https://openuncensored.com)
+
+---
+
+### 3. Removing a fraud prevention test from Claude
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51097445">https://news.ycombinator.com/item?id=51097445</a></p>
+<p>Points: 120</p>
+<p># Comments: 97</p>
+
+🔗 **Read more:** [https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
 
 ---
 
@@ -97,42 +97,42 @@ The US president's rationale for the attack will be tested in the weeks ahead, w
 
 ---
 
-### 7. Trump blames Cuba for funding Black Lives Matter protests
+### 7. At least two dead, several missing in western Germany building collapse
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.
+Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss)
 
 ---
 
-### 8. Morocco’s Israel ties face public opposition over Gaza war
+### 8. Asia’s stock markets climb, shrugging off US strikes on Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.
+Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss)
 
 ---
 
-### 9. Why did the US attack Cuba?
+### 9. Thousands flee Sudan border fighting as Ethiopia tensions rise
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.
+UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss)
 
 ---
 

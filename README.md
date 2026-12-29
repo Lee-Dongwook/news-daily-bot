@@ -1,61 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 00:23:13
+**Last Update:** 2026-12-30 02:06:23
 
-**Total News:** 9
+**Total News:** 10
 
-**Sources:** Hacker News, Al Jazeera, BBC
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic
+### 1. String operations are evil, pick a better data structure instead
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about privacy, surveillanc and censorship.<p>* Time to DeClaude<p>* Unauthorized exfiltration from a testing environment — Google<p>* Check if Claude Desktop's hidden device check ran on your computer<p>* Removing a fraud prevention test from Claude<p>* I'm starting to feel like I need a lawyer present when talking to Claude<p>* OpenRouter for Uncensored Models<p>* Sony updates PlayStation privacy policy with AI rules users can't opt out of<p>* Anthropic removes Claude feature that silently scanned your devices<p>* Fraude – Anthropic Wall of Shame<p>* Every "rogue AI" incident was prompted to go rogue</p>
+<p>Article URL: <a href="https://boppreh.com/strings">https://boppreh.com/strings</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51110347">https://news.ycombinator.com/item?id=51110347</a></p>
+<p>Points: 8</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://boppreh.com/strings](https://boppreh.com/strings)
+
+---
+
+### 2. Simulation of Gravitation
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/">https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109911">https://news.ycombinator.com/item?id=51109911</a></p>
+<p>Points: 6</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
+
+---
+
+### 3. Ask HN: Best short but information dense books?
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it’s information dense but short and not just a textbook?<p>To put it like karpathy, a high “eurekas per second”</p>
 <hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109643">https://news.ycombinator.com/item?id=51109643</a></p>
-<p>Points: 12</p>
-<p># Comments: 1</p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109767">https://news.ycombinator.com/item?id=51109767</a></p>
+<p>Points: 99</p>
+<p># Comments: 67</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51109643](https://news.ycombinator.com/item?id=51109643)
-
----
-
-### 2. ConfusedTCP: Linux remote kernel memory corruption on default configuration
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">https://www.openwall.com/lists/oss-security/2026/12/29/9</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109304">https://news.ycombinator.com/item?id=51109304</a></p>
-<p>Points: 19</p>
-<p># Comments: 4</p>
-
-🔗 **Read more:** [https://www.openwall.com/lists/oss-security/2026/12/29/9](https://www.openwall.com/lists/oss-security/2026/12/29/9)
-
----
-
-### 3. 5.4M Solar Panels
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://tech.marksblogg.com/american-solar-farms-v3.html">https://tech.marksblogg.com/american-solar-farms-v3.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109261">https://news.ycombinator.com/item?id=51109261</a></p>
-<p>Points: 7</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [https://tech.marksblogg.com/american-solar-farms-v3.html](https://tech.marksblogg.com/american-solar-farms-v3.html)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51109767](https://news.ycombinator.com/item?id=51109767)
 
 ---
 
@@ -98,42 +98,55 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 
 ---
 
-### 7. Why has Trump attacked Cuba now?
+### 7. Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Western allies say the US strike violates international law.
+After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss)
 
 ---
 
-### 8. Argentina raises price of ‘golden passport’ offering investors citizenship
+### 8. Hezbollah supporters block Beirut roads over push to disarm group
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.
+Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss)
 
 ---
 
-### 9. ‘Hands off Cuba’: Protests continue over US air strikes
+### 9. Driver rescued alive after four days buried under snow in Kashmir
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-From Japan to Canada, protesters have rallied against US air strikes on Cuba.
+A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss)
+
+---
+
+### 10. Tropical Cyclone 08P
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
 
 ---
 

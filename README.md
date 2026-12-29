@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 11:26:35
+**Last Update:** 2026-12-29 16:23:12
 
-**Total News:** 10
+**Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** NASA, BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. AI Is Making Everything Sound the Same
+### 1. Sony updates PlayStation privacy policy with AI rules users can't opt out of
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/">https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51099528">https://news.ycombinator.com/item?id=51099528</a></p>
-<p>Points: 100</p>
-<p># Comments: 48</p>
+<p>Article URL: <a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51102198">https://news.ycombinator.com/item?id=51102198</a></p>
+<p>Points: 145</p>
+<p># Comments: 76</p>
 
-🔗 **Read more:** [https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
+🔗 **Read more:** [https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
 
 ---
 
-### 2. rm -rf /usr (2011)
+### 2. Anthropic removes Claude feature that silently scanned your devices
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51099356">https://news.ycombinator.com/item?id=51099356</a></p>
-<p>Points: 51</p>
-<p># Comments: 10</p>
+<p>Article URL: <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51101985">https://news.ycombinator.com/item?id=51101985</a></p>
+<p>Points: 102</p>
+<p># Comments: 45</p>
 
-🔗 **Read more:** [https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
+🔗 **Read more:** [https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
 
 ---
 
-### 3. 32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta
+### 3. Those times the US military tried to shoot down the planet Venus
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/JacksonDam/32Silicon">https://github.com/JacksonDam/32Silicon</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51099304">https://news.ycombinator.com/item?id=51099304</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51101836">https://news.ycombinator.com/item?id=51101836</a></p>
+<p>Points: 76</p>
+<p># Comments: 12</p>
 
-🔗 **Read more:** [https://github.com/JacksonDam/32Silicon](https://github.com/JacksonDam/32Silicon)
+🔗 **Read more:** [https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)
 
 ---
 
@@ -84,55 +84,55 @@ The BBC's Tom Bateman explains what happens next after the US hit a Cuban milita
 
 ---
 
-### 6. Small boat arrivals fell in 2026 - what might be behind the drop?
+### 6. Discounter retailer Poundstretcher on brink of administration
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
+The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t
+### 7. What ties does Cuba have to Russia and China, and could they act?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.
+Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss)
 
 ---
 
-### 8. Photos: Protests erupt worldwide in solidarity with Cuba against US strikes
+### 8. What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington&#039;s military actions.
+Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.
 
-🔗 **Read more:** [https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss](https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss)
 
 ---
 
-### 9. Qatari gas carrier struck by unidentified objects in Strait of Hormuz
+### 9. Why has Sudan’s army accused Ethiopia of supporting rebel RSF?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.
+Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss)
 
 ---
 
@@ -146,6 +146,32 @@ Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the St
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+
+---
+
+### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 

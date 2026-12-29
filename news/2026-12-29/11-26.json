@@ -1,0 +1,103 @@
+{
+    "update_time": "2026-12-29T11:26:35+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 10,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "AI Is Making Everything Sound the Same",
+            "description": "<p>Article URL: <a href=\"https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/\">https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51099528\">https://news.ycombinator.com/item?id=51099528</a></p>\n<p>Points: 100</p>\n<p># Comments: 48</p>",
+            "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+            "published": "Tue, 29 Dec 2026 05:47:47 +0000",
+            "fetched": "2026-12-29T11:26:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "rm -rf /usr (2011)",
+            "description": "<p>Article URL: <a href=\"https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123\">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51099356\">https://news.ycombinator.com/item?id=51099356</a></p>\n<p>Points: 51</p>\n<p># Comments: 10</p>",
+            "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+            "published": "Tue, 29 Dec 2026 05:28:12 +0000",
+            "fetched": "2026-12-29T11:26:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+            "description": "<p>Article URL: <a href=\"https://github.com/JacksonDam/32Silicon\">https://github.com/JacksonDam/32Silicon</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51099304\">https://news.ycombinator.com/item?id=51099304</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/JacksonDam/32Silicon",
+            "published": "Tue, 29 Dec 2026 05:21:30 +0000",
+            "fetched": "2026-12-29T11:26:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+            "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 02:49:28 GMT",
+            "fetched": "2026-12-29T11:26:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+            "description": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+            "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 01:01:47 GMT",
+            "fetched": "2026-12-29T11:26:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+            "description": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+            "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 05:48:49 GMT",
+            "fetched": "2026-12-29T11:26:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+            "description": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 07:39:20 +0000",
+            "fetched": "2026-12-29T11:26:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+            "description": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington&#039;s military actions.",
+            "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 07:05:12 +0000",
+            "fetched": "2026-12-29T11:26:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+            "description": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 06:37:58 +0000",
+            "fetched": "2026-12-29T11:26:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-29T11:26:35+03:30"
+        }
+    ]
+}

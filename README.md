@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 07:18:33
+**Last Update:** 2026-12-29 11:26:35
 
-**Total News:** 12
+**Total News:** 10
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. DeFormer: Latent-Based Music Source Separation Beyond Four Stems
+### 1. AI Is Making Everything Sound the Same
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://facebookresearch.github.io/DeFormer/">https://facebookresearch.github.io/DeFormer/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51098063">https://news.ycombinator.com/item?id=51098063</a></p>
+<p>Article URL: <a href="https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/">https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51099528">https://news.ycombinator.com/item?id=51099528</a></p>
+<p>Points: 100</p>
+<p># Comments: 48</p>
+
+🔗 **Read more:** [https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
+
+---
+
+### 2. rm -rf /usr (2011)
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51099356">https://news.ycombinator.com/item?id=51099356</a></p>
+<p>Points: 51</p>
+<p># Comments: 10</p>
+
+🔗 **Read more:** [https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
+
+---
+
+### 3. 32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/JacksonDam/32Silicon">https://github.com/JacksonDam/32Silicon</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51099304">https://news.ycombinator.com/item?id=51099304</a></p>
 <p>Points: 5</p>
-<p># Comments: 1</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://facebookresearch.github.io/DeFormer/](https://facebookresearch.github.io/DeFormer/)
-
----
-
-### 2. OpenRouter for Uncensored Models
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://openuncensored.com">https://openuncensored.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51097527">https://news.ycombinator.com/item?id=51097527</a></p>
-<p>Points: 22</p>
-<p># Comments: 8</p>
-
-🔗 **Read more:** [https://openuncensored.com](https://openuncensored.com)
-
----
-
-### 3. Removing a fraud prevention test from Claude
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51097445">https://news.ycombinator.com/item?id=51097445</a></p>
-<p>Points: 120</p>
-<p># Comments: 97</p>
-
-🔗 **Read more:** [https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+🔗 **Read more:** [https://github.com/JacksonDam/32Silicon](https://github.com/JacksonDam/32Silicon)
 
 ---
 
@@ -71,68 +71,68 @@ Some experts have questioned whether Cuba's military has the technical capabilit
 
 ---
 
-### 5. 'It's bombs, not thunder': Cubans at home and abroad react
+### 5. Bombs and severed ties: What's next after US strikes on Cuba?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
+The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Trump chose a limited strike on Cuba - but what comes next is unclear
+### 6. Small boat arrivals fell in 2026 - what might be behind the drop?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. At least two dead, several missing in western Germany building collapse
+### 7. Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.
+On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss)
 
 ---
 
-### 8. Asia’s stock markets climb, shrugging off US strikes on Cuba
+### 8. Photos: Protests erupt worldwide in solidarity with Cuba against US strikes
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.
+Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington&#039;s military actions.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss](https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss)
 
 ---
 
-### 9. Thousands flee Sudan border fighting as Ethiopia tensions rise
+### 9. Qatari gas carrier struck by unidentified objects in Strait of Hormuz
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.
+Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss)
 
 ---
 
@@ -146,32 +146,6 @@ UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and re
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
-
----
-
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
-
----
-
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 

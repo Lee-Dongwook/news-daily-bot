@@ -1,73 +1,73 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 16:23:12
+**Last Update:** 2026-12-29 19:52:14
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Sony updates PlayStation privacy policy with AI rules users can't opt out of
+### 1. Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51102198">https://news.ycombinator.com/item?id=51102198</a></p>
-<p>Points: 145</p>
-<p># Comments: 76</p>
+<p>Article URL: <a href="https://github.com/simeronAI/marlin">https://github.com/simeronAI/marlin</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51105330">https://news.ycombinator.com/item?id=51105330</a></p>
+<p>Points: 23</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
+🔗 **Read more:** [https://github.com/simeronAI/marlin](https://github.com/simeronAI/marlin)
 
 ---
 
-### 2. Anthropic removes Claude feature that silently scanned your devices
+### 2. In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51101985">https://news.ycombinator.com/item?id=51101985</a></p>
-<p>Points: 102</p>
-<p># Comments: 45</p>
+<p>Article URL: <a href="https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/">https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51104987">https://news.ycombinator.com/item?id=51104987</a></p>
+<p>Points: 23</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
+🔗 **Read more:** [https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/](https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/)
 
 ---
 
-### 3. Those times the US military tried to shoot down the planet Venus
+### 3. Be careful, you cannot trust vibe coded projects even if they are open source
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51101836">https://news.ycombinator.com/item?id=51101836</a></p>
-<p>Points: 76</p>
-<p># Comments: 12</p>
+<p>Article URL: <a href="https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html">https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51104927">https://news.ycombinator.com/item?id=51104927</a></p>
+<p>Points: 60</p>
+<p># Comments: 41</p>
 
-🔗 **Read more:** [https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)
+🔗 **Read more:** [https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)
 
 ---
 
-### 4. Trump said Cuba's drones and weapons were a threat - what do analysts believe?
+### 4. UK 'can't support' US strikes on Cuba, says Burnham
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
+The prime minister says the UK government has not seen evidence that would justify the US's military action.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -84,7 +84,7 @@ The BBC's Tom Bateman explains what happens next after the US hit a Cuban milita
 
 ---
 
-### 6. Discounter retailer Poundstretcher on brink of administration
+### 6. Discount retailer Poundstretcher on brink of administration
 
 **Source:** BBC
 
@@ -97,42 +97,42 @@ The firm now has 10 business days of breathing room from its creditors as effort
 
 ---
 
-### 7. What ties does Cuba have to Russia and China, and could they act?
+### 7. Finland boosts air defences after shooting down Russian missile
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.
+NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss)
 
 ---
 
-### 8. What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?
+### 8. Chile orders Anglo American to clear spill residue at Los Bronces mine
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.
+Chile&#039;s environment regulator has also reaffirmed a work stoppage of operations at the site until January 15.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss)
 
 ---
 
-### 9. Why has Sudan’s army accused Ethiopia of supporting rebel RSF?
+### 9. Gaza photographer: Wedding photos become reminders of life cut short
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.
+Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss)
 
 ---
 

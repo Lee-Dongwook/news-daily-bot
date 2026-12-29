@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-30T00:23:13+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+            "description": "<p>Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about privacy, surveillanc and censorship.<p>* Time to DeClaude<p>* Unauthorized exfiltration from a testing environment — Google<p>* Check if Claude Desktop's hidden device check ran on your computer<p>* Removing a fraud prevention test from Claude<p>* I'm starting to feel like I need a lawyer present when talking to Claude<p>* OpenRouter for Uncensored Models<p>* Sony updates PlayStation privacy policy with AI rules users can't opt out of<p>* Anthropic removes Claude feature that silently scanned your devices<p>* Fraude – Anthropic Wall of Shame<p>* Every \"rogue AI\" incident was prompted to go rogue</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109643\">https://news.ycombinator.com/item?id=51109643</a></p>\n<p>Points: 12</p>\n<p># Comments: 1</p>",
+            "url": "https://news.ycombinator.com/item?id=51109643",
+            "published": "Tue, 29 Dec 2026 20:40:52 +0000",
+            "fetched": "2026-12-30T00:23:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+            "description": "<p>Article URL: <a href=\"https://www.openwall.com/lists/oss-security/2026/12/29/9\">https://www.openwall.com/lists/oss-security/2026/12/29/9</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109304\">https://news.ycombinator.com/item?id=51109304</a></p>\n<p>Points: 19</p>\n<p># Comments: 4</p>",
+            "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+            "published": "Tue, 29 Dec 2026 20:17:47 +0000",
+            "fetched": "2026-12-30T00:23:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "5.4M Solar Panels",
+            "description": "<p>Article URL: <a href=\"https://tech.marksblogg.com/american-solar-farms-v3.html\">https://tech.marksblogg.com/american-solar-farms-v3.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109261\">https://news.ycombinator.com/item?id=51109261</a></p>\n<p>Points: 7</p>\n<p># Comments: 2</p>",
+            "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+            "published": "Tue, 29 Dec 2026 20:13:52 +0000",
+            "fetched": "2026-12-30T00:23:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+            "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 20:40:58 GMT",
+            "fetched": "2026-12-30T00:23:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+            "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+            "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 15:51:58 GMT",
+            "fetched": "2026-12-30T00:23:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+            "description": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+            "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 16:09:29 GMT",
+            "fetched": "2026-12-30T00:23:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why has Trump attacked Cuba now?",
+            "description": "Western allies say the US strike violates international law.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 20:42:46 +0000",
+            "fetched": "2026-12-30T00:23:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+            "description": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 20:10:37 +0000",
+            "fetched": "2026-12-30T00:23:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+            "description": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 20:01:36 +0000",
+            "fetched": "2026-12-30T00:23:13+03:30"
+        }
+    ]
+}

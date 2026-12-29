@@ -1,64 +1,78 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 19:52:14
+**Last Update:** 2026-12-30 00:23:13
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
+### 1. AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/simeronAI/marlin">https://github.com/simeronAI/marlin</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51105330">https://news.ycombinator.com/item?id=51105330</a></p>
-<p>Points: 23</p>
+<p>Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about privacy, surveillanc and censorship.<p>* Time to DeClaude<p>* Unauthorized exfiltration from a testing environment — Google<p>* Check if Claude Desktop's hidden device check ran on your computer<p>* Removing a fraud prevention test from Claude<p>* I'm starting to feel like I need a lawyer present when talking to Claude<p>* OpenRouter for Uncensored Models<p>* Sony updates PlayStation privacy policy with AI rules users can't opt out of<p>* Anthropic removes Claude feature that silently scanned your devices<p>* Fraude – Anthropic Wall of Shame<p>* Every "rogue AI" incident was prompted to go rogue</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109643">https://news.ycombinator.com/item?id=51109643</a></p>
+<p>Points: 12</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51109643](https://news.ycombinator.com/item?id=51109643)
+
+---
+
+### 2. ConfusedTCP: Linux remote kernel memory corruption on default configuration
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">https://www.openwall.com/lists/oss-security/2026/12/29/9</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109304">https://news.ycombinator.com/item?id=51109304</a></p>
+<p>Points: 19</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://www.openwall.com/lists/oss-security/2026/12/29/9](https://www.openwall.com/lists/oss-security/2026/12/29/9)
+
+---
+
+### 3. 5.4M Solar Panels
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://tech.marksblogg.com/american-solar-farms-v3.html">https://tech.marksblogg.com/american-solar-farms-v3.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109261">https://news.ycombinator.com/item?id=51109261</a></p>
+<p>Points: 7</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://github.com/simeronAI/marlin](https://github.com/simeronAI/marlin)
+🔗 **Read more:** [https://tech.marksblogg.com/american-solar-farms-v3.html](https://tech.marksblogg.com/american-solar-farms-v3.html)
 
 ---
 
-### 2. In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.
+### 4. US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/">https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51104987">https://news.ycombinator.com/item?id=51104987</a></p>
-<p>Points: 23</p>
-<p># Comments: 11</p>
+UN Secretary General António Guterres accused the US of breaching international law with the strike.
 
-🔗 **Read more:** [https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/](https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. Be careful, you cannot trust vibe coded projects even if they are open source
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html">https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51104927">https://news.ycombinator.com/item?id=51104927</a></p>
-<p>Points: 60</p>
-<p># Comments: 41</p>
-
-🔗 **Read more:** [https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)
-
----
-
-### 4. UK 'can't support' US strikes on Cuba, says Burnham
+### 5. UK 'can't support' US strikes on Cuba, says Burnham
 
 **Source:** BBC
 
@@ -71,107 +85,55 @@ The prime minister says the UK government has not seen evidence that would justi
 
 ---
 
-### 5. Bombs and severed ties: What's next after US strikes on Cuba?
+### 6. Snow and ice warnings for parts of UK as colder weather set to arrive
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
+Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Discount retailer Poundstretcher on brink of administration
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Finland boosts air defences after shooting down Russian missile
+### 7. Why has Trump attacked Cuba now?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.
+Western allies say the US strike violates international law.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss)
 
 ---
 
-### 8. Chile orders Anglo American to clear spill residue at Los Bronces mine
+### 8. Argentina raises price of ‘golden passport’ offering investors citizenship
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Chile&#039;s environment regulator has also reaffirmed a work stoppage of operations at the site until January 15.
+Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss)
 
 ---
 
-### 9. Gaza photographer: Wedding photos become reminders of life cut short
+### 9. ‘Hands off Cuba’: Protests continue over US air strikes
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.
+From Japan to Canada, protesters have rallied against US air strikes on Cuba.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone 08P
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
-
----
-
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
-
----
-
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss)
 
 ---
 

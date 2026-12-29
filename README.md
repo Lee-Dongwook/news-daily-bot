@@ -1,74 +1,73 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 00:26:47
+**Last Update:** 2026-12-29 04:01:52
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Linux man-pages are no longer maintained due to lack of funding
+### 1. New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/">https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51093501">https://news.ycombinator.com/item?id=51093501</a></p>
-<p>Points: 65</p>
-<p># Comments: 19</p>
+<p>Article URL: <a href="https://www.petervijeh.com/projects/cuba-strike">https://www.petervijeh.com/projects/cuba-strike</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51095595">https://news.ycombinator.com/item?id=51095595</a></p>
+<p>Points: 87</p>
+<p># Comments: 26</p>
 
-🔗 **Read more:** [https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
+🔗 **Read more:** [https://www.petervijeh.com/projects/cuba-strike](https://www.petervijeh.com/projects/cuba-strike)
 
 ---
 
-### 2. Tell HN: Read more "noob" stories and comments
+### 2. The CIA's Covert Playbook in Cuba: An "Amtrunk" Precedent
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them.<p>Stories from new accounts ("<i>noobs</i>"):<p>https://news.ycombinator.com/noobstories<p>Comments from new accounts:<p>https://news.ycombinator.com/noobcomments</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51093184">https://news.ycombinator.com/item?id=51093184</a></p>
-<p>Points: 15</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent">https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51095482">https://news.ycombinator.com/item?id=51095482</a></p>
+<p>Points: 33</p>
+<p># Comments: 29</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51093184](https://news.ycombinator.com/item?id=51093184)
+🔗 **Read more:** [https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent)
 
 ---
 
-### 3. Old cRPGs on a Cheap Plastic Handheld
+### 3. The recovery of the Morris Worm's original source code, after 38 years
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://max.engineer/miyoo-flip-crpgs">https://max.engineer/miyoo-flip-crpgs</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51093092">https://news.ycombinator.com/item?id=51093092</a></p>
-<p>Points: 15</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51095312">https://news.ycombinator.com/item?id=51095312</a></p>
+<p>Points: 49</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://max.engineer/miyoo-flip-crpgs](https://max.engineer/miyoo-flip-crpgs)
+🔗 **Read more:** [https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 
 ---
 
-### 4. Trump chose a limited strike on Cuba - but what comes next is unclear
+### 4. Trump said Cuba's drones and weapons were a threat - what do analysts believe?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -85,55 +84,55 @@ The Cuban government told its citizens to prepare for a possible US attack for y
 
 ---
 
-### 6. What we know so far about US attack on Cuba
+### 6. Trump chose a limited strike on Cuba - but what comes next is unclear
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Six injured in ‘targeted’ attack at a Sikh temple in California
+### 7. Trump blames Cuba for funding Black Lives Matter protests
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.
+US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss)
 
 ---
 
-### 8. Yemeni army commander leading troops against Houthis killed in Taiz
+### 8. Morocco’s Israel ties face public opposition over Gaza war
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Major-General Hamdi Shukri was described as &#039;leading the battle to break the siege of Taiz&#039; by the Yemeni presidency.
+Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss)
 
 ---
 
-### 9. Experts say US strike on Cuba violates domestic and international law
+### 9. Why did the US attack Cuba?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Congressional Democrats vow action as international law experts call on the international community to condemn.
+Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss)
 
 ---
 

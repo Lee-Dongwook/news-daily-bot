@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 13:08:35
+**Last Update:** 2026-12-30 15:07:55
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. A fast, formally verified, and trustworthy Wasm compiler
+### 1. Show HN: Websites that closed for the holidays for security reasons
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">https://www.adriankrebs.ch/blog/holiday-shutdowns/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51117176">https://news.ycombinator.com/item?id=51117176</a></p>
+<p>Points: 29</p>
+<p># Comments: 11</p>
+
+🔗 **Read more:** [https://www.adriankrebs.ch/blog/holiday-shutdowns/](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
+
+---
+
+### 2. A fast, formally verified, and trustworthy Wasm compiler
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://arxiv.org/abs/2612.42643">https://arxiv.org/abs/2612.42643</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115843">https://news.ycombinator.com/item?id=51115843</a></p>
-<p>Points: 29</p>
-<p># Comments: 3</p>
+<p>Points: 73</p>
+<p># Comments: 22</p>
 
 🔗 **Read more:** [https://arxiv.org/abs/2612.42643](https://arxiv.org/abs/2612.42643)
 
 ---
 
-### 2. Surging electricity investment is transforming life in the global south
+### 3. Surging electricity investment is transforming life in the global south
 
 **Source:** Hacker News
 
@@ -35,26 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south">https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115743">https://news.ycombinator.com/item?id=51115743</a></p>
-<p>Points: 48</p>
-<p># Comments: 30</p>
+<p>Points: 77</p>
+<p># Comments: 100</p>
 
 🔗 **Read more:** [https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
-
----
-
-### 3. Beating Neural Nets with Code
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://trinkle23897.github.io/beating-neural-nets/">https://trinkle23897.github.io/beating-neural-nets/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115249">https://news.ycombinator.com/item?id=51115249</a></p>
-<p>Points: 90</p>
-<p># Comments: 23</p>
-
-🔗 **Read more:** [https://trinkle23897.github.io/beating-neural-nets/](https://trinkle23897.github.io/beating-neural-nets/)
 
 ---
 
@@ -65,7 +65,7 @@
 **Category:** world
 
 **Description:**
-The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in "violation of international law".
+The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
 
@@ -84,55 +84,55 @@ The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distan
 
 ---
 
-### 6. Cubans tell of anxiety over what could follow US strike but voice mixed views of regime
+### 6. New UK-funded French task force to target small boat crossings from remote spots
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
+The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. UN warns heavy rain worsening Gaza crisis as tents flood for second day
+### 7. Bangladesh launches security crackdown after Sheikh Hasina’s failed return
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.
+Authorities say the operation is aimed at eliminating &#039;terrorism&#039; after former PM&#039;s attempted return triggered violence.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss)
 
 ---
 
-### 8. Russian attacks on Ukraine kill at least one, trap miners underground
+### 8. Why Iran has warned South Korea over naval operations near Hormuz
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.
+Iran warns that South Korea will face &#039;consequences&#039; for expanding naval operations to areas nearer its shores.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss)
 
 ---
 
-### 9. Mongolia names 11-year-old boy as its highest Buddhist leader
+### 9. Amsterdam protesters condemn US military strikes on Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.
+Amsterdam became the latest city to see protests against US military intervention in Cuba
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss)
 
 ---
 

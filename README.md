@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 02:28:44
+**Last Update:** 2026-12-31 03:20:27
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** BBC, Al Jazeera, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. NIST – Cryptographic Algorithm Transitions
+### 1. How to Install Anubis on SteamOS
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">https://xeiaso.net/blog/2026/anubis-steam-deck/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125868">https://news.ycombinator.com/item?id=51125868</a></p>
+<p>Points: 22</p>
+<p># Comments: 8</p>
+
+🔗 **Read more:** [https://xeiaso.net/blog/2026/anubis-steam-deck/](https://xeiaso.net/blog/2026/anubis-steam-deck/)
+
+---
+
+### 2. A Forge for Fossil Repositories
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://zeitforge.app/r/dmestas/quarry">https://zeitforge.app/r/dmestas/quarry</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125759">https://news.ycombinator.com/item?id=51125759</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://zeitforge.app/r/dmestas/quarry](https://zeitforge.app/r/dmestas/quarry)
+
+---
+
+### 3. NIST – Cryptographic Algorithm Transitions
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://csrc.nist.gov/projects/crypto-transitions">https://csrc.nist.gov/projects/crypto-transitions</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125724">https://news.ycombinator.com/item?id=51125724</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>Points: 106</p>
+<p># Comments: 23</p>
 
 🔗 **Read more:** [https://csrc.nist.gov/projects/crypto-transitions](https://csrc.nist.gov/projects/crypto-transitions)
-
----
-
-### 2. Running Windows NT on a PlayStation 2
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://rgsilva.com/blog/ps2-nt/">https://rgsilva.com/blog/ps2-nt/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125610">https://news.ycombinator.com/item?id=51125610</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://rgsilva.com/blog/ps2-nt/](https://rgsilva.com/blog/ps2-nt/)
-
----
-
-### 3. USG Follow-Up Joint Statement on Post Quantum Cryptography
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125217">https://news.ycombinator.com/item?id=51125217</a></p>
-<p>Points: 41</p>
-<p># Comments: 8</p>
-
-🔗 **Read more:** [https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
 
 ---
 
@@ -97,42 +97,42 @@ The New Year truce, which is due to remain in place until the evening of 1 Janua
 
 ---
 
-### 7. Sudan presents UN with evidence of drone attacks from Ethiopia
+### 7. Israeli president condemns racism after attacks on Palestinian citizens
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.
+Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss)
 
 ---
 
-### 8. ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel
+### 8. Liverpool come back to rout 10-man Aston Villa 5-2 in thriller
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.
+Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings&#039;s dismissal late in the first half.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss)
 
 ---
 
-### 9. Will the US strike on Cuba bolster China’s claim on Taiwan?
+### 9. How are Cubans reacting to the US attack on Havana?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Trump seems to have thrown his weight behind Beijing on the issue.
+Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss)
 
 ---
 

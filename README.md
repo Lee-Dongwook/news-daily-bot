@@ -1,72 +1,71 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 06:48:05
+**Last Update:** 2026-12-30 13:08:35
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC, NASA
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months
+### 1. A fast, formally verified, and trustworthy Wasm compiler
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://soullessmusic.com/articles/biggest-ai-artists-december-2026">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51113632">https://news.ycombinator.com/item?id=51113632</a></p>
-<p>Points: 9</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://arxiv.org/abs/2612.42643">https://arxiv.org/abs/2612.42643</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115843">https://news.ycombinator.com/item?id=51115843</a></p>
+<p>Points: 29</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://soullessmusic.com/articles/biggest-ai-artists-december-2026](https://soullessmusic.com/articles/biggest-ai-artists-december-2026)
+🔗 **Read more:** [https://arxiv.org/abs/2612.42643](https://arxiv.org/abs/2612.42643)
 
 ---
 
-### 2. Show HN: VG – A heterogeneous parallel language for CPUs and GPUs
+### 2. Surging electricity investment is transforming life in the global south
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.<p>At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by argument, and easily enough to use, at least easier than vulkan. I really think exiting GPU programming model always ask users to determine something they don't need. VG is tring to make programmer just focus on algorithms, other questions like where needs sync and which datas should keep in VRAM, are more naturally to be answered by the complier.<p>So VG attempt to clearly define parallel semantics to make complier knows what is the best way to organize data storage and execution process. Changing how a matrix is   accessed, the compiler can re-evaluate its physical layout; breaking a single function into multiple functions, the compiler can re-combine the underlying computations; using computation results for rendering, the compiler can manage resource binding and sync; repeatedly calling the same function each loop, the compiler can determine which results can be reused. Writing CPU/GPU codes in one language is more like a "Free gift" now.<p>Of course VG is still a long way from fully achieving this goal, sometimes it just perform closly to CUDA or Taichi, sometimes it's even slower. But I am still tring to balance the good habbit of coding an high performance computing, HPC shouldn't be such hard in codes.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51113247">https://news.ycombinator.com/item?id=51113247</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south">https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115743">https://news.ycombinator.com/item?id=51115743</a></p>
+<p>Points: 48</p>
+<p># Comments: 30</p>
 
-🔗 **Read more:** [https://github.com/Kaiyao-Ge/vg-api](https://github.com/Kaiyao-Ge/vg-api)
+🔗 **Read more:** [https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
 
 ---
 
-### 3. ChatGPT is not your friend
+### 3. Beating Neural Nets with Code
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html">http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51112813">https://news.ycombinator.com/item?id=51112813</a></p>
-<p>Points: 93</p>
-<p># Comments: 93</p>
+<p>Article URL: <a href="https://trinkle23897.github.io/beating-neural-nets/">https://trinkle23897.github.io/beating-neural-nets/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115249">https://news.ycombinator.com/item?id=51115249</a></p>
+<p>Points: 90</p>
+<p># Comments: 23</p>
 
-🔗 **Read more:** [http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)
+🔗 **Read more:** [https://trinkle23897.github.io/beating-neural-nets/](https://trinkle23897.github.io/beating-neural-nets/)
 
 ---
 
-### 4. US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
+### 4. Trump says US talking to Cuba 'on daily basis' after strikes
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-UN Secretary General António Guterres accused the US of breaching international law with the strike.
+The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in "violation of international law".
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
 
@@ -85,55 +84,55 @@ The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distan
 
 ---
 
-### 6. UK 'can't support' US strikes on Cuba, says Burnham
+### 6. Cubans tell of anxiety over what could follow US strike but voice mixed views of regime
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister says the UK government has not seen evidence that would justify the US's military action.
+The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Trump says Rubio holding daily talks with Cuba after US strikes
+### 7. UN warns heavy rain worsening Gaza crisis as tents flood for second day
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.
+Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss)
 
 ---
 
-### 8. Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports
+### 8. Russian attacks on Ukraine kill at least one, trap miners underground
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.
+Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss)
 
 ---
 
-### 9. Nigerian presidential candidate pledges to restore fuel subsidies
+### 9. Mongolia names 11-year-old boy as its highest Buddhist leader
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria&#039;s election.
+An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss)
 
 ---
 

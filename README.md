@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 21:20:40
+**Last Update:** 2026-12-31 02:28:44
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC, NASA
+**Sources:** NASA, BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. 'Artificial' Is the True, Terrifying Sequel to 'The Social Network'
+### 1. NIST – Cryptographic Algorithm Transitions
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.gq.com/story/artificial-movie-the-social-network">https://www.gq.com/story/artificial-movie-the-social-network</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51121539">https://news.ycombinator.com/item?id=51121539</a></p>
-<p>Points: 7</p>
+<p>Article URL: <a href="https://csrc.nist.gov/projects/crypto-transitions">https://csrc.nist.gov/projects/crypto-transitions</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125724">https://news.ycombinator.com/item?id=51125724</a></p>
+<p>Points: 4</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.gq.com/story/artificial-movie-the-social-network](https://www.gq.com/story/artificial-movie-the-social-network)
+🔗 **Read more:** [https://csrc.nist.gov/projects/crypto-transitions](https://csrc.nist.gov/projects/crypto-transitions)
 
 ---
 
-### 2. Embracing USB-C
+### 2. Running Windows NT on a PlayStation 2
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://chuck.is/usb-c/">https://chuck.is/usb-c/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51121362">https://news.ycombinator.com/item?id=51121362</a></p>
-<p>Points: 22</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://rgsilva.com/blog/ps2-nt/">https://rgsilva.com/blog/ps2-nt/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125610">https://news.ycombinator.com/item?id=51125610</a></p>
+<p>Points: 3</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://chuck.is/usb-c/](https://chuck.is/usb-c/)
+🔗 **Read more:** [https://rgsilva.com/blog/ps2-nt/](https://rgsilva.com/blog/ps2-nt/)
 
 ---
 
-### 3. Ladybird is now available for Windows
+### 3. USG Follow-Up Joint Statement on Post Quantum Cryptography
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://ladybird.org/posts/windows-alpha/">https://ladybird.org/posts/windows-alpha/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51120999">https://news.ycombinator.com/item?id=51120999</a></p>
-<p>Points: 267</p>
-<p># Comments: 98</p>
+<p>Article URL: <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125217">https://news.ycombinator.com/item?id=51125217</a></p>
+<p>Points: 41</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://ladybird.org/posts/windows-alpha/](https://ladybird.org/posts/windows-alpha/)
+🔗 **Read more:** [https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
 
 ---
 
-### 4. Cuba 'will not kneel before the empire', President Díaz-Canel says
+### 4. Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
+Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack
+### 5. Mums who pushed for online safety changes get New Year Honours
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
+Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
+### 6. Second 48-hour ceasefire between Ukraine and Russia takes effect
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
+The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Spain’s king nominates right-wing leader to face parliamentary PM vote
+### 7. Sudan presents UN with evidence of drone attacks from Ethiopia
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party&#039;s candidate.
+Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss)
 
 ---
 
-### 8. Aston Villa vs Liverpool LIVE: Premier League
+### 8. ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.
+The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss)
 
 ---
 
-### 9. Record crises, eroding rules: Is the world becoming more unstable?
+### 9. Will the US strike on Cuba bolster China’s claim on Taiwan?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.
+Trump seems to have thrown his weight behind Beijing on the issue.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss)
 
 ---
 

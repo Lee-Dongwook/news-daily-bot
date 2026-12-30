@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-31T02:28:44+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "NIST – Cryptographic Algorithm Transitions",
+            "description": "<p>Article URL: <a href=\"https://csrc.nist.gov/projects/crypto-transitions\">https://csrc.nist.gov/projects/crypto-transitions</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125724\">https://news.ycombinator.com/item?id=51125724</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://csrc.nist.gov/projects/crypto-transitions",
+            "published": "Wed, 30 Dec 2026 22:47:32 +0000",
+            "fetched": "2026-12-31T02:28:44+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Running Windows NT on a PlayStation 2",
+            "description": "<p>Article URL: <a href=\"https://rgsilva.com/blog/ps2-nt/\">https://rgsilva.com/blog/ps2-nt/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125610\">https://news.ycombinator.com/item?id=51125610</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://rgsilva.com/blog/ps2-nt/",
+            "published": "Wed, 30 Dec 2026 22:37:27 +0000",
+            "fetched": "2026-12-31T02:28:44+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+            "description": "<p>Article URL: <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/\">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125217\">https://news.ycombinator.com/item?id=51125217</a></p>\n<p>Points: 41</p>\n<p># Comments: 8</p>",
+            "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+            "published": "Wed, 30 Dec 2026 22:10:02 +0000",
+            "fetched": "2026-12-31T02:28:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+            "description": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+            "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 22:30:05 GMT",
+            "fetched": "2026-12-31T02:28:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Mums who pushed for online safety changes get New Year Honours",
+            "description": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+            "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 22:32:39 GMT",
+            "fetched": "2026-12-31T02:28:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+            "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 21:03:27 GMT",
+            "fetched": "2026-12-31T02:28:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+            "description": "Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 21:48:32 +0000",
+            "fetched": "2026-12-31T02:28:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+            "description": "The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 21:02:50 +0000",
+            "fetched": "2026-12-31T02:28:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+            "description": "Trump seems to have thrown his weight behind Beijing on the issue.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 21:00:10 +0000",
+            "fetched": "2026-12-31T02:28:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-31T02:28:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-31T02:28:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-31T02:28:44+03:30"
+        }
+    ]
+}

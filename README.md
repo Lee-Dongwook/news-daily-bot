@@ -1,155 +1,142 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 15:07:55
+**Last Update:** 2026-12-30 21:20:40
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** Al Jazeera, Hacker News, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: Websites that closed for the holidays for security reasons
+### 1. 'Artificial' Is the True, Terrifying Sequel to 'The Social Network'
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">https://www.adriankrebs.ch/blog/holiday-shutdowns/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51117176">https://news.ycombinator.com/item?id=51117176</a></p>
-<p>Points: 29</p>
-<p># Comments: 11</p>
+<p>Article URL: <a href="https://www.gq.com/story/artificial-movie-the-social-network">https://www.gq.com/story/artificial-movie-the-social-network</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51121539">https://news.ycombinator.com/item?id=51121539</a></p>
+<p>Points: 7</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.adriankrebs.ch/blog/holiday-shutdowns/](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
+🔗 **Read more:** [https://www.gq.com/story/artificial-movie-the-social-network](https://www.gq.com/story/artificial-movie-the-social-network)
 
 ---
 
-### 2. A fast, formally verified, and trustworthy Wasm compiler
+### 2. Embracing USB-C
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2612.42643">https://arxiv.org/abs/2612.42643</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115843">https://news.ycombinator.com/item?id=51115843</a></p>
-<p>Points: 73</p>
-<p># Comments: 22</p>
+<p>Article URL: <a href="https://chuck.is/usb-c/">https://chuck.is/usb-c/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51121362">https://news.ycombinator.com/item?id=51121362</a></p>
+<p>Points: 22</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://arxiv.org/abs/2612.42643](https://arxiv.org/abs/2612.42643)
+🔗 **Read more:** [https://chuck.is/usb-c/](https://chuck.is/usb-c/)
 
 ---
 
-### 3. Surging electricity investment is transforming life in the global south
+### 3. Ladybird is now available for Windows
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south">https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115743">https://news.ycombinator.com/item?id=51115743</a></p>
-<p>Points: 77</p>
-<p># Comments: 100</p>
+<p>Article URL: <a href="https://ladybird.org/posts/windows-alpha/">https://ladybird.org/posts/windows-alpha/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51120999">https://news.ycombinator.com/item?id=51120999</a></p>
+<p>Points: 267</p>
+<p># Comments: 98</p>
 
-🔗 **Read more:** [https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
+🔗 **Read more:** [https://ladybird.org/posts/windows-alpha/](https://ladybird.org/posts/windows-alpha/)
 
 ---
 
-### 4. Trump says US talking to Cuba 'on daily basis' after strikes
+### 4. Cuba 'will not kneel before the empire', President Díaz-Canel says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".
+The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Cuba backlash at UN meeting puts distance between US and European allies
+### 5. Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
+The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. New UK-funded French task force to target small boat crossings from remote spots
+### 6. Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The unit has been created to stop boats in remote areas amid fears that gangs will move operations.
+The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Bangladesh launches security crackdown after Sheikh Hasina’s failed return
+### 7. Spain’s king nominates right-wing leader to face parliamentary PM vote
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Authorities say the operation is aimed at eliminating &#039;terrorism&#039; after former PM&#039;s attempted return triggered violence.
+The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party&#039;s candidate.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss)
 
 ---
 
-### 8. Why Iran has warned South Korea over naval operations near Hormuz
+### 8. Aston Villa vs Liverpool LIVE: Premier League
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran warns that South Korea will face &#039;consequences&#039; for expanding naval operations to areas nearer its shores.
+Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss)
 
 ---
 
-### 9. Amsterdam protesters condemn US military strikes on Cuba
+### 9. Record crises, eroding rules: Is the world becoming more unstable?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Amsterdam became the latest city to see protests against US military intervention in Cuba
+After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone 08P
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+🔗 **Read more:** [https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss)
 
 ---
 
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+### 10. Prescribed Fire Rx Newton 0510, Newton, Texas
 
 **Source:** NASA
 
@@ -162,7 +149,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 11. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 
@@ -172,6 +159,19 @@ Natural event: Wildfires
 Natural event: Wildfires
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+
+---
+
+### 12. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
 
 ---
 

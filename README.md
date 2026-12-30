@@ -1,16 +1,49 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 05:29:26
+**Last Update:** 2026-12-30 06:48:05
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** Al Jazeera, Hacker News, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. ChatGPT is not your friend
+### 1. AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://soullessmusic.com/articles/biggest-ai-artists-december-2026">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51113632">https://news.ycombinator.com/item?id=51113632</a></p>
+<p>Points: 9</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://soullessmusic.com/articles/biggest-ai-artists-december-2026](https://soullessmusic.com/articles/biggest-ai-artists-december-2026)
+
+---
+
+### 2. Show HN: VG – A heterogeneous parallel language for CPUs and GPUs
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.<p>At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by argument, and easily enough to use, at least easier than vulkan. I really think exiting GPU programming model always ask users to determine something they don't need. VG is tring to make programmer just focus on algorithms, other questions like where needs sync and which datas should keep in VRAM, are more naturally to be answered by the complier.<p>So VG attempt to clearly define parallel semantics to make complier knows what is the best way to organize data storage and execution process. Changing how a matrix is   accessed, the compiler can re-evaluate its physical layout; breaking a single function into multiple functions, the compiler can re-combine the underlying computations; using computation results for rendering, the compiler can manage resource binding and sync; repeatedly calling the same function each loop, the compiler can determine which results can be reused. Writing CPU/GPU codes in one language is more like a "Free gift" now.<p>Of course VG is still a long way from fully achieving this goal, sometimes it just perform closly to CUDA or Taichi, sometimes it's even slower. But I am still tring to balance the good habbit of coding an high performance computing, HPC shouldn't be such hard in codes.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51113247">https://news.ycombinator.com/item?id=51113247</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://github.com/Kaiyao-Ge/vg-api](https://github.com/Kaiyao-Ge/vg-api)
+
+---
+
+### 3. ChatGPT is not your friend
 
 **Source:** Hacker News
 
@@ -19,42 +52,10 @@
 **Description:**
 <p>Article URL: <a href="http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html">http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51112813">https://news.ycombinator.com/item?id=51112813</a></p>
-<p>Points: 20</p>
-<p># Comments: 7</p>
+<p>Points: 93</p>
+<p># Comments: 93</p>
 
 🔗 **Read more:** [http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)
-
----
-
-### 2. Oooops they did it again
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6">https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51112272">https://news.ycombinator.com/item?id=51112272</a></p>
-<p>Points: 18</p>
-<p># Comments: 5</p>
-
-🔗 **Read more:** [https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
-
----
-
-### 3. Happy 17th Birthday to Krebsonsecurity.com
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51111927">https://news.ycombinator.com/item?id=51111927</a></p>
-<p>Points: 110</p>
-<p># Comments: 6</p>
-
-🔗 **Read more:** [https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
 
 ---
 
@@ -71,7 +72,20 @@ UN Secretary General António Guterres accused the US of breaching international
 
 ---
 
-### 5. UK 'can't support' US strikes on Cuba, says Burnham
+### 5. Cuba backlash at UN meeting puts distance between US and European allies
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. UK 'can't support' US strikes on Cuba, says Burnham
 
 **Source:** BBC
 
@@ -84,55 +98,42 @@ The prime minister says the UK government has not seen evidence that would justi
 
 ---
 
-### 6. Google says cutting-edge AI code stolen in Christmas hack
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro
+### 7. Trump says Rubio holding daily talks with Cuba after US strikes
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro&#039;s tenure.
+Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss)
 
 ---
 
-### 8. Muslims in German town to lose prayer space after AfD resolution
+### 8. Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Velten&#039;s Muslim and Christian leaders criticise the town council&#039;s decision to drop the group&#039;s prayer lease.
+Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss)
 
 ---
 
-### 9. ‘Keeps hope alive’: A year of seeking accountability for US foreign policy
+### 9. Nigerian presidential candidate pledges to restore fuel subsidies
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.
+Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria&#039;s election.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss)
 
 ---
 

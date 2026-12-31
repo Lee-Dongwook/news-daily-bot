@@ -1,90 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 11:16:11
+**Last Update:** 2026-12-31 19:01:27
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, NASA, Hacker News
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Request Your Claude Data
+### 1. ChatGPT Desktop uploads local code with training and analytics off
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://declauding.org/">https://declauding.org/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51128612">https://news.ycombinator.com/item?id=51128612</a></p>
-<p>Points: 232</p>
-<p># Comments: 33</p>
+<p>Article URL: <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133672">https://news.ycombinator.com/item?id=51133672</a></p>
+<p>Points: 32</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://declauding.org/](https://declauding.org/)
+🔗 **Read more:** [https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
 
 ---
 
-### 2. We live in a poorly written sci-fi movie
+### 2. Niri 26.12 Released
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://galshaya.com/sci-fi">https://galshaya.com/sci-fi</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51128534">https://news.ycombinator.com/item?id=51128534</a></p>
-<p>Points: 110</p>
-<p># Comments: 50</p>
+<p>Article URL: <a href="https://lwn.net/Articles/1117144/">https://lwn.net/Articles/1117144/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133629">https://news.ycombinator.com/item?id=51133629</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://galshaya.com/sci-fi](https://galshaya.com/sci-fi)
+🔗 **Read more:** [https://lwn.net/Articles/1117144/](https://lwn.net/Articles/1117144/)
 
 ---
 
-### 3. Computer, Please
+### 3. Home Assistant, beyond the light switch
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://computerplease.dev/">https://computerplease.dev/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51127216">https://news.ycombinator.com/item?id=51127216</a></p>
-<p>Points: 156</p>
-<p># Comments: 46</p>
+<p>Article URL: <a href="https://dr-knz.net/ha/">https://dr-knz.net/ha/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133521">https://news.ycombinator.com/item?id=51133521</a></p>
+<p>Points: 5</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://computerplease.dev/](https://computerplease.dev/)
+🔗 **Read more:** [https://dr-knz.net/ha/](https://dr-knz.net/ha/)
 
 ---
 
-### 4. Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list
+### 4. At least 31 dead and dozens missing after avalanche buries Kashmir village
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
+Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. Mums who campaigned for social media age restrictions get honours
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Trump signs legislation to ban Chinese cars from US market
+### 5. Trump signs legislation to ban Chinese cars from US market
 
 **Source:** BBC
 
@@ -97,42 +84,55 @@ The measure, one of the biggest motor industry actions by Washington in decades,
 
 ---
 
-### 7. Bus crash in eastern Turkiye kills at least 23 people, injures 25
+### 6. Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Bus plunged off a highway in the Tortum district of Erzurum province and overturned.
+Following the US airstrikes on Cuba, people on the island worry about what may lie in store.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. On the streets of Sudan, hopes of unity fade as war barrels into 2027
+### 7. New report on Epstein abuses at his Zorro Ranch: Key takeaways
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sudanese families want to return home, reopen businesses, and get their children back to school.
+Revelations include that Epstein exploited sex offender registry loopholes.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss](https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss)
 
 ---
 
-### 9. Man United end year on a high as confidence returns with back-to-back wins
+### 8. Iraq to Sudan: 27 Al Jazeera journalists killed since 1996
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.
+Iraq to Sudan: 27 Al Jazeera journalists killed since 1996
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss)
+
+---
+
+### 9. Why was JD Vance missing when Trump announced the Cuba strikes?
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Trump, Rubio and Hegseth have all defended Monday&#039;s attack, but the vice president has stayed out of public view.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss)
 
 ---
 

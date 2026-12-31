@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 19:01:27
+**Last Update:** 2026-12-31 19:34:59
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. ChatGPT Desktop uploads local code with training and analytics off
+### 1. OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/">https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133791">https://news.ycombinator.com/item?id=51133791</a></p>
+<p>Points: 28</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/)
+
+---
+
+### 2. Titanium Cutting Boards Tested – Worst for Knife Dulling
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/">https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133761">https://news.ycombinator.com/item?id=51133761</a></p>
+<p>Points: 13</p>
+<p># Comments: 15</p>
+
+🔗 **Read more:** [https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/](https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/)
+
+---
+
+### 3. ChatGPT Desktop uploads local code with training and analytics off
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133672">https://news.ycombinator.com/item?id=51133672</a></p>
-<p>Points: 32</p>
-<p># Comments: 11</p>
+<p>Points: 237</p>
+<p># Comments: 93</p>
 
 🔗 **Read more:** [https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
-
----
-
-### 2. Niri 26.12 Released
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://lwn.net/Articles/1117144/">https://lwn.net/Articles/1117144/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133629">https://news.ycombinator.com/item?id=51133629</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://lwn.net/Articles/1117144/](https://lwn.net/Articles/1117144/)
-
----
-
-### 3. Home Assistant, beyond the light switch
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://dr-knz.net/ha/">https://dr-knz.net/ha/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51133521">https://news.ycombinator.com/item?id=51133521</a></p>
-<p>Points: 5</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://dr-knz.net/ha/](https://dr-knz.net/ha/)
 
 ---
 

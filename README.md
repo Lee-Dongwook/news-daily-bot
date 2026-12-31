@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 04:25:39
+**Last Update:** 2026-12-31 10:27:39
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC, NASA
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. The Most Important Question of the Post-AI Era
+### 1. Request Your Claude Data
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote">https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51126021">https://news.ycombinator.com/item?id=51126021</a></p>
-<p>Points: 16</p>
-<p># Comments: 8</p>
+<p>Article URL: <a href="https://declauding.org/">https://declauding.org/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51128612">https://news.ycombinator.com/item?id=51128612</a></p>
+<p>Points: 216</p>
+<p># Comments: 23</p>
 
-🔗 **Read more:** [https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote](https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote)
+🔗 **Read more:** [https://declauding.org/](https://declauding.org/)
 
 ---
 
-### 2. How to install Anubis on SteamOS
+### 2. We live in a poorly written sci-fi movie
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">https://xeiaso.net/blog/2026/anubis-steam-deck/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125868">https://news.ycombinator.com/item?id=51125868</a></p>
-<p>Points: 38</p>
-<p># Comments: 16</p>
+<p>Article URL: <a href="https://galshaya.com/sci-fi">https://galshaya.com/sci-fi</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51128534">https://news.ycombinator.com/item?id=51128534</a></p>
+<p>Points: 96</p>
+<p># Comments: 37</p>
 
-🔗 **Read more:** [https://xeiaso.net/blog/2026/anubis-steam-deck/](https://xeiaso.net/blog/2026/anubis-steam-deck/)
+🔗 **Read more:** [https://galshaya.com/sci-fi](https://galshaya.com/sci-fi)
 
 ---
 
-### 3. NIST – Cryptographic Algorithm Transitions
+### 3. Computer, Please
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://csrc.nist.gov/projects/crypto-transitions">https://csrc.nist.gov/projects/crypto-transitions</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125724">https://news.ycombinator.com/item?id=51125724</a></p>
-<p>Points: 223</p>
-<p># Comments: 89</p>
+<p>Article URL: <a href="https://computerplease.dev/">https://computerplease.dev/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51127216">https://news.ycombinator.com/item?id=51127216</a></p>
+<p>Points: 134</p>
+<p># Comments: 43</p>
 
-🔗 **Read more:** [https://csrc.nist.gov/projects/crypto-transitions](https://csrc.nist.gov/projects/crypto-transitions)
+🔗 **Read more:** [https://computerplease.dev/](https://computerplease.dev/)
 
 ---
 
@@ -65,13 +65,13 @@
 **Category:** world
 
 **Description:**
-Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.
+Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Mums who pushed for online safety changes get New Year Honours
+### 5. Mums who pushed for online safety changes get honours
 
 **Source:** BBC
 
@@ -84,55 +84,55 @@ Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their
 
 ---
 
-### 6. Second 48-hour ceasefire between Ukraine and Russia takes effect
+### 6. Trump signs legislation to ban Chinese cars from US market
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. California hit with record breaking storm, impacting millions
+### 7. Israel killed one Palestinian every six hours in 2026, B’Tselem says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A powerful winter storm is battering California, bringing blizzards and flash floods.
+Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss)
 
 ---
 
-### 8. Why does Gadarif matter in Sudan’s war?
+### 8. Why is Palestine uniting football’s fiercest rivals?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Its farms, grain reserves and border location give Gadarif major economic and military importance.
+From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss)
 
 ---
 
-### 9. Hong Kong lights up skies with its largest-ever drone show
+### 9. I study war for a living. Here’s why I’m hopeful about 2027
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.
+The world is at war. But that’s not the whole story.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss)
 
 ---
 

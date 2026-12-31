@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-31T11:16:11+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Request Your Claude Data",
+            "description": "<p>Article URL: <a href=\"https://declauding.org/\">https://declauding.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51128612\">https://news.ycombinator.com/item?id=51128612</a></p>\n<p>Points: 232</p>\n<p># Comments: 33</p>",
+            "url": "https://declauding.org/",
+            "published": "Thu, 31 Dec 2026 04:22:03 +0000",
+            "fetched": "2026-12-31T11:16:11+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "We live in a poorly written sci-fi movie",
+            "description": "<p>Article URL: <a href=\"https://galshaya.com/sci-fi\">https://galshaya.com/sci-fi</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51128534\">https://news.ycombinator.com/item?id=51128534</a></p>\n<p>Points: 110</p>\n<p># Comments: 50</p>",
+            "url": "https://galshaya.com/sci-fi",
+            "published": "Thu, 31 Dec 2026 04:10:11 +0000",
+            "fetched": "2026-12-31T11:16:11+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Computer, Please",
+            "description": "<p>Article URL: <a href=\"https://computerplease.dev/\">https://computerplease.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51127216\">https://news.ycombinator.com/item?id=51127216</a></p>\n<p>Points: 156</p>\n<p># Comments: 46</p>",
+            "url": "https://computerplease.dev/",
+            "published": "Thu, 31 Dec 2026 01:19:32 +0000",
+            "fetched": "2026-12-31T11:16:11+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+            "description": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
+            "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 23:56:58 GMT",
+            "fetched": "2026-12-31T11:16:11+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Mums who campaigned for social media age restrictions get honours",
+            "description": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+            "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 22:32:39 GMT",
+            "fetched": "2026-12-31T11:16:11+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 07:20:23 GMT",
+            "fetched": "2026-12-31T11:16:11+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+            "description": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 07:17:31 +0000",
+            "fetched": "2026-12-31T11:16:11+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+            "description": "Sudanese families want to return home, reopen businesses, and get their children back to school.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 07:14:10 +0000",
+            "fetched": "2026-12-31T11:16:11+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Man United end year on a high as confidence returns with back-to-back wins",
+            "description": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.",
+            "url": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 07:10:20 +0000",
+            "fetched": "2026-12-31T11:16:11+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-31T11:16:11+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-31T11:16:11+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-31T11:16:11+03:30"
+        }
+    ]
+}

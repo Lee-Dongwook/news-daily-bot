@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 10:27:39
+**Last Update:** 2026-12-31 11:16:11
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** BBC, Al Jazeera, NASA, Hacker News
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://declauding.org/">https://declauding.org/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51128612">https://news.ycombinator.com/item?id=51128612</a></p>
-<p>Points: 216</p>
-<p># Comments: 23</p>
+<p>Points: 232</p>
+<p># Comments: 33</p>
 
 🔗 **Read more:** [https://declauding.org/](https://declauding.org/)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://galshaya.com/sci-fi">https://galshaya.com/sci-fi</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51128534">https://news.ycombinator.com/item?id=51128534</a></p>
-<p>Points: 96</p>
-<p># Comments: 37</p>
+<p>Points: 110</p>
+<p># Comments: 50</p>
 
 🔗 **Read more:** [https://galshaya.com/sci-fi](https://galshaya.com/sci-fi)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://computerplease.dev/">https://computerplease.dev/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51127216">https://news.ycombinator.com/item?id=51127216</a></p>
-<p>Points: 134</p>
-<p># Comments: 43</p>
+<p>Points: 156</p>
+<p># Comments: 46</p>
 
 🔗 **Read more:** [https://computerplease.dev/](https://computerplease.dev/)
 
@@ -71,7 +71,7 @@ Also being recognised are Winter Olympians, comedian Sarah Millican, musician Go
 
 ---
 
-### 5. Mums who pushed for online safety changes get honours
+### 5. Mums who campaigned for social media age restrictions get honours
 
 **Source:** BBC
 
@@ -97,42 +97,42 @@ The measure, one of the biggest motor industry actions by Washington in decades,
 
 ---
 
-### 7. Israel killed one Palestinian every six hours in 2026, B’Tselem says
+### 7. Bus crash in eastern Turkiye kills at least 23 people, injures 25
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.
+Bus plunged off a highway in the Tortum district of Erzurum province and overturned.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss)
 
 ---
 
-### 8. Why is Palestine uniting football’s fiercest rivals?
+### 8. On the streets of Sudan, hopes of unity fade as war barrels into 2027
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.
+Sudanese families want to return home, reopen businesses, and get their children back to school.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss)
 
 ---
 
-### 9. I study war for a living. Here’s why I’m hopeful about 2027
+### 9. Man United end year on a high as confidence returns with back-to-back wins
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The world is at war. But that’s not the whole story.
+Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss)
 
 ---
 

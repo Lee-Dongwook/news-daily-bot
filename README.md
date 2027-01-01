@@ -1,64 +1,82 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-01 15:48:47
+**Last Update:** 2027-01-01 23:41:10
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling
+### 1. Tell HN: Cloudflare took our platform offline over one customer's phishing
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/ianchitdas/Cadence">https://github.com/ianchitdas/Cadence</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51145206">https://news.ycombinator.com/item?id=51145206</a></p>
-<p>Points: 9</p>
-<p># Comments: 0</p>
+<p>I run Checkout Page, a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain.<p>On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkout, our dashboard and our API to go offline.<p>Trying to figure out what happened, I found an abuse report in our Cloudflare account. A single user created a store that impersonates a health ministry login page.<p>Cloudflare emailed us on December 23, but I missed that email over Christmas. There was no other correspondence since.<p>Once I found the reports on January 1 17:25 UTC, we disabled the account immediately.<p>However I can't find a way to reach anyone who can lift the hold:<p>- Enterprise phone support said Trust & Safety is ran as a completely separate department and couldn't help
+- I've emailed the abuse team and have no reply yet.
+- I can't transfer the domain away, because the hold blocks transfers.
+- I can't redirect anyone, because the domain doesn't resolve.<p>I'm not arguing that they should have ignored phishing, but taking down our entire platform over a single page is unbelievable.<p>If anyone here works at Cloudflare, the abuse reports are 57f6b12bf0b56615 and 9051b0c86db8764b. I'd be grateful if someone could take a look.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51150910">https://news.ycombinator.com/item?id=51150910</a></p>
+<p>Points: 24</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://github.com/ianchitdas/Cadence](https://github.com/ianchitdas/Cadence)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51150910](https://news.ycombinator.com/item?id=51150910)
 
 ---
 
-### 2. A toy phone sold on Amazon had a hidden program in it to check in and send texts
+### 2. Tell HN: Travis CI shutting down by July 2027
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home">https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51144190">https://news.ycombinator.com/item?id=51144190</a></p>
+<p>I've been using Travis CI for a while now. Yesterday I got this notification:<p>Dear Customer,<p>First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.<p>The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform.<p>The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51150413">https://news.ycombinator.com/item?id=51150413</a></p>
 <p>Points: 92</p>
-<p># Comments: 28</p>
+<p># Comments: 22</p>
 
-🔗 **Read more:** [https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51150413](https://news.ycombinator.com/item?id=51150413)
 
 ---
 
-### 3. Codex Desktop sends raw Git diffs to analytics with analytics disabled
+### 3. OoOpsie: A new project from Matt Godbolt
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/openai/codex/issues/71902">https://github.com/openai/codex/issues/71902</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51143884">https://news.ycombinator.com/item?id=51143884</a></p>
-<p>Points: 477</p>
-<p># Comments: 120</p>
+<p>Article URL: <a href="https://ooopsie.dev/#program=sum-array">https://ooopsie.dev/#program=sum-array</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51150192">https://news.ycombinator.com/item?id=51150192</a></p>
+<p>Points: 144</p>
+<p># Comments: 27</p>
 
-🔗 **Read more:** [https://github.com/openai/codex/issues/71902](https://github.com/openai/codex/issues/71902)
+🔗 **Read more:** [https://ooopsie.dev/#program=sum-array](https://ooopsie.dev/#program=sum-array)
 
 ---
 
-### 4. Energy bills rise for millions as price cap jumps by 26%
+### 4. Storm Eric brings snow and ice for parts of the UK
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Energy bills rise for millions as price cap jumps by 26%
 
 **Source:** BBC
 
@@ -71,68 +89,55 @@ Regulator Ofgem's new price cap has now taken effect, pushing up the cost of dom
 
 ---
 
-### 5. Storm Eric brings snow and strong wind warnings for parts of UK
+### 6. Inside the Havana shipyard targeted by US strikes
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.
+BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Watch: Fireworks, drones and bell tolling at new year celebrations across the world
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Indian-administered Kashmir mourns avalanche victims
+### 7. Thousands take part in Dutch new year dive into sea
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at
+More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss)
 
 ---
 
-### 8. Ethiopia’s elusive quest for regional hegemony
+### 8. Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-In aligning itself with the UAE against Sudan, Ethiopia is betraying a proud history of resistance to imperialism.
+Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss](https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss)
 
 ---
 
-### 9. At least 4 killed in flash flooding on Indonesia’s Sulawesi
+### 9. Jerusalem Daily: Israeli army vehicle tries to run over journalists
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Search and rescue teams continue looking for 13 missing residents, official says.
+Jerusalem Daily: Israeli army vehicle tries to run over journalists
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss)
 
 ---
 

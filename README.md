@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-01 15:02:43
+**Last Update:** 2027-01-01 15:48:47
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. A toy phone sold on Amazon had a hidden program in it to check in and send texts
+### 1. Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/ianchitdas/Cadence">https://github.com/ianchitdas/Cadence</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51145206">https://news.ycombinator.com/item?id=51145206</a></p>
+<p>Points: 9</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://github.com/ianchitdas/Cadence](https://github.com/ianchitdas/Cadence)
+
+---
+
+### 2. A toy phone sold on Amazon had a hidden program in it to check in and send texts
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home">https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51144190">https://news.ycombinator.com/item?id=51144190</a></p>
-<p>Points: 77</p>
-<p># Comments: 18</p>
+<p>Points: 92</p>
+<p># Comments: 28</p>
 
 🔗 **Read more:** [https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
 
 ---
 
-### 2. Codex Desktop sends raw Git diffs to analytics with analytics disabled
+### 3. Codex Desktop sends raw Git diffs to analytics with analytics disabled
 
 **Source:** Hacker News
 
@@ -35,27 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/openai/codex/issues/71902">https://github.com/openai/codex/issues/71902</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51143884">https://news.ycombinator.com/item?id=51143884</a></p>
-<p>Points: 420</p>
-<p># Comments: 103</p>
+<p>Points: 477</p>
+<p># Comments: 120</p>
 
 🔗 **Read more:** [https://github.com/openai/codex/issues/71902](https://github.com/openai/codex/issues/71902)
-
----
-
-### 3. Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself.<p>Try me here: <a href="https://henrygetz.github.io/PhotoBomb3D/" rel="nofollow">https://henrygetz.github.io/PhotoBomb3D/</a><p>I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution.<p>I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami. It took a fair amount of time iterating with Antigravity and Gemini 4 Hydrogen Xhigh, running asynchronously for a combined 30 hours between check-ins. The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique.<p>I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right. I also added Minecraft block and head integration for fun, along with some folding animations in case you've never made one of these before, so it's really easy. In addition, I added the ability for it to project out from HDRIs and textures of things like planets. It easily supports visualizing texture changes and seeing how they will look on the final folded model, which I found incredibly helpful for my own use case.<p>I'm really happy with how it turned out on both desktop and mobile. I hope it's helpful and interesting to you, and I would love any comments or feedback you guys have!<p>Happy folding!<p>(yes this is a new account post, sorry! I've read a lot of posts and things in the past years, just never had a reason to create an account)</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51143447">https://news.ycombinator.com/item?id=51143447</a></p>
-<p>Points: 37</p>
-<p># Comments: 4</p>
-
-🔗 **Read more:** [https://henrygetz.github.io/PhotoBomb3D/](https://henrygetz.github.io/PhotoBomb3D/)
 
 ---
 
@@ -98,42 +97,42 @@ Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
 
 ---
 
-### 7. Ukraine reports six civilians killed during new year truce with Russia
+### 7. Indian-administered Kashmir mourns avalanche victims
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.
+People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss)
 
 ---
 
-### 8. Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?
+### 8. Ethiopia’s elusive quest for regional hegemony
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Cuba has stressed that the US should respect Havana&#039;s sovereignty and international law.
+In aligning itself with the UAE against Sudan, Ethiopia is betraying a proud history of resistance to imperialism.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss](https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss)
 
 ---
 
-### 9. Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?
+### 9. At least 4 killed in flash flooding on Indonesia’s Sulawesi
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.
+Search and rescue teams continue looking for 13 missing residents, official says.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss)
 
 ---
 

@@ -1,36 +1,52 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-01 23:41:10
+**Last Update:** 2027-01-02 00:12:46
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** BBC, Al Jazeera, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Tell HN: Cloudflare took our platform offline over one customer's phishing
+### 1. Fil-C's Legacy Capability Models
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>I run Checkout Page, a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain.<p>On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkout, our dashboard and our API to go offline.<p>Trying to figure out what happened, I found an abuse report in our Cloudflare account. A single user created a store that impersonates a health ministry login page.<p>Cloudflare emailed us on December 23, but I missed that email over Christmas. There was no other correspondence since.<p>Once I found the reports on January 1 17:25 UTC, we disabled the account immediately.<p>However I can't find a way to reach anyone who can lift the hold:<p>- Enterprise phone support said Trust & Safety is ran as a completely separate department and couldn't help
+<p>Article URL: <a href="https://fil-c.org/legacy_capability_models">https://fil-c.org/legacy_capability_models</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51151467">https://news.ycombinator.com/item?id=51151467</a></p>
+<p>Points: 10</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://fil-c.org/legacy_capability_models](https://fil-c.org/legacy_capability_models)
+
+---
+
+### 2. Tell HN: Cloudflare took our platform offline over one customer's phishing
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>I run a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain.<p>On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkout, our dashboard and our API to go offline.<p>Trying to figure out what happened, I found an abuse report in our Cloudflare account. A single user created a store that impersonates a health ministry login page.<p>Cloudflare emailed us on December 23, but I missed that email over Christmas. There was no other correspondence since.<p>Once I found the reports on January 1 17:25 UTC, we disabled the account immediately.<p>However I can't find a way to reach anyone who can lift the hold:<p>- Enterprise phone support said Trust & Safety is ran as a completely separate department and couldn't help
 - I've emailed the abuse team and have no reply yet.
 - I can't transfer the domain away, because the hold blocks transfers.
 - I can't redirect anyone, because the domain doesn't resolve.<p>I'm not arguing that they should have ignored phishing, but taking down our entire platform over a single page is unbelievable.<p>If anyone here works at Cloudflare, the abuse reports are 57f6b12bf0b56615 and 9051b0c86db8764b. I'd be grateful if someone could take a look.</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51150910">https://news.ycombinator.com/item?id=51150910</a></p>
-<p>Points: 24</p>
-<p># Comments: 2</p>
+<p>Points: 46</p>
+<p># Comments: 11</p>
 
 🔗 **Read more:** [https://news.ycombinator.com/item?id=51150910](https://news.ycombinator.com/item?id=51150910)
 
 ---
 
-### 2. Tell HN: Travis CI shutting down by July 2027
+### 3. Tell HN: Travis CI shutting down by July 2027
 
 **Source:** Hacker News
 
@@ -40,26 +56,10 @@
 <p>I've been using Travis CI for a while now. Yesterday I got this notification:<p>Dear Customer,<p>First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.<p>The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform.<p>The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51150413">https://news.ycombinator.com/item?id=51150413</a></p>
-<p>Points: 92</p>
-<p># Comments: 22</p>
+<p>Points: 131</p>
+<p># Comments: 32</p>
 
 🔗 **Read more:** [https://news.ycombinator.com/item?id=51150413](https://news.ycombinator.com/item?id=51150413)
-
----
-
-### 3. OoOpsie: A new project from Matt Godbolt
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://ooopsie.dev/#program=sum-array">https://ooopsie.dev/#program=sum-array</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51150192">https://news.ycombinator.com/item?id=51150192</a></p>
-<p>Points: 144</p>
-<p># Comments: 27</p>
-
-🔗 **Read more:** [https://ooopsie.dev/#program=sum-array](https://ooopsie.dev/#program=sum-array)
 
 ---
 
@@ -102,7 +102,20 @@ BBC correspondent Will Grant sees inside the destroyed Cuban military facility a
 
 ---
 
-### 7. Thousands take part in Dutch new year dive into sea
+### 7. UN peacekeepers begin withdrawal from Lebanon after mandate ends
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss)
+
+---
+
+### 8. Thousands take part in Dutch new year dive into sea
 
 **Source:** Al Jazeera
 
@@ -115,7 +128,7 @@ More than 10,000 people have welcomed the new year by diving into the North Sea 
 
 ---
 
-### 8. Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war
+### 9. Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war
 
 **Source:** Al Jazeera
 
@@ -125,19 +138,6 @@ More than 10,000 people have welcomed the new year by diving into the North Sea 
 Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss)
-
----
-
-### 9. Jerusalem Daily: Israeli army vehicle tries to run over journalists
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Jerusalem Daily: Israeli army vehicle tries to run over journalists
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss)
 
 ---
 

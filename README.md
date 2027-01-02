@@ -1,64 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 05:20:47
+**Last Update:** 2027-01-02 11:26:45
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. OpenAudible Has Been Discontinued
+### 1. Blood language: More sweat and tears than proper benchmarking
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://openaudible.org/">https://openaudible.org/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51154626">https://news.ycombinator.com/item?id=51154626</a></p>
-<p>Points: 13</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156787">https://news.ycombinator.com/item?id=51156787</a></p>
+<p>Points: 39</p>
+<p># Comments: 15</p>
 
-🔗 **Read more:** [https://openaudible.org/](https://openaudible.org/)
+🔗 **Read more:** [https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
 
 ---
 
-### 2. Outperforming Rust's HashMap with 300 Lines of C
+### 2. Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/">https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51153896">https://news.ycombinator.com/item?id=51153896</a></p>
-<p>Points: 27</p>
-<p># Comments: 20</p>
+<p>Article URL: <a href="https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf">https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156396">https://news.ycombinator.com/item?id=51156396</a></p>
+<p>Points: 36</p>
+<p># Comments: 19</p>
 
-🔗 **Read more:** [https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)
+🔗 **Read more:** [https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
 
 ---
 
-### 3. Is there anything left in the dream of cold fusion?
+### 3. StarCraft Ghost Full Game Restored (Mostly)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/">https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51153027">https://news.ycombinator.com/item?id=51153027</a></p>
-<p>Points: 61</p>
-<p># Comments: 86</p>
+<p>Article URL: <a href="https://ghost.hack.build">https://ghost.hack.build</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156201">https://news.ycombinator.com/item?id=51156201</a></p>
+<p>Points: 121</p>
+<p># Comments: 39</p>
 
-🔗 **Read more:** [https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
+🔗 **Read more:** [https://ghost.hack.build](https://ghost.hack.build)
 
 ---
 
-### 4. Burnham urged alternative to Iran strikes in Trump call, No 10 says
+### 4. Analysis: Trump reignites Iran war and readies for fight with Congress
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. What we know about US and Israel's latest strikes on Iran
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Burnham urged alternative to Iran strikes in Trump call, No 10 says
 
 **Source:** BBC
 
@@ -71,68 +97,42 @@ BBC News has been told British bases were not used in the US strikes on Friday e
 
 ---
 
-### 5. 'We're hearing sirens sound' - BBC reporter in Jerusalem
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Storm Eric brings snow and ice for parts of the UK
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. US Media reports Israel tried to assassinate Iran’s Supreme Leader
+### 7. US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.
+President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a &#039;crushing&#039; response.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss)
 
 ---
 
-### 8. Iran fires missiles at Israel in retaliation to US-Israeli strikes
+### 8. Wembanyama shines as Spurs win eight straight, LeBron makes NBA history
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.
+Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers&#039; win over Bucks.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss](https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss)
 
 ---
 
-### 9. California hit by flash floods on New Year’s Day
+### 9. Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.
+Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss](https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss)
 
 ---
 

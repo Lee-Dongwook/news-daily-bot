@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-02T19:05:15+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "I don't get the 'Weight-Space Programming' hype",
+            "description": "<p>Article URL: <a href=\"https://char.lt/blog/2027/01/on-weight-space-programming/\">https://char.lt/blog/2027/01/on-weight-space-programming/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51160450\">https://news.ycombinator.com/item?id=51160450</a></p>\n<p>Points: 29</p>\n<p># Comments: 7</p>",
+            "url": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+            "published": "Sat, 02 Jan 2027 14:31:53 +0000",
+            "fetched": "2027-01-02T19:05:15+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Death of the Screen, for the Better",
+            "description": "<p>Article URL: <a href=\"https://vedtam.go.ro/blog/the-death-of-the-screen/\">https://vedtam.go.ro/blog/the-death-of-the-screen/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51160209\">https://news.ycombinator.com/item?id=51160209</a></p>\n<p>Points: 14</p>\n<p># Comments: 3</p>",
+            "url": "https://vedtam.go.ro/blog/the-death-of-the-screen/",
+            "published": "Sat, 02 Jan 2027 14:11:25 +0000",
+            "fetched": "2027-01-02T19:05:15+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "CP/M 2.2 on Physical Hardware",
+            "description": "<p>Article URL: <a href=\"https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html\">https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51160202\">https://news.ycombinator.com/item?id=51160202</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+            "published": "Sat, 02 Jan 2027 14:10:34 +0000",
+            "fetched": "2027-01-02T19:05:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+            "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+            "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 02 Jan 2027 13:33:15 GMT",
+            "fetched": "2027-01-02T19:05:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: How fresh attacks on Iran by US and Israel have unfolded",
+            "description": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+            "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 02 Jan 2027 11:15:04 GMT",
+            "fetched": "2027-01-02T19:05:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What we know about US and Israel's latest strikes on Iran",
+            "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+            "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 02 Jan 2027 14:05:09 GMT",
+            "fetched": "2027-01-02T19:05:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+            "description": "Trump has announced an expanded US offensive against Iran, involving an unprecedented concentration of military assets",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+            "published": "Sat, 02 Jan 2027 15:32:11 +0000",
+            "fetched": "2027-01-02T19:05:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Manchester City vs Tottenham: Premier League – teams, prediction, lineups",
+            "description": "Premier League title challengers Man City face midtable Tottenham in Sunday&#039;s fixture. Here&#039;s what to know.",
+            "url": "https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss",
+            "published": "Sat, 02 Jan 2027 15:31:53 +0000",
+            "fetched": "2027-01-02T19:05:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Brighton beat Manchester United 4-2 to move second in Premier League",
+            "description": "Brighton overcome an improved United, but defensive woes haunt relegation-threatened giants once again.",
+            "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss",
+            "published": "Sat, 02 Jan 2027 15:29:46 +0000",
+            "fetched": "2027-01-02T19:05:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-02T19:05:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-02T19:05:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-02T19:05:15+03:30"
+        }
+    ]
+}

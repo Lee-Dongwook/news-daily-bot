@@ -1,77 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 12:22:55
+**Last Update:** 2027-01-02 19:05:15
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** NASA, BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Blood language: More sweat and tears than proper benchmarking
+### 1. I don't get the 'Weight-Space Programming' hype
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156787">https://news.ycombinator.com/item?id=51156787</a></p>
-<p>Points: 88</p>
-<p># Comments: 32</p>
+<p>Article URL: <a href="https://char.lt/blog/2027/01/on-weight-space-programming/">https://char.lt/blog/2027/01/on-weight-space-programming/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51160450">https://news.ycombinator.com/item?id=51160450</a></p>
+<p>Points: 29</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
+🔗 **Read more:** [https://char.lt/blog/2027/01/on-weight-space-programming/](https://char.lt/blog/2027/01/on-weight-space-programming/)
 
 ---
 
-### 2. Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]
+### 2. The Death of the Screen, for the Better
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf">https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156396">https://news.ycombinator.com/item?id=51156396</a></p>
-<p>Points: 38</p>
-<p># Comments: 20</p>
+<p>Article URL: <a href="https://vedtam.go.ro/blog/the-death-of-the-screen/">https://vedtam.go.ro/blog/the-death-of-the-screen/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51160209">https://news.ycombinator.com/item?id=51160209</a></p>
+<p>Points: 14</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
+🔗 **Read more:** [https://vedtam.go.ro/blog/the-death-of-the-screen/](https://vedtam.go.ro/blog/the-death-of-the-screen/)
 
 ---
 
-### 3. StarCraft Ghost Full Game Restored (Mostly)
+### 3. CP/M 2.2 on Physical Hardware
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://ghost.hack.build">https://ghost.hack.build</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156201">https://news.ycombinator.com/item?id=51156201</a></p>
-<p>Points: 144</p>
-<p># Comments: 44</p>
+<p>Article URL: <a href="https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html">https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51160202">https://news.ycombinator.com/item?id=51160202</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://ghost.hack.build](https://ghost.hack.build)
+🔗 **Read more:** [https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html](https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html)
 
 ---
 
-### 4. Analysis: Trump reignites Iran war and readies for fight with Congress
+### 4. Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.
+The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. What we know about US and Israel's latest strikes on Iran
+### 5. Watch: How fresh attacks on Iran by US and Israel have unfolded
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. What we know about US and Israel's latest strikes on Iran
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most 
 
 ---
 
-### 6. Burnham urged alternative to Iran strikes in Trump call, No 10 says
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-BBC News has been told British bases were not used in the US strikes on Friday evening.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. US-Israeli strikes hit cities across Iran as casualties mount
+### 7. Trump says massive US strikes on Iran aim to ‘demolish’ its threat
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.
+Trump has announced an expanded US offensive against Iran, involving an unprecedented concentration of military assets
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss)
 
 ---
 
-### 8. January transfer window 2027: Targets, clubs, dates and more
+### 8. Manchester City vs Tottenham: Premier League – teams, prediction, lineups
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.
+Premier League title challengers Man City face midtable Tottenham in Sunday&#039;s fixture. Here&#039;s what to know.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss](https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss](https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss)
 
 ---
 
-### 9. Iraq and Lebanon: Is Iran’s regional influence at a turning point?
+### 9. Brighton beat Manchester United 4-2 to move second in Premier League
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?
+Brighton overcome an improved United, but defensive woes haunt relegation-threatened giants once again.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss)
 
 ---
 

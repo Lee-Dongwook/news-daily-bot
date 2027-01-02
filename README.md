@@ -1,64 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 19:05:15
+**Last Update:** 2027-01-02 19:30:49
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. I don't get the 'Weight-Space Programming' hype
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://char.lt/blog/2027/01/on-weight-space-programming/">https://char.lt/blog/2027/01/on-weight-space-programming/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51160450">https://news.ycombinator.com/item?id=51160450</a></p>
-<p>Points: 29</p>
-<p># Comments: 7</p>
-
-🔗 **Read more:** [https://char.lt/blog/2027/01/on-weight-space-programming/](https://char.lt/blog/2027/01/on-weight-space-programming/)
-
----
-
-### 2. The Death of the Screen, for the Better
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://vedtam.go.ro/blog/the-death-of-the-screen/">https://vedtam.go.ro/blog/the-death-of-the-screen/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51160209">https://news.ycombinator.com/item?id=51160209</a></p>
-<p>Points: 14</p>
-<p># Comments: 3</p>
-
-🔗 **Read more:** [https://vedtam.go.ro/blog/the-death-of-the-screen/](https://vedtam.go.ro/blog/the-death-of-the-screen/)
-
----
-
-### 3. CP/M 2.2 on Physical Hardware
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html">https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51160202">https://news.ycombinator.com/item?id=51160202</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html](https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html)
-
----
-
-### 4. Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't
+### 1. Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't
 
 **Source:** BBC
 
@@ -71,20 +23,20 @@ The United States and Israel have reignited their war against Iran. But what is 
 
 ---
 
-### 5. Watch: How fresh attacks on Iran by US and Israel have unfolded
+### 2. Burnham says UK does not support US-Israel strikes on Iran
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
+In a statement, the prime minister said "more conflict in the Middle East is not the answer".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. What we know about US and Israel's latest strikes on Iran
+### 3. What we know about US and Israel's latest strikes on Iran
 
 **Source:** BBC
 
@@ -97,33 +49,7 @@ US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most 
 
 ---
 
-### 7. Trump says massive US strikes on Iran aim to ‘demolish’ its threat
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Trump has announced an expanded US offensive against Iran, involving an unprecedented concentration of military assets
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss)
-
----
-
-### 8. Manchester City vs Tottenham: Premier League – teams, prediction, lineups
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Premier League title challengers Man City face midtable Tottenham in Sunday&#039;s fixture. Here&#039;s what to know.
-
-🔗 **Read more:** [https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss](https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss)
-
----
-
-### 9. Brighton beat Manchester United 4-2 to move second in Premier League
+### 4. Brighton beat Manchester United 4-2 to move second in Premier League
 
 **Source:** Al Jazeera
 
@@ -136,7 +62,33 @@ Brighton overcome an improved United, but defensive woes haunt relegation-threat
 
 ---
 
-### 10. Prescribed Fire Rx Newton 0510, Newton, Texas
+### 5. Qatar condemns Iranian drone attack on learning disabilities school in Doha
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Qatar’s foreign ministry says attack on school for students with learning difficulties &#039;violation of international law&#039;.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss)
+
+---
+
+### 6. Falling Iranian missile debris kills several across the Middle East
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Missile wreckage has been found from Syria to the occupied West Bank as Iran retaliates against US-Israeli strikes.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss)
+
+---
+
+### 7. Prescribed Fire Rx Newton 0510, Newton, Texas
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 8. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+### 9. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
 
 **Source:** NASA
 

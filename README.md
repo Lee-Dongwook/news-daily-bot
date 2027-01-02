@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 04:52:45
+**Last Update:** 2027-01-02 05:20:47
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, NASA, Al Jazeera
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://openaudible.org/">https://openaudible.org/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51154626">https://news.ycombinator.com/item?id=51154626</a></p>
-<p>Points: 8</p>
-<p># Comments: 3</p>
+<p>Points: 13</p>
+<p># Comments: 6</p>
 
 🔗 **Read more:** [https://openaudible.org/](https://openaudible.org/)
 
@@ -35,7 +35,7 @@
 **Description:**
 <p>Article URL: <a href="https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/">https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51153896">https://news.ycombinator.com/item?id=51153896</a></p>
-<p>Points: 25</p>
+<p>Points: 27</p>
 <p># Comments: 20</p>
 
 🔗 **Read more:** [https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/">https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51153027">https://news.ycombinator.com/item?id=51153027</a></p>
-<p>Points: 56</p>
-<p># Comments: 82</p>
+<p>Points: 61</p>
+<p># Comments: 86</p>
 
 🔗 **Read more:** [https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
 
@@ -97,42 +97,42 @@ New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled
 
 ---
 
-### 7. Uganda’s Mount Elgon families fight to keep their land
+### 7. US Media reports Israel tried to assassinate Iran’s Supreme Leader
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Residents facing eviction over landslide risks say government payouts are too little to start anew.
+Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss)
 
 ---
 
-### 8. Explosions reported in Tel Aviv and Jerusalem
+### 8. Iran fires missiles at Israel in retaliation to US-Israeli strikes
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.
+Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss)
 
 ---
 
-### 9. Iran war live: US, Israel launch fresh air strikes as blasts rock Iran
+### 9. California hit by flash floods on New Year’s Day
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.
+A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss)
 
 ---
 

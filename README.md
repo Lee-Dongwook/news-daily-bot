@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 11:26:45
+**Last Update:** 2027-01-02 12:22:55
 
 **Total News:** 12
 
-**Sources:** Hacker News, BBC, Al Jazeera, NASA
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156787">https://news.ycombinator.com/item?id=51156787</a></p>
-<p>Points: 39</p>
-<p># Comments: 15</p>
+<p>Points: 88</p>
+<p># Comments: 32</p>
 
 🔗 **Read more:** [https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf">https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156396">https://news.ycombinator.com/item?id=51156396</a></p>
-<p>Points: 36</p>
-<p># Comments: 19</p>
+<p>Points: 38</p>
+<p># Comments: 20</p>
 
 🔗 **Read more:** [https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://ghost.hack.build">https://ghost.hack.build</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156201">https://news.ycombinator.com/item?id=51156201</a></p>
-<p>Points: 121</p>
-<p># Comments: 39</p>
+<p>Points: 144</p>
+<p># Comments: 44</p>
 
 🔗 **Read more:** [https://ghost.hack.build](https://ghost.hack.build)
 
@@ -97,42 +97,42 @@ BBC News has been told British bases were not used in the US strikes on Friday e
 
 ---
 
-### 7. US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian
+### 7. US-Israeli strikes hit cities across Iran as casualties mount
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a &#039;crushing&#039; response.
+US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss)
 
 ---
 
-### 8. Wembanyama shines as Spurs win eight straight, LeBron makes NBA history
+### 8. January transfer window 2027: Targets, clubs, dates and more
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers&#039; win over Bucks.
+Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss](https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss](https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss)
 
 ---
 
-### 9. Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?
+### 9. Iraq and Lebanon: Is Iran’s regional influence at a turning point?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.
+As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss](https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss)
 
 ---
 
